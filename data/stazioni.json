@@ -1,0 +1,2121 @@
+[
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità/Direzione Vento (combinato)",
+   "Bagnatura fogliare",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "acerra"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 357,
+   "2023": 363,
+   "2024": 365,
+   "2025": 330,
+   "2026": 285
+  },
+  "codice": "acerra",
+  "comune": "Acerra",
+  "provincia": "NA",
+  "lat": 40.96622,
+  "lon": 14.42865,
+  "alt": 26,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/acerra_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità/Direzione Vento (combinato)",
+   "Bagnatura foglia",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "airola"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "airola",
+  "comune": "Airola",
+  "provincia": "BN",
+  "lat": 41.07381,
+  "lon": 14.59056,
+  "alt": 154,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/airola_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità/Direzione vento (combinato-SONICO)",
+   "Bagnatura foglia",
+   "Pluviometro",
+   "Radiometro",
+   "Barometro"
+  ],
+  "fileBase": [
+   "alife"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione",
+   "pressione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "alife",
+  "comune": "Alife",
+  "provincia": "CE",
+  "lat": 41.34188,
+  "lon": 14.31833,
+  "alt": 163,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/alife_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità Vento",
+   "Direzione vento",
+   "Bagnatura foglia",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "apice"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 365,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "apice",
+  "comune": "Apice",
+  "provincia": "BN",
+  "lat": 41.12759,
+  "lon": 14.97204,
+  "alt": 597,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/apice_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria Ventilato)",
+   "Velocità/Direzione vento (combinato)",
+   "Bagnatura foglia",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "fiaiano"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 340,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 348,
+   "2025": 200,
+   "2026": 229
+  },
+  "codice": "barano",
+  "comune": "Barano d'Ischia",
+  "provincia": "NA",
+  "lat": 40.72187,
+  "lon": 13.92841,
+  "alt": 204,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/barano_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità/Direzione vento (combinato)",
+   "Bagnatura foglia",
+   "Radiometro",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "battipaglia"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 364,
+   "2023": 365,
+   "2024": 365,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "battipaglia",
+  "comune": "Battipaglia",
+  "provincia": "SA",
+  "lat": 40.5849,
+  "lon": 14.98146,
+  "alt": 46,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/battipaglia_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità vento",
+   "Direzione vento",
+   "Bagnatura foglia",
+   "Pluviometro",
+   "Radiometro"
+  ],
+  "fileBase": [
+   "boscotrecase"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 330,
+   "2026": 326
+  },
+  "codice": "boscotrecase",
+  "comune": "Boscotrecase",
+  "provincia": "NA",
+  "lat": 40.78803,
+  "lon": 14.46401,
+  "alt": 169,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/boscotrecase_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità/Direzione vento (combinato SONICO)",
+   "Bagnatura foglia",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "gromola"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 263,
+   "2021": 192,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "gromola",
+  "comune": "Capaccio - frazione Gromola",
+  "provincia": "SA",
+  "lat": 40.473762509,
+  "lon": 14.98850607,
+  "alt": 11,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/gromola_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità vento",
+   "Direzione vento",
+   "Bagnatura foglia",
+   "Pluviometro",
+   "Radiometro"
+  ],
+  "fileBase": [
+   "carinola"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 323
+  },
+  "codice": "carinola",
+  "comune": "Carinola",
+  "provincia": "CE",
+  "lat": 41.1452,
+  "lon": 14.00037,
+  "alt": 13,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/carinola_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Velocità/Direzione vento (combinato Sonico)",
+   "Bagnatura foglia",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "casalduni"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione",
+   "pressione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 342,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "casalduni",
+  "comune": "Casalduni",
+  "provincia": "BN",
+  "lat": 41.26533,
+  "lon": 14.66433,
+  "alt": 482,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/casalduni_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità/Direzione Vento (combinato)",
+   "Bagnatura foglia",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "casarea"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "casarea",
+  "comune": "Casalnuovo loc. Casarea",
+  "provincia": "NA",
+  "lat": 40.89044,
+  "lon": 14.35778,
+  "alt": 25,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/casarea_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "sensore di temperatura/umidità aria ventilato",
+   "sensore di temperatura/umidità terreno",
+   "sensore di bagnatura foglia",
+   "sensore di velocità/direzione vento ultrasonico",
+   "sensore pluviometrico"
+  ],
+  "fileBase": [
+   "casamarciano"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2023": 273,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "casamarciano",
+  "comune": "Casamarciano",
+  "provincia": "NA",
+  "lat": 40.926111,
+  "lon": 14.556389,
+  "alt": 98,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/casamarciano_2026.html",
+  "attiva": true,
+  "primoGiorno": "2023-04-03",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria)",
+   "Temperatura/Umidità (suolo)",
+   "Velocità/Direzione vento (Combinato Sonico)",
+   "Bagnatura foglia",
+   "Pluviometro",
+   "Radiometro"
+  ],
+  "fileBase": [
+   "castelveterevf",
+   "castelvetere"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione",
+   "pressione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 338,
+   "2021": 328,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "castelvetere",
+  "comune": "Castelvetere in Val Fortore",
+  "provincia": "BN",
+  "lat": 41.42482,
+  "lon": 14.91501,
+  "alt": 769,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/castelvetere_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Velocità/Direzione vento (combinato-SONICO)",
+   "Bagnatura foglia",
+   "Pluviometro",
+   "Radiometro",
+   "Barometro"
+  ],
+  "fileBase": [
+   "concadellacampania",
+   "conca"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione",
+   "pressione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 340,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "conca",
+  "comune": "Conca della Campania",
+  "provincia": "CE",
+  "lat": 41.3669,
+  "lon": 14.00797,
+  "alt": 233,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/conca_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (suolo)",
+   "Velocità/Direzione vento (combinato-SONICO)",
+   "Pluviometro",
+   "Bagnatura foglia"
+  ],
+  "fileBase": [
+   "controne"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "controne",
+  "comune": "Controne",
+  "provincia": "SA",
+  "lat": 40.51205,
+  "lon": 15.19664,
+  "alt": 116,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/controne_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Velocità/Direzione vento (combinato-SONICO)",
+   "Bagnatura foglia",
+   "Pluviometro",
+   "Radiometro",
+   "Barometro"
+  ],
+  "fileBase": [
+   "eboliimprosta",
+   "eboli"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione",
+   "pressione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "eboli",
+  "comune": "Eboli",
+  "provincia": "SA",
+  "lat": 40.5537,
+  "lon": 14.9805,
+  "alt": 17,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/eboli_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Velocità/Direzione Vento (combinato Sonico)",
+   "Bagnatura foglia",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "faicchio"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 338,
+   "2023": 339,
+   "2024": 366,
+   "2025": 360,
+   "2026": 325
+  },
+  "codice": "faicchio",
+  "comune": "Faicchio",
+  "provincia": "BN",
+  "lat": 41.28411,
+  "lon": 14.47544,
+  "alt": 304,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/faicchio_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Velocità/Direzione vento (combinato)",
+   "Bagnatura foglia",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "falcianodelmassico",
+   "falciano"
+  ],
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 353,
+   "2021": 336,
+   "2022": 365,
+   "2023": 339,
+   "2024": 345,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "falciano",
+  "comune": "Falciano del Massico",
+  "provincia": "CE",
+  "lat": 41.14042,
+  "lon": 13.9617867,
+  "alt": 89,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/falciano_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (suolo)",
+   "Velocità/Direzione vento (combinato-SONICO)",
+   "Bagnatura foglia",
+   "Pluviometro",
+   "Radiometro",
+   "Barometro"
+  ],
+  "fileBase": [
+   "flumeri"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione",
+   "pressione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 330,
+   "2026": 326
+  },
+  "codice": "flumeri",
+  "comune": "Flumeri",
+  "provincia": "AV",
+  "lat": 41.08291,
+  "lon": 15.17212,
+  "alt": 538,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/flumeri_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Velocità/Direzione vento (combinato-SONICO)",
+   "Bagnatura foglia",
+   "Pluviometro",
+   "Radiometro",
+   "Barometro"
+  ],
+  "fileBase": [
+   "greci"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione",
+   "pressione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "greci",
+  "comune": "Greci",
+  "provincia": "AV",
+  "lat": 41.23429,
+  "lon": 15.13805,
+  "alt": 641,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/greci_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Velocità/Direzione vento (combinato-SONICO)",
+   "Pluviometro",
+   "Radiometro"
+  ],
+  "fileBase": [
+   "guardiasanframondi",
+   "guardia"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 344,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "guardia",
+  "comune": "Guardia Sanframondi",
+  "provincia": "BN",
+  "lat": 41.25763,
+  "lon": 14.5285,
+  "alt": 201,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/guardia_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità/Direzione Vento (combinato)",
+   "Bagnatura foglia",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "fontenovella"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "fontenovella",
+  "comune": "Lauro - frazione Fontenovella",
+  "provincia": "AV",
+  "lat": 40.8867,
+  "lon": 14.62316,
+  "alt": 168,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/fontenovella_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Velocità/Direzione vento (combinato-SONICO)",
+   "Pluviometro",
+   "Radiometro"
+  ],
+  "fileBase": [
+   "massadifaicchio",
+   "massafaicchio"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "massa-faicchio",
+  "comune": "Massa di Faicchio",
+  "provincia": "BN",
+  "lat": 41.25763,
+  "lon": 14.5285,
+  "alt": 201,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/massa-faicchio_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria)",
+   "Velocità/Direzione vento (combinato-SONICO)",
+   "Bagnatura foglia",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "montefredane"
+  ],
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 319,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "montefredane",
+  "comune": "Montefredane",
+  "provincia": "AV",
+  "lat": 41.2544984,
+  "lon": 14.4254881,
+  "alt": 490,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/montefredane_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità/Direzione vento (combinato-SONICO)",
+   "Bagnatura foglia",
+   "Radiometro",
+   "Barometro",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "montella"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 321
+  },
+  "codice": "montella",
+  "comune": "Montella",
+  "provincia": "AV",
+  "lat": 40.84361,
+  "lon": 15.0603,
+  "alt": 528,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/montella_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità/Direzione (Vento combinato)",
+   "Bagnatura foglia",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "montemarano"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 362,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "montemarano",
+  "comune": "Montemarano",
+  "provincia": "AV",
+  "lat": 40.93396,
+  "lon": 15.02507,
+  "alt": 527,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/montemarano_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [],
+  "fileBase": [
+   "2020122820210103palmacampania",
+   "2021020107palmacampania",
+   "palma",
+   "2020022403",
+   "20200302",
+   "2020033004",
+   "20200504",
+   "20200601",
+   "2020062907",
+   "20200803",
+   "2020083109",
+   "2020092810",
+   "20201102",
+   "2020113012"
+  ],
+  "parametri": [
+   "t_aria",
+   "rugiada",
+   "deltat",
+   "ur",
+   "pioggia",
+   "et0",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "radiazione",
+   "vpd",
+   "pannello",
+   "batteria"
+  ],
+  "anni": [
+   2020,
+   2021
+  ],
+  "giorniPerAnno": {
+   "2020": 80,
+   "2021": 79
+  },
+  "codice": "palma",
+  "comune": "Palma Campania (NA) - RETE PESSL",
+  "provincia": "",
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2022/palma_2022.html",
+  "attiva": false,
+  "primoGiorno": "2020-02-25",
+  "ultimoGiorno": "2021-11-07"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità Vento",
+   "Direzione vento",
+   "Bagnatura foglia",
+   "Pluviometro",
+   "Radiometro"
+  ],
+  "fileBase": [
+   "pietradefusi"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "pietradefusi",
+  "comune": "Pietradefusi",
+  "provincia": "AV",
+  "lat": 41.0554,
+  "lon": 14.88023,
+  "alt": 341,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/pietradefusi_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità/Direzione vento (combinato)",
+   "Bagnatura foglia",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "pignataromaggiore",
+   "pignataro"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "rugiada",
+   "deltat",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "et0",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione",
+   "vpd",
+   "pannello",
+   "batteria"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 363,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "pignataro",
+  "comune": "Pignataro Maggiore",
+  "provincia": "CE",
+  "lat": 41.16609,
+  "lon": 14.14974,
+  "alt": 44,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/pignataro_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Radiazione solare",
+   "Pioggia",
+   "Velocità vento",
+   "Bagnatura fogliare",
+   "Temperatura",
+   "Umidità relativa",
+   "Punto di rugiada"
+  ],
+  "fileBase": [
+   "pignataromaggiorebis",
+   "pignataro2",
+   "2020122820210103pignataromaggiore",
+   "2021020107pignataromaggiore",
+   "20200203",
+   "20200302",
+   "2020033004",
+   "20200504",
+   "20200601",
+   "2020062907",
+   "20200803",
+   "2020083109",
+   "2020092810",
+   "20201102",
+   "2020113012"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_aria_2",
+   "t_aria_3",
+   "rugiada",
+   "deltat",
+   "ur",
+   "pioggia",
+   "et0",
+   "bagnatura",
+   "vento_vel",
+   "vento_vel_2",
+   "vento_raffica",
+   "vento_raffica_2",
+   "vento_dir",
+   "radiazione",
+   "vpd",
+   "pannello",
+   "batteria"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 81,
+   "2021": 86,
+   "2022": 89,
+   "2023": 343,
+   "2024": 366,
+   "2025": 364,
+   "2026": 319
+  },
+  "codice": "pignataro2",
+  "comune": "Pignataro Maggiore - PESSL",
+  "provincia": "CE",
+  "lat": 41.17376,
+  "lon": 14.19227,
+  "alt": 66,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/pignataro2_2026.html",
+  "attiva": true,
+  "primoGiorno": "2020-02-03",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "sensore di temperatura/umidità aria ventilato",
+   "sensore di temperatura/umidità terreno",
+   "sensore di bagnatura foglia",
+   "sensore di velocità/direzione vento ultrasonico",
+   "sensore pluviometrico"
+  ],
+  "fileBase": [
+   "sangennarovesuviano"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2023": 148,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "san_gennaro",
+  "comune": "San Gennaro Vesuviano",
+  "provincia": "NA",
+  "lat": 40.855632,
+  "lon": 14.534187,
+  "alt": 49,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/san_gennaro_2026.html",
+  "attiva": true,
+  "primoGiorno": "2023-05-03",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria Ventilato)",
+   "Velocità/Direzione Vento (Combinato SONICO)",
+   "Pluviometro",
+   "Bagnatura foglia"
+  ],
+  "fileBase": [
+   "sanlorenzomaggiore",
+   "sanlorenzo"
+  ],
+  "parametri": [
+   "t_aria",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "san_lorenzo",
+  "comune": "San Lorenzo Maggiore",
+  "provincia": "BN",
+  "lat": 41.21877,
+  "lon": 14.63566,
+  "alt": 72,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/san_lorenzo_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Velocità/Direzione vento (combinato-SONICO)",
+   "Bagnatura foglia",
+   "Pluviometro",
+   "Radiometro",
+   "Barometro"
+  ],
+  "fileBase": [
+   "sanmarcocavoti",
+   "sanmarco"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione",
+   "pressione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 340,
+   "2023": 365,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "san_marco",
+  "comune": "San Marco dei Cavoti",
+  "provincia": "BN",
+  "lat": 41.337227,
+  "lon": 14.869518,
+  "alt": 724,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/san_marco_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità/Direzione vento (combinato SONICO)",
+   "Bagnatura foglia",
+   "Pluviometro",
+   "Radiometro",
+   "Barometro"
+  ],
+  "fileBase": [
+   "sanpaolobelsito",
+   "sanpaolo"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione",
+   "pressione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 356,
+   "2023": 363,
+   "2024": 366,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "san-paolo",
+  "comune": "San Paolo Bel Sito",
+  "provincia": "NA",
+  "lat": 40.90281,
+  "lon": 14.54667,
+  "alt": 50,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/san-paolo_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (suolo)",
+   "Velocità/Direzione vento (combinato-SONICO)",
+   "Bagnatura foglia",
+   "Pluviometro",
+   "Radiometro"
+  ],
+  "fileBase": [
+   "santapaolina"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 334,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "santa-paolina",
+  "comune": "Santa Paolina",
+  "provincia": "AV",
+  "lat": 41.25109,
+  "lon": 14.65388,
+  "alt": 355,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/santa-paolina_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "sensore di temperatura/umidità aria ventilato",
+   "sensore di temperatura/umidità terreno",
+   "sensore di bagnatura foglia",
+   "sensore di velocità/direzione vento ultrasonico",
+   "sensore pluviometrico"
+  ],
+  "fileBase": [
+   "saviano"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2023": 259,
+   "2024": 341,
+   "2025": 348,
+   "2026": 326
+  },
+  "codice": "saviano",
+  "comune": "Saviano",
+  "provincia": "NA",
+  "lat": 40.888333,
+  "lon": 14.501111,
+  "alt": 45,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/saviano_2026.html",
+  "attiva": true,
+  "primoGiorno": "2023-04-17",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità Vento",
+   "Direzione vento",
+   "Bagnatura foglia",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "serre"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 341,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "serre",
+  "comune": "Serre",
+  "provincia": "SA",
+  "lat": 40.59685,
+  "lon": 15.13584,
+  "alt": 82,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/serre_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità/Direzione Vento (combinato Sonico)",
+   "Bagnatura foglia",
+   "Pluviometro",
+   "Radiometro"
+  ],
+  "fileBase": [
+   "torrecuso",
+   "ts"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 336,
+   "2022": 365,
+   "2023": 365,
+   "2024": 341,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "torrecuso",
+  "comune": "Torrecuso",
+  "provincia": "BN",
+  "lat": 41.19769,
+  "lon": 14.70527,
+  "alt": 172,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/torrecuso_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "strumenti": [
+   "Temperatura/Umidità (Aria-Ventilato)",
+   "Temperatura/Umidità (Suolo)",
+   "Velocità/Direzione (Vento combinato)",
+   "Bagnatura foglia",
+   "Radiometro",
+   "Pluviometro"
+  ],
+  "fileBase": [
+   "vitulazio"
+  ],
+  "parametri": [
+   "t_aria",
+   "t_suolo",
+   "ur",
+   "ur_suolo",
+   "pioggia",
+   "bagnatura",
+   "vento_vel",
+   "vento_raffica",
+   "vento_dir",
+   "radiazione"
+  ],
+  "anni": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2019": 2,
+   "2020": 366,
+   "2021": 331,
+   "2022": 364,
+   "2023": 363,
+   "2024": 301,
+   "2025": 365,
+   "2026": 326
+  },
+  "codice": "vitulazio",
+  "comune": "Vitulazio",
+  "provincia": "CE",
+  "lat": 41.12397,
+  "lon": 14.19855,
+  "alt": 23,
+  "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/vitulazio_2026.html",
+  "attiva": true,
+  "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-22"
+ }
+]

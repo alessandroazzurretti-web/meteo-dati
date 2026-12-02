@@ -1,0 +1,257 @@
+{
+ "t_aria": {
+  "label": "Temperatura aria",
+  "unit": "°C",
+  "icon": "🌡",
+  "agg": "media",
+  "group": "temp"
+ },
+ "t_suolo": {
+  "label": "Temperatura suolo",
+  "unit": "°C",
+  "icon": "🌱",
+  "agg": "media",
+  "group": "temp"
+ },
+ "rugiada": {
+  "label": "Punto di rugiada",
+  "unit": "°C",
+  "icon": "🌫",
+  "agg": "media",
+  "group": "temp"
+ },
+ "deltat": {
+  "label": "Delta T",
+  "unit": "°C",
+  "icon": "Δ",
+  "agg": "media",
+  "group": "deltat"
+ },
+ "ur": {
+  "label": "Umidità relativa",
+  "unit": "%",
+  "icon": "💧",
+  "agg": "media",
+  "group": "perc"
+ },
+ "ur_suolo": {
+  "label": "Umidità suolo",
+  "unit": "%VWC",
+  "icon": "🪴",
+  "agg": "media",
+  "group": "suolo"
+ },
+ "pioggia": {
+  "label": "Pioggia",
+  "unit": "mm",
+  "icon": "🌧",
+  "agg": "somma",
+  "group": "mm"
+ },
+ "et0": {
+  "label": "Evapotraspirazione ET0",
+  "unit": "mm",
+  "icon": "🌾",
+  "agg": "somma",
+  "group": "mm"
+ },
+ "bagnatura": {
+  "label": "Bagnatura fogliare",
+  "unit": "min",
+  "icon": "🍃",
+  "agg": "somma",
+  "group": "bagn"
+ },
+ "vento_vel": {
+  "label": "Velocità vento",
+  "unit": "m/s",
+  "icon": "💨",
+  "agg": "media",
+  "group": "vento"
+ },
+ "vento_raffica": {
+  "label": "Raffica vento",
+  "unit": "m/s",
+  "icon": "🌬",
+  "agg": "max",
+  "group": "vento"
+ },
+ "vento_dir": {
+  "label": "Direzione vento",
+  "unit": "°N",
+  "icon": "🧭",
+  "agg": "circolare",
+  "group": "dir"
+ },
+ "radiazione": {
+  "label": "Radiazione solare",
+  "unit": "W/m²",
+  "icon": "☀️",
+  "agg": "media",
+  "group": "rad"
+ },
+ "pressione": {
+  "label": "Pressione",
+  "unit": "hPa",
+  "icon": "⏲",
+  "agg": "media",
+  "group": "press"
+ },
+ "vpd": {
+  "label": "Deficit pressione vapore",
+  "unit": "kPa",
+  "icon": "🫧",
+  "agg": "media",
+  "group": "vpd"
+ },
+ "pannello": {
+  "label": "Pannello solare",
+  "unit": "mV",
+  "icon": "🔋",
+  "agg": "media",
+  "group": "tecnico"
+ },
+ "batteria": {
+  "label": "Batteria",
+  "unit": "mV",
+  "icon": "🔋",
+  "agg": "media",
+  "group": "tecnico"
+ },
+ "x_hc_air_temperature": {
+  "label": "HC Air temperature",
+  "unit": "°C",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_hc_air_temperature",
+  "nonRiconosciuto": true
+ },
+ "x_solar_radiation": {
+  "label": "Solar radiation",
+  "unit": "W/m2",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_solar_radiation",
+  "nonRiconosciuto": true
+ },
+ "x_hc_relative_humidity": {
+  "label": "HC Relative humidity",
+  "unit": "%",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_hc_relative_humidity",
+  "nonRiconosciuto": true
+ },
+ "x_precipitation": {
+  "label": "Precipitation",
+  "unit": "mm",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_precipitation",
+  "nonRiconosciuto": true
+ },
+ "x_leaf_wetness": {
+  "label": "Leaf Wetness",
+  "unit": "min",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_leaf_wetness",
+  "nonRiconosciuto": true
+ },
+ "x_wind_speed": {
+  "label": "Wind speed",
+  "unit": "m/s",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_wind_speed",
+  "nonRiconosciuto": true
+ },
+ "x_wind_speed_max": {
+  "label": "Wind speed max",
+  "unit": "m/s",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_wind_speed_max",
+  "nonRiconosciuto": true
+ },
+ "x_solar_panel": {
+  "label": "Solar Panel",
+  "unit": "mV",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_solar_panel",
+  "nonRiconosciuto": true
+ },
+ "x_battery": {
+  "label": "Battery",
+  "unit": "mV",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_battery",
+  "nonRiconosciuto": true
+ },
+ "x_daily_et0": {
+  "label": "Daily ET0",
+  "unit": "mm",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_daily_et0",
+  "nonRiconosciuto": true
+ },
+ "x_umidita": {
+  "label": "Umidità",
+  "unit": "%",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_umidita",
+  "nonRiconosciuto": true
+ },
+ "x_air_temperature_pt1000_1": {
+  "label": "Air temperature PT1000 1",
+  "unit": "°C",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_air_temperature_pt1000_1",
+  "nonRiconosciuto": true
+ },
+ "x_air_temperature_pt1000_2": {
+  "label": "Air temperature PT1000 2",
+  "unit": "°C",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_air_temperature_pt1000_2",
+  "nonRiconosciuto": true
+ },
+ "x_u_sonic_wind_speed": {
+  "label": "U-sonic wind speed",
+  "unit": "m/s",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_u_sonic_wind_speed",
+  "nonRiconosciuto": true
+ },
+ "x_raffiche_di_vento": {
+  "label": "Raffiche di vento",
+  "unit": "m/s",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_raffiche_di_vento",
+  "nonRiconosciuto": true
+ },
+ "x_u_sonic_wind_dir": {
+  "label": "U-sonic wind dir",
+  "unit": "deg",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_u_sonic_wind_dir",
+  "nonRiconosciuto": true
+ },
+ "x_temperatura_fogliare": {
+  "label": "Temperatura fogliare",
+  "unit": "°C",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_temperatura_fogliare",
+  "nonRiconosciuto": true
+ }
+}

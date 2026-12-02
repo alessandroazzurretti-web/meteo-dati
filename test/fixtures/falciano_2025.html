@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>agrometeo - stazione di Falciano del Massico (CE)</title>
+    <link rel="shortcut icon" href="../../favicon.ico">
+
+    <!-- Bootstrap core CSS -->
+    <link href="../../css5/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom styles for this template -->
+    <link href="../../css5/modern-business.css" rel="stylesheet">
+
+    <!-- Custom Fonts -->
+    <link href="../../fontawesome_5/css/all.css" rel="stylesheet">
+    <link href="../../bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <!--load all styles -->
+    <script defer src="../../fontawesome_5/js/all.js"></script>
+    <!--load all styles -->
+    <style>
+        .bg-campania {
+            background: linear-gradient(135deg, #009640 0%, #007c34 100%);
+        }
+
+        .download-card {
+            transition: all 0.3s ease;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            border: none;
+            height: 100%;
+        }
+
+        .download-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+        }
+
+        .section-title {
+            border-left: 5px solid #009640;
+            padding-left: 15px;
+            margin: 30px 0 20px 0;
+        }
+
+        .info-box {
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        footer {
+            background-color: #343a40;
+        }
+
+        .btn-download {
+            background: linear-gradient(to right, #009640, #00b050);
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-download:hover {
+            background: linear-gradient(to right, #008238, #009640);
+            transform: scale(1.05);
+        }
+
+        .btn-download.disabled {
+            background: linear-gradient(to right, #FFCC66, #FFFF66);
+            transform: scale(1.05);
+        }
+
+        .icon-pdf {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #e63946;
+        }
+
+        .file-info {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+            margin-bottom: 30px;
+        }
+
+        .badge-new {
+            background-color: #e63946;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-left: 10px;
+        }
+
+        /* Stili per la tabella responsive */
+
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        .table th {
+            white-space: nowrap;
+        }
+
+        .table td {
+            vertical-align: middle;
+        }
+
+        /* Per dispositivi mobili */
+
+        @media (max-width: 768px) {
+            .card-banner {
+                padding: 25px 15px;
+            }
+            .card-banner h1 {
+                font-size: 1.8rem;
+            }
+            .table-responsive {
+                font-size: 0.85rem;
+            }
+            .btn-download {
+                padding: 8px 12px;
+                font-size: 0.85rem;
+            }
+        }
+
+        /* Per dispositivi molto piccoli */
+
+        @media (max-width: 576px) {
+            .table-responsive {
+                font-size: 0.8rem;
+            }
+            .btn-download {
+                padding: 6px 10px;
+                font-size: 0.8rem;
+            }
+            .table th,
+            .table td {
+                padding: 0.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../../home.htm" title="homepage"><img src="../../img/logo.png" alt="stemma regione" class="float-start">Assessorato Agricoltura</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <form class="d-flex" action="https://www.google.com/search" method="get">
+                            <input class="form-control me-2" type="search" name="q" placeholder="cerca nel sito..." aria-label="cerca">
+                            <input type="hidden" name="sitesearch" value="https://agricoltura.regione.campania.it">
+                            <button class="btn btn-outline-primary btn-primary text-bg-primary" type="submit">Cerca</button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- END Navigation -->
+    <!-- Page Content -->
+    <div class="container">
+        <!-- Page Heading/Breadcrumbs -->
+        <div class="row">
+            <div class="col-lg-12">
+                <h1 class="my-4 text-primary">Agrometeorologia</h1>
+
+                <nav aria-label="breadcrumb" class="bg-body-secondary-subtle border border-dark-subtle rounded-3">
+                    <ol class="breadcrumb my-3 ms-2">
+                        <li class="breadcrumb-item">
+                            <a href="../../home.htm" title="home">Home</a>
+                        </li>
+                        <li class="breadcrumb-item"><a href="../agrometeo.htm" title="indice agrometeo">agrometeo</a></li>
+                        <li class="breadcrumb-item"><a href="../meteo_2025.html" title="dati 2025">dati 2025</a></li>
+                        <li class="breadcrumb-item active">stazione di Falciano del Massico</li>
+                    </ol>
+                </nav>
+
+            </div>
+        </div>
+
+        <div class="container my-4">
+            <div class="info-box">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p class="fs-5"><i class="bi bi-info-circle"></i> <strong>Stazione di Falciano del Massico (CE)</strong></p>
+                        <p><strong>LAT</strong> 41.14042</p>
+                    <p><strong>LONG</strong> 13.9617867</p>
+                    <p><strong>ALT</strong> 89 m slm</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=41.14042,13.9617867" target="_blank" class="btn btn-primary"><i class="bi bi-geo-alt"></i> Vai su Google Maps</a>
+                    </div>
+                    <div class="col-md-6">
+                        <p class="fs-5"><i class="bi bi-calendar"></i> Ultimi dati</p>
+                        <p>Bollettino 52 - periodo: <strong>22-28 dicembre 2025</strong> <span class="badge-new">Nuovo</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mb-5">
+            <h3 class="section-title">Archivio Dati 2025</h3>
+
+            <div class="alert alert-info d-flex align-items-center" role="alert">
+                <i class="bi bi-info-circle me-2"></i>
+                <div>
+                    Seleziona un bollettino specifico dall'archivio per scaricare il file excel
+                </div>
+            </div>
+
+            <div class="card download-card">
+                <div class="card-body">
+                    <div class="row mb-4">
+                        <div class="col-md-12">
+                            <h5 class="card-title">Dati disponibili</h5>
+                        </div>
+
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Numero</th>
+                                    <th>Periodo</th>
+                                    <th class="d-none d-md-table-cell">File</th>
+                                    <th>Dimensione</th>
+                                    <th>Azioni</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>N. 52</td>
+                                    <td>22-28 dicembre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-04.xlsx</td>
+                                    <td>61 KB</td>
+                                    <td>
+                                        <a href="12_2025/Falciano_del_Massico-04.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 51</td>
+                                    <td>15-21 dicembre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-03.xlsx</td>
+                                    <td>61 KB</td>
+                                    <td>
+                                        <a href="12_2025/Falciano_del_Massico-03.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 50</td>
+                                    <td>08-14 dicembre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-02.xlsx</td>
+                                    <td>61 KB</td>
+                                    <td>
+                                        <a href="12_2025/Falciano_del_Massico-02.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 49</td>
+                                    <td>01-07 dicembre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-01.xlsx</td>
+                                    <td>61 KB</td>
+                                    <td>
+                                        <a href="12_2025/Falciano_del_Massico-01.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 48</td>
+                                    <td>24-30 novembre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-04.xlsx</td>
+                                    <td>61 KB</td>
+                                    <td>
+                                        <a href="11_2025/Falciano_del_Massico-04.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 47</td>
+                                    <td>17-23 novembre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-03.xlsx</td>
+                                    <td>62 KB</td>
+                                    <td>
+                                        <a href="11_2025/Falciano_del_Massico-03.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 46</td>
+                                    <td>10-16 novembre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-02.xlsx</td>
+                                    <td>62 KB</td>
+                                    <td>
+                                        <a href="11_2025/Falciano_del_Massico-02.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 45</td>
+                                    <td>03-09 novembre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-01.xlsx</td>
+                                    <td>62 KB</td>
+                                    <td>
+                                        <a href="11_2025/Falciano_del_Massico-01.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 44</td>
+                                    <td>27 ottobre - 02 novembre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-05.xlsx</td>
+                                    <td>62 KB</td>
+                                    <td>
+                                        <a href="10_2025/Falciano_del_Massico-05.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 43</td>
+                                    <td>20-26 ottobre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-04.xlsx</td>
+                                    <td>63 KB</td>
+                                    <td>
+                                        <a href="10_2025/Falciano_del_Massico-04.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 42</td>
+                                    <td>13-19 ottobre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-03.xlsx</td>
+                                    <td>63 KB</td>
+                                    <td>
+                                        <a href="10_2025/Falciano_del_Massico-03.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 41</td>
+                                    <td>6-12 ottobre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-02.xlsx</td>
+                                    <td>63 KB</td>
+                                    <td>
+                                        <a href="10_2025/Falciano_del_Massico-02.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 40</td>
+                                    <td>29 settembre - 5 ottobre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-01.xlsx</td>
+                                    <td>63 KB</td>
+                                    <td>
+                                        <a href="10_2025/Falciano_del_Massico-01.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 39</td>
+                                    <td>22-28 settembre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-04.xlsx</td>
+                                    <td>63 KB</td>
+                                    <td>
+                                        <a href="09_2025/Falciano_del_Massico-04.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 38</td>
+                                    <td>15-21 settembre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-03.xlsx</td>
+                                    <td>62 KB</td>
+                                    <td>
+                                        <a href="09_2025/Falciano_del_Massico-03.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 37</td>
+                                    <td>08-14 settembre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-02.xlsx</td>
+                                    <td>62 KB</td>
+                                    <td>
+                                        <a href="09_2025/Falciano_del_Massico-02.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 36</td>
+                                    <td>01-07 settembre</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-01.xlsx</td>
+                                    <td>62 KB</td>
+                                    <td>
+                                        <a href="09_2025/Falciano_del_Massico-01.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 35</td>
+                                    <td>25 agosto - 31 agosto</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-04.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="08_2025/Falciano_del_Massico-04.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 34</td>
+                                    <td>18 agosto - 24 agosto</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-03.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="08_2025/Falciano_del_Massico-03.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 33</td>
+                                    <td>11 agosto - 17 agosto</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-02.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="08_2025/Falciano_del_Massico-02.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 32</td>
+                                    <td>04 agosto - 10 agosto</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-01.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="08_2025/Falciano_del_Massico-01.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 31</td>
+                                    <td>28 luglio - 03 agosto</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-05.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="07_2025/Falciano_del_Massico-05.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 30</td>
+                                    <td>21 luglio - 27 luglio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-04.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="07_2025/Falciano_del_Massico-04.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 29</td>
+                                    <td>14 luglio - 20 luglio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-03.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="07_2025/Falciano_del_Massico-03.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 28</td>
+                                    <td>07 luglio - 13 luglio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-02.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="07_2025/Falciano_del_Massico-02.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 27</td>
+                                    <td>30 giugno - 06 luglio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-01.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="07_2025/Falciano_del_Massico-01.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 26</td>
+                                    <td>23 giugno - 29 giugno</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-04.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="06_2025/Falciano_del_Massico-04.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 25</td>
+                                    <td>16 giugno - 22 giugno</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-03.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="06_2025/Falciano_del_Massico-03.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 24</td>
+                                    <td>09 giugno - 15 giugno</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-02.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="06_2025/Falciano_del_Massico-02.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 23</td>
+                                    <td>01 giugno - 08 giugno</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-01.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="06_2025/Falciano_del_Massico-01.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 22</td>
+                                    <td>24 maggio - 31 maggio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-05.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="05_2025/Falciano_del_Massico-05.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 21</td>
+                                    <td>15 maggio - 23 maggio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-04.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="05_2025/Falciano_del_Massico-04.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 20</td>
+                                    <td>12 maggio - 14 maggio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-03.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="05_2025/Falciano_del_Massico-03.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 19</td>
+                                    <td>05 maggio - 11 maggio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-02.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="05_2025/Falciano_del_Massico-02.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 18</td>
+                                    <td>28 aprile - 04 maggio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-01.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="05_2025/Falciano_del_Massico-01.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 17</td>
+                                    <td>18 aprile - 27 aprile</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-04.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="04_2025/Falciano_del_Massico-04.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 16</td>
+                                    <td>14 aprile - 17 aprile</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-04.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="04_2025/Falciano_del_Massico-03.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 15</td>
+                                    <td>07 aprile - 13 aprile</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-02.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="04_2025/Falciano_del_Massico-02.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 14</td>
+                                    <td>31 marzo - 06 aprile</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-01.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="04_2025/Falciano_del_Massico-01.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 13</td>
+                                    <td>24 marzo - 30 marzo</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-04.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="03_2025/Falciano_del_Massico-04.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 12</td>
+                                    <td>17 marzo - 23 marzo</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-03.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="03_2025/Falciano_del_Massico-03.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 11</td>
+                                    <td>10 marzo - 16 marzo</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-02.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="03_2025/Falciano_del_Massico-02.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 10</td>
+                                    <td>03 marzo - 09 marzo</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-01.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="03_2025/Falciano_del_Massico-01.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 9</td>
+                                    <td>24 febbraio - 02 marzo</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-04.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="02_2025/Falciano_del_Massico-04.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 8</td>
+                                    <td>17 febbraio - 23 febbraio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-03.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="02_2025/Falciano_del_Massico-03.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 7</td>
+                                    <td>10 febbraio - 16 febbraio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-02.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="02_2025/Falciano_del_Massico-02.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 6</td>
+                                    <td>03 febbraio - 09 febbraio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-01.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="02_2025/Falciano_del_Massico-01.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 5</td>
+                                    <td>27 gennaio - 02 febbraio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-05.xlsx</td>
+                                    <td>61 KB</td>
+                                    <td>
+                                        <a href="01_2025/Falciano_del_Massico-05.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 4</td>
+                                    <td>20 gennaio - 26 gennaio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-04.xlsx</td>
+                                    <td>66 KB</td>
+                                    <td>
+                                        <a href="01_2025/Falciano_del_Massico-04.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 3</td>
+                                    <td>13 gennaio - 19 gennaio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-03.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="01_2025/Falciano_del_Massico-03.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 2</td>
+                                    <td>06 gennaio - 12 gennaio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-02.xlsx</td>
+                                    <td>62 KB</td>
+                                    <td>
+                                        <a href="01_2025/Falciano_del_Massico-02.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>N. 1</td>
+                                    <td>30 dicembre - 05 gennaio</td>
+                                    <td class="d-none d-md-table-cell">Falciano_del_Massico-01.xlsx</td>
+                                    <td>64 KB</td>
+                                    <td>
+                                        <a href="01_2025/Falciano_del_Massico-01.xlsx" class="btn btn-sm btn-download">
+                                        <i class="bi bi-download"></i> <span class="d-none d-md-inline">Scarica</span>
+                                    </a>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="container mb-5">
+            <h3 class="section-title">Informazioni</h3>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-clock-history"></i> Periodicità</h5>
+                            <p><em>I dati, su base settimanale, sono pubblicati ogni martedì ed il mercoledì gli stessi sono disponibili corredati di eleborazioni grafiche.</em></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-collection"></i> Contenuti</h5>
+                            <p>Sono disponibili i dati giornalieri di temperatura, umidità relativa e pioggia delle stazioni della rete regionale, con aggiunta delle situazioni agrometeorologiche più utili come la bagnatura fogliare, umidità del terreno,
+                                velocità del vento, relativamente alle stazioni su cui sono installati gli appositi sensori. </p>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-envelope"></i> Dotazione</h5>
+                            <ul>
+                        <li>Temp/Umid(Aria-Ventilato)</li>
+                        <li>Velocità/Direzione vento (combinato)</li>
+                        <li>Bagnatura Foglia</li>
+                        <li>Pluviometro</li>
+                    </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- /.row -->
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-3 mt-3 bg-dark">
+        <div class="container ">
+            <p class="m-0 text-center text-white ">ultimo aggiornamento 17 settembre 2025</p>
+        </div>
+
+        <!-- /.container -->
+    </footer>
+
+    <script src="../../js5/jquery.min.js "></script>
+    <script src="../../js5/bootstrap.bundle.min.js "></script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FLJ1K3BLHR"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-FLJ1K3BLHR');
+    </script>
+
+</body>
+
+</html>

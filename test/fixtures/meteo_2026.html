@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrometeorologia - Dati 2026</title>
+    <!-- Bootstrap 5 CSS -->
+    <link rel="shortcut icon" href="../favicon.ico">
+
+    <!-- Bootstrap core CSS -->
+    <link href="../css5/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <link href="../css5/deep3.css" rel="stylesheet">
+    <style>
+        #map {
+            height: 80vh;
+        }
+
+        .meteo-icon svg {
+            width: 32px;
+            height: 32px;
+            fill: #198754;
+        }
+    </style>
+
+    <!-- Custom Fonts -->
+    <link href="../bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Leaflet CSS per mappa -->
+    <link href="../asset/leaflet.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="../home.htm" title="home agricoltura">
+                <img src="../favicon.ico" alt="stemma regione" class="pull-left me-2">HOME
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="agrometeo.htm" title="indice agrometeo"><i class="bi bi-house me-2"></i>Indice agrometeo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#"><i class="bi bi-geo-alt me-2"></i>dati 2026</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <img src="../img/meteo_header_2.jpg" alt="stazione agrometeo" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-3">Centro agrometeorologico regionale</h1>
+                    <p class="mb-0 fs-3"><strong>Dati anno 2026</strong></p>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <div class="bg-white rounded p-4 shadow">
+                        <h5 class="text-dark mb-3">Accesso Rapido</h5>
+                        <div class="d-grid gap-2">
+                            <a href="#info" class="btn btn-outline-success">
+                                <i class="bi bi-download me-2"></i>Info
+                            </a>
+                            <a href="#map" class="btn btn-outline-success">Carta delle stazioni</a>
+                            <a href="#elenco" class="btn btn-outline-success">Elenco delle stazioni</a>
+                            <a href="#aggregati" class="btn btn-outline-success">Dati aggregati</a>
+                            <a href="#mensili" class="btn btn-outline-success">Dati mensili</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Intestazione principale -->
+        <header class="mb-5" id="info">
+            <h2 class="my-4 section-title">Dati agrometeorologici 2026</h2>
+
+            <div class="row">
+                <div class="col-md-8">
+                    <p>I dati, su base settimanale, sono pubblicati ogni martedì ed il mercoledì gli stessi sono disponibili corredati di elaborazioni grafiche.</p>
+
+                    <p>Sono disponibili i dati giornalieri di temperatura, umidità relativa e pioggia delle stazioni della rete regionale, con aggiunta delle situazioni agrometeorologiche più utili come la bagnatura fogliare, umidità del terreno, velocità
+                        del vento, relativamente alle stazioni su cui sono installati gli appositi sensori.</p>
+
+                    <p>I dati, per una facile rielaborazione sono forniti in formato excel per Windows.</p>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card border-primary">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">Informazioni rapide</h5>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Periodicità:</strong> Dati settimanali</p>
+                            <p><strong>Pubblicazione:</strong> Ogni martedì</p>
+                            <p><strong>Formato:</strong> Excel per Windows</p>
+                            <p><strong>Anno:</strong> 2026</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- Sezione Mappa Leaflet -->
+        <section class="mb-5" id="map">
+            <h3 class="section-title mb-3">Stazioni Agrometeorologiche</h3>
+
+            <div id="map" class="map-container"></div>
+
+            <script src="../asset/leaflet.js"></script>
+
+            <script>
+                const map = L.map('map').setView([40.9, 14.3], 8);
+                L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                    attribution: '&copy; OpenStreetMap contributors'
+                }).addTo(map);
+                // Bootstrap Icon: cloud-sun
+                const meteoIcon = L.divIcon({
+                    className: 'meteo-icon',
+                    html: `
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16">
+    <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/>
+</svg>`,
+                    iconSize: [32, 32],
+                    iconAnchor: [16, 32],
+                    popupAnchor: [0, -32]
+                });
+                L.marker([40.96622, 14.42865], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Acerra</strong><br>Altitudine: 26 m<br><a href='dati_2026/acerra_2026.html'>Scheda stazione</a>");
+                L.marker([41.07381, 14.59056], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Airola</strong><br>Altitudine: 154 m<br><a href='dati_2026/airola_2026.html'>Scheda stazione</a>");
+                L.marker([41.34188, 14.31833], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Alife</strong><br>Altitudine: 163 m<br><a href='dati_2026/alife_2026.html'>Scheda stazione</a>");
+                L.marker([41.12759, 14.97204], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Apice</strong><br>Altitudine: 597 m<br><a href='dati_2026/apice_2026.html'>Scheda stazione</a>");
+                L.marker([40.72187, 13.92841], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>'Barano d''Ischia'</strong><br>Altitudine: 204 m<br><a href='dati_2026/barano_2026.html'>Scheda stazione</a>");
+                L.marker([40.5849, 14.98146], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Battipaglia</strong><br>Altitudine: 46 m<br><a href='dati_2026/battipaglia_2026.html'>Scheda stazione</a>");
+                L.marker([40.78803, 14.46401], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Boscotrecase</strong><br>Altitudine: 169 m<br><a href='dati_2026/boscotrecase_2026.html'>Scheda stazione</a>");
+                L.marker([40.473762509, 14.98850607], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Capaccio - frazione Gromola</strong><br>Altitudine: 11 m<br><a href='dati_2026/gromola_2026.html'>Scheda stazione</a>");
+                L.marker([41.1452, 14.00037], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Carinola</strong><br>Altitudine: 13 m<br><a href='dati_2026/carinola_2026.html'>Scheda stazione</a>");
+                L.marker([41.26533, 14.66433], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Casalduni </strong><br>Altitudine: 482 m<br><a href='dati_2026/casalduni_2026.html'>Scheda stazione</a>");
+                L.marker([40.89044, 14.35778], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Casalnuovo loc. Casarea</strong><br>Altitudine: 25 m<br><a href='dati_2026/casarea_2026.html'>Scheda stazione</a>");
+                L.marker([40.926111, 14.556389], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Casamarciano</strong><br>Altitudine: 98 m<br><a href='dati_2026/casamarciano_2026.html'>Scheda stazione</a>");
+                L.marker([41.42482, 14.91501], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>CastelVetere in V.F.</strong><br>Altitudine: 769 m<br><a href='dati_2026/castelvetere_2026.html'>Scheda stazione</a>");
+                L.marker([41.3669, 14.00797], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Conca della Campania</strong><br>Altitudine: 233 m<br><a href='dati_2026/conca_2026.html'>Scheda stazione</a>");
+                L.marker([40.51205, 15.19664], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Controne</strong><br>Altitudine: 116 m<br><a href='dati_2026/controne_2026.html'>Scheda stazione</a>");
+                L.marker([40.5537, 14.9805], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Eboli</strong><br>Altitudine: 17 m<br><a href='dati_2026/eboli_2026.html'>Scheda stazione</a>");
+                L.marker([41.28411, 14.47544], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Faicchio </strong><br>Altitudine: 304 m<br><a href='dati_2026/faicchio_2026.html'>Scheda stazione</a>");
+                L.marker([41.14042, 13.9617867], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Falciano del Massico</strong><br>Altitudine: 89 m<br><a href='dati_2026/falciano_2026.html'>Scheda stazione</a>");
+                L.marker([41.08291, 15.17212], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Flumeri</strong><br>Altitudine: 538 m<br><a href='dati_2026/flumeri_2026.html'>Scheda stazione</a>");
+                L.marker([41.23429, 15.13805], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Greci</strong><br>Altitudine: 641 m<br><a href='dati_2026/greci_2026.html'>Scheda stazione</a>");
+                L.marker([41.23811, 14.59716], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Guardia Sanframondi </strong><br>Altitudine: 173 m<br><a href='dati_2026/guardia_2026.html'>Scheda stazione</a>");
+                L.marker([40.8867, 14.62316], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Lauro - frazione Fontenovella</strong><br>Altitudine: 168 m<br><a href='dati_2026/fontenovella_2026.html'>Scheda stazione</a>");
+                L.marker([41.25763, 14.5285], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Massa di Faicchio </strong><br>Altitudine: 201 m<br><a href='dati_2026/massa-faicchio_2026.html'>Scheda stazione</a>");
+                L.marker([41.2544984, 14.4254881], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Montefredane</strong><br>Altitudine: 490 m<br><a href='dati_2026/montefredane_2026.html'>Scheda stazione</a>");
+                L.marker([40.84361, 15.0603], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Montella</strong><br>Altitudine: 528 m<br><a href='dati_2026/montella_2026.html'>Scheda stazione</a>");
+                L.marker([40.93396, 15.02507], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Montemarano</strong><br>Altitudine: 527 m<br><a href='dati_2026/montemarano_2026.html'>Scheda stazione</a>");
+                L.marker([41.0554, 14.88023], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Pietradefusi</strong><br>Altitudine: 341 m<br><a href='dati_2026/pietradefusi_2026.html'>Scheda stazione</a>");
+                L.marker([41.16609, 14.14974], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Pignataro Maggiore</strong><br>Altitudine: 44 m<br><a href='dati_2026/pignataro_2026.html'>Scheda stazione</a>");
+                L.marker([41.17376, 14.19227], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Pignataro Maggiore - PESSL</strong><br>Altitudine: 66 m<br><a href='dati_2026/pignataro2_2026.html'>Scheda stazione</a>");
+                L.marker([40.855632, 14.534187], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>San Gennaro Vesuviano</strong><br>Altitudine: 49 m<br><a href='dati_2026/san_gennaro_2026.html'>Scheda stazione</a>");
+                L.marker([41.21877, 14.63566], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>San Lorenzo Maggiore</strong><br>Altitudine: 72 m<br><a href='dati_2026/san-lorenzo-maggiore_2026.html'>Scheda stazione</a>");
+                L.marker([41.337227, 14.869518], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>San Marco dei Cavoti</strong><br>Altitudine: 724 m<br><a href='dati_2026/san_marco_2026.html'>Scheda stazione</a>");
+                L.marker([40.90281, 14.54667], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>San Paolo Bel Sito</strong><br>Altitudine: 50 m<br><a href='dati_2026/san-paolo_2026.html'>Scheda stazione</a>");
+                L.marker([41.25109, 14.65388], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Santa Paolina</strong><br>Altitudine: 355 m<br><a href='dati_2026/santa-paolina_2026.html'>Scheda stazione</a>");
+                L.marker([40.888333, 14.501111], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Saviano</strong><br>Altitudine: 45 m<br><a href='dati_2026/saviano_2026.html'>Scheda stazione</a>");
+                L.marker([40.59685, 15.13584], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Serre</strong><br>Altitudine: 82 m<br><a href='dati_2026/serre_2026.html'>Scheda stazione</a>");
+                L.marker([41.19769, 14.70527], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Torrecuso </strong><br>Altitudine: 172 m<br><a href='dati_2026/torrecuso_2026.html'>Scheda stazione</a>");
+                L.marker([41.12397, 14.19855], {
+                    icon: meteoIcon
+                }).addTo(map).bindPopup("<strong>Vitulazio</strong><br>Altitudine: 23 m<br><a href='dati_2026/vitulazio_2026.html'>Scheda stazione</a>");
+            </script>
+        </section>
+
+        <!-- Sezione Elenco Stazioni (TUTTE VISIBILI) -->
+        <section class="mb-5" id="elenco">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="mb-3 section-title">Elenco Completo delle Stazioni Agrometeorologiche</h3>
+                <span class="badge bg-primary">38 stazioni</span>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-hover">
+
+                    <thead>
+                        <tr>
+                            <th>stazione</th>
+                            <th>latitudine</th>
+                            <th>longitudine</th>
+                            <th>altitudine</th>
+                            <th>link</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Acerra (NA)</td>
+                            <td>40.96622</td>
+                            <td>14.42865</td>
+                            <td>26</td>
+                            <td><a href="dati_2026/acerra_2026.html" class="btn btn-sm btn-success" title="dati acerra">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Airola (BN)</td>
+                            <td>41.07381 </td>
+                            <td>14.59056 </td>
+                            <td>154</td>
+                            <td><a href="dati_2026/airola_2026.html" class="btn btn-sm btn-success" title="dati airola">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Alife (CE)</td>
+                            <td>41.34188 </td>
+                            <td>14.31833 </td>
+                            <td>163</td>
+                            <td><a href="dati_2026/alife_2026.html" class="btn btn-sm btn-success" title="dati alife">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Apice (BN)</td>
+                            <td>41.12759 </td>
+                            <td>14.97204 </td>
+                            <td>597</td>
+                            <td><a href="dati_2026/apice_2026.html" class="btn btn-sm btn-success" title="dati apice">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Barano d'Ischia (NA)</td>
+                            <td>40.72187 </td>
+                            <td>13.92841 </td>
+                            <td>204</td>
+                            <td><a href="dati_2026/barano_2026.html" class="btn btn-sm btn-success" title="dati barano">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Battipaglia (SA)</td>
+                            <td>40.5849 </td>
+                            <td>14.98146 </td>
+                            <td>46</td>
+                            <td><a href="dati_2026/battipaglia_2026.html" class="btn btn-sm btn-success" title="dati battipaglia">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Boscotrecase (NA)</td>
+                            <td>40.78803 </td>
+                            <td>14.46401 </td>
+                            <td>169</td>
+                            <td><a href="dati_2026/boscotrecase_2026.html" class="btn btn-sm btn-success" title="dati boscotrecase">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Capaccio - frazione Gromola (SA)</td>
+                            <td>40.47376</td>
+                            <td>14.98850</td>
+                            <td>11</td>
+                            <td><a href="dati_2026/gromola_2026.html" class="btn btn-sm btn-success" title="dati gromola">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Carinola (CE)</td>
+                            <td>41.1452 </td>
+                            <td>14.00037 </td>
+                            <td>13</td>
+                            <td><a href="dati_2026/carinola_2026.html" class="btn btn-sm btn-success" title="dati carinola">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Casalduni (BN)</td>
+                            <td>41.26533</td>
+                            <td>14.66433</td>
+                            <td>482</td>
+                            <td><a href="dati_2026/casalduni_2026.html" class="btn btn-sm btn-success" title="dati casalduni">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Casalnuovo loc. Casarea (NA)</td>
+                            <td>40.89044 </td>
+                            <td>14.35778 </td>
+                            <td>25</td>
+                            <td><a href="dati_2026/casarea_2026.html" class="btn btn-sm btn-success" title="dati casarea">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Casamarciano (NA)</td>
+                            <td>40.92611</td>
+                            <td>14.55638</td>
+                            <td>98</td>
+                            <td><a href="dati_2026/casamarciano_2026.html" class="btn btn-sm btn-success" title="dati casamarciano">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Castelvetere in Val Fortore (BN)</td>
+                            <td>41.42482 </td>
+                            <td>14.91501 </td>
+                            <td>769</td>
+                            <td><a href="dati_2026/castelvetere_2026.html" class="btn btn-sm btn-success" title="dati castelvetere">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Conca della Campania (CE)</td>
+                            <td>41.3669 </td>
+                            <td>14.00797 </td>
+                            <td>233</td>
+                            <td><a href="dati_2026/conca_2026.html" class="btn btn-sm btn-success" title="dati conca">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Controne (SA)</td>
+                            <td>40.51205 </td>
+                            <td>15.19664 </td>
+                            <td>116</td>
+                            <td><a href="dati_2026/controne_2026.html" class="btn btn-sm btn-success" title="dati controne">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Eboli (SA)</td>
+                            <td>40.5537 </td>
+                            <td>14.9805 </td>
+                            <td>17</td>
+                            <td><a href="dati_2026/eboli_2026.html" class="btn btn-sm btn-success" title="dati eboli">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Faicchio (BN)</td>
+                            <td>41.28411</td>
+                            <td>14.47544</td>
+                            <td>304</td>
+                            <td><a href="dati_2026/faicchio_2026.html" class="btn btn-sm btn-success" title="dati faicchio">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Falciano del Massico (CE)</td>
+                            <td>41.14042</td>
+                            <td>13.96178</td>
+                            <td>89</td>
+                            <td><a href="dati_2026/falciano_2026.html" class="btn btn-sm btn-success" title="dati falciano">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Flumeri (AV)</td>
+                            <td>41.08291</td>
+                            <td>15.17212</td>
+                            <td>538</td>
+                            <td><a href="dati_2026/flumeri_2026.html" class="btn btn-sm btn-success" title="dati flumeri">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Greci (AV)</td>
+                            <td>41.23429</td>
+                            <td>15.13805</td>
+                            <td>641</td>
+                            <td><a href="dati_2026/greci_2026.html" class="btn btn-sm btn-success" title="dati greci">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Guardia Sanframondi (BN)</td>
+                            <td>41.23811</td>
+                            <td>14.59716</td>
+                            <td>173</td>
+                            <td><a href="dati_2026/guardia_2026.html" class="btn btn-sm btn-success" title="dati guardia">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Lauro - frazione Fontenovella (AV)</td>
+                            <td>40.8867</td>
+                            <td>14.62316</td>
+                            <td>168</td>
+                            <td><a href="dati_2026/fontenovella_2026.html" class="btn btn-sm btn-success" title="dati lauro">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Massa di Faicchio (BN)</td>
+                            <td>41.25763</td>
+                            <td>14.5285</td>
+                            <td>201</td>
+                            <td><a href="dati_2026/massa-faicchio_2026.html" class="btn btn-sm btn-success" title="dati massa">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Montefredane (AV)</td>
+                            <td>41.25449</td>
+                            <td>14.42548</td>
+                            <td>490</td>
+                            <td><a href="dati_2026/montefredane_2026.html" class="btn btn-sm btn-success" title="dati montefredane">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Montella (AV)</td>
+                            <td>40.84361</td>
+                            <td>15.0603</td>
+                            <td>528</td>
+                            <td><a href="dati_2026/montella_2026.html" class="btn btn-sm btn-success" title="dati montella">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Montemarano (AV)</td>
+                            <td>40.93396</td>
+                            <td>15.02507</td>
+                            <td>527</td>
+                            <td><a href="dati_2026/montemarano_2026.html" class="btn btn-sm btn-success" title="dati montemarano">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Pietradefusi (AV)</td>
+                            <td>41.0554</td>
+                            <td>14.88023</td>
+                            <td>341</td>
+                            <td><a href="dati_2026/pietradefusi_2026.html" class="btn btn-sm btn-success" title="dati pietradefusi">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Pignataro Maggiore (CE)</td>
+                            <td>41.16609</td>
+                            <td>14.14974</td>
+                            <td>44</td>
+                            <td><a href="dati_2026/pignataro_2026.html" class="btn btn-sm btn-success" title="dati pignataro">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Pignataro Maggiore - PESSL (CE)</td>
+                            <td>41.17376</td>
+                            <td>14.19227</td>
+                            <td>66</td>
+                            <td><a href="dati_2026/pignataro2_2026.html" class="btn btn-sm btn-success" title="dati pignataro PESSL">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>San Gennaro Vesuviano (NA)</td>
+                            <td>40.85563</td>
+                            <td>14.53418</td>
+                            <td>49</td>
+                            <td><a href="dati_2026/san_gennaro_2026.html" class="btn btn-sm btn-success" title="dati san gennaro">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>San Lorenzo Maggiore (BN)</td>
+                            <td>41.21877</td>
+                            <td>14.63566</td>
+                            <td>72</td>
+                            <td><a href="dati_2026/san_lorenzo_2026.html" class="btn btn-sm btn-success" title="dati san lorenzo maggiore">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>San Marco dei Cavoti (BN)</td>
+                            <td>41.33722</td>
+                            <td>14.86951</td>
+                            <td>724</td>
+                            <td><a href="dati_2026/san_marco_2026.html" class="btn btn-sm btn-success" title="dati san marco dei cavoti">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>San Paolo Bel Sito (NA)</td>
+                            <td>40.90281</td>
+                            <td>14.54667</td>
+                            <td>50</td>
+                            <td><a href="dati_2026/san-paolo_2026.html" class="btn btn-sm btn-success" title="dati san paolo belsito">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Santa Paolina (AV)</td>
+                            <td>41.25109</td>
+                            <td>14.65388</td>
+                            <td>355</td>
+                            <td><a href="dati_2026/santa-paolina_2026.html" class="btn btn-sm btn-success" title="dati santa paolina">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Saviano (NA)</td>
+                            <td>40.88833</td>
+                            <td>14.50111</td>
+                            <td>45</td>
+                            <td><a href="dati_2026/saviano_2026.html" class="btn btn-sm btn-success" title="dati saviano">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Serre (SA)</td>
+                            <td>40.59685</td>
+                            <td>15.13584</td>
+                            <td>82</td>
+                            <td><a href="dati_2026/serre_2026.html" class="btn btn-sm btn-success" title="dati serre">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Torrecuso (BN)</td>
+                            <td>41.19769</td>
+                            <td>14.70527</td>
+                            <td>172</td>
+                            <td><a href="dati_2026/torrecuso_2026.html" class="btn btn-sm btn-success" title="dati torrecuso">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+                        <tr>
+                            <td>Vitulazio (CE)</td>
+                            <td>41.12397</td>
+                            <td>14.19855</td>
+                            <td>23</td>
+                            <td><a href="dati_2026/vitulazio_2026.html" class="btn btn-sm btn-success" title="dati vitulazio">
+                                        <i class="bi bi-box-arrow-right"></i> <span class="d-none d-md-inline">vai alla pagina</span>
+                                    </a></td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Tabella Dati Aggregati -->
+        <section class="mb-5" id="aggregati">
+            <h3 class="section-title">Dati settimanali aggregati</h3>
+
+            <div class="list-group my-4">
+                <a href="dati_2026/bagnatura_2026.html" class="list-group-item list-group-item-action">Bagnatura fogliare</a>
+                <a href="dati_2026/direzione_2026.html" class="list-group-item list-group-item-action">Direzione media del vento</a>
+                <a href="dati_2026/pressione_2026.html" title="pressione media" class="list-group-item list-group-item-action">Pressione atmosferica media giornaliera</a>
+                <a href="dati_2026/pioggia_2026.html" title="pioggia" class="list-group-item list-group-item-action">Pioggia giornaliera</a>
+                <a href="dati_2026/radiazione_2026.html" class="list-group-item list-group-item-action">Radiazione solare</a>
+                <a href="dati_2026/raffiche_2026.html" class="list-group-item list-group-item-action">Raffiche di vento</a>
+                <a href="dati_2026/temperatura_aria_2026.html" class="list-group-item list-group-item-action">Temperatura aria</a>
+                <a href="dati_2026/temperatura_suolo_2026.html" class="list-group-item list-group-item-action">Temperatura  suolo</a>
+                <a href="dati_2026/umidita_atmosferica_2026.html" class="list-group-item list-group-item-action">Umidità atmosferica</a>
+                <a href="dati_2026/umidita_terreno_2026.html" class="list-group-item list-group-item-action">Umidità del terreno</a>
+                <a href="dati_2026/velocita_vento_2026.html" class="list-group-item list-group-item-action">Velocità del vento</a>
+
+            </div>
+        </section>
+
+        <!-- Dati mensili -->
+        <section class="mb-5" id="mensili">
+            <h3 class="section-title">Dati mensili</h3>
+
+            <div class="list-group my-4">
+                <a href="dati_2026/dati/ottobre_2026.zip" class="list-group-item list-group-item-action" title="dati ottobre"><i class="bi bi-file-zip-fill me-2" aria-hidden="true"></i>ottobre 2026 (zip 545 Kb)</a>
+                <a href="dati_2026/dati/settembre_2026.zip" class="list-group-item list-group-item-action" title="dati settembre"><i class="bi bi-file-zip-fill me-2" aria-hidden="true"></i>settembre 2026 (zip 463 Kb)</a>
+                <a href="dati_2026/dati/agosto_2026.zip" class="list-group-item list-group-item-action" title="dati agosto"><i class="bi bi-file-zip-fill me-2" aria-hidden="true"></i>agosto 2026 (zip 471 Kb)</a>
+                <a href="dati_2026/dati/luglio_2026.zip" class="list-group-item list-group-item-action" title="dati luglio"><i class="bi bi-file-zip-fill me-2" aria-hidden="true"></i>luglio 2026 (zip 586 Kb)</a>
+                <a href="dati_2026/dati/giugno_2026.zip" class="list-group-item list-group-item-action" title="dati giugno"><i class="bi bi-file-zip-fill me-2" aria-hidden="true"></i>giugno 2026 (zip 465 Kb)</a>
+
+                <a href="dati_2026/dati/maggio_2026.zip" class="list-group-item list-group-item-action" title="dati maggio"><i class="bi bi-file-zip-fill me-2" aria-hidden="true"></i>maggio 2026 (zip 482 Kb)</a>
+                <a href="dati_2026/dati/aprile_2026.zip" class="list-group-item list-group-item-action" title="dati aprile"><i class="bi bi-file-zip-fill me-2" aria-hidden="true"></i>aprile 2026 (zip 524 Kb)</a>
+                <a href="dati_2026/dati/marzo_2026.zip" class="list-group-item list-group-item-action" title="dati marzo"><i class="bi bi-file-zip-fill me-2" aria-hidden="true"></i>marzo 2026 (zip 569 Kb)</a>
+                <a href="dati_2026/dati/febbraio_2026.zip" class="list-group-item list-group-item-action" title="dati febbraio"><i class="bi bi-file-zip-fill me-2" aria-hidden="true"></i>febbraio 2026 (zip 445 Kb)</a>
+                <a href="dati_2026/dati/gennaio_2026.zip" class="list-group-item list-group-item-action" title="dati gennaio"><i class="bi bi-file-zip-fill me-2" aria-hidden="true"></i>gennaio 2026 (zip 592 Kb)</a>
+
+            </div>
+        </section>
+
+    </div>
+    <footer class="py-3 mt-3 bg-dark">
+        <div class="container ">
+            <p class="m-0 text-center text-white ">ultimo aggiornamento 8 luglio 2026</p>
+        </div>
+
+    </footer>
+
+    <script src="../js5/bootstrap.bundle.min.js "></script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-1099399-1 "></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'UA-1099399-1');
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+name: Aggiorna dati meteo
+
+on:
+  schedule:
+    # ogni giorno alle 6:23 UTC: i dati della settimana escono il martedì,
+    # i controlli giornalieri recuperano anche file ripubblicati o in ritardo
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+    inputs:
+      anni:
+        description: 'Anni da (ri)scaricare, es. 2020-2025 (vuoto = anno corrente)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aggiorna-dati
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Test del parser
+        run: npm test
+
+      - name: Scarica i dati
+        env:
+          ANNI: ${{ inputs.anni }}
+        run: |
+          if [ -n "$ANNI" ]; then
+            node scripts/aggiorna.ts --anni "$ANNI"
+          else
+            node scripts/aggiorna.ts
+          fi
+
+      - name: Salva le modifiche
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Nessun dato nuovo."
+          else
+            git commit -m "Dati aggiornati $(date -u +%Y-%m-%d)"
+            git push
+          fi
