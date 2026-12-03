@@ -5,28 +5,13 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 type Sonda = { regione: string; nome: string; url: string; tipo?: 'ckan' | 'socrata' | 'grezzo' };
 
 const SONDE: Sonda[] = [
-  // Secondo giro: portali spostati o da approfondire
-  // Emilia-Romagna: dati.arpae.it è passato a Opendatasoft (Huwise)
-  { regione: 'Emilia-Romagna', nome: 'Catalogo meteo', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22meteo%22)&limit=30&select=dataset_id,metas.default.title,metas.default.modified,metas.default.license' },
-  { regione: 'Emilia-Romagna', nome: 'Catalogo agrometeo', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22agrometeo%22)&limit=20&select=dataset_id,metas.default.title,metas.default.modified,metas.default.license' },
-  { regione: 'Emilia-Romagna', nome: 'Catalogo stazioni', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22stazioni%22)&limit=20&select=dataset_id,metas.default.title,metas.default.modified,metas.default.license' },
-  // Alto Adige: API spostata su geoservices
-  { regione: 'Alto Adige', nome: 'Sensori stazione 86900MS', url: 'https://geoservices.buergernetz.bz.it/services/meteo/v1/sensors?station_code=86900MS' },
-  { regione: 'Alto Adige', nome: 'Serie temperatura nov 2025', url: 'https://geoservices.buergernetz.bz.it/services/meteo/v1/timeseries?station_code=86900MS&sensor_code=LT&date_from=20251101&date_to=20251102' },
-  { regione: 'Alto Adige', nome: 'Serie temperatura giu 2023', url: 'https://geoservices.buergernetz.bz.it/services/meteo/v1/timeseries?station_code=86900MS&sensor_code=LT&date_from=20230601&date_to=20230602' },
-  { regione: 'Alto Adige', nome: 'Stazioni (numero)', url: 'https://geoservices.buergernetz.bz.it/services/meteo/v1/stations?output_format=JSON' },
-  // Lombardia: anagrafica e archivi per grandezza
-  { regione: 'Lombardia', nome: 'Anagrafica sensori (campione)', url: 'https://www.dati.lombardia.it/resource/nf78-nj6b.json?$limit=3' },
-  { regione: 'Lombardia', nome: 'Anagrafica: tipi di sensore', url: 'https://www.dati.lombardia.it/resource/nf78-nj6b.json?$select=tipologia,count(*)&$group=tipologia' },
-  { regione: 'Lombardia', nome: 'Archivio temperatura dal 2021 (metadati)', url: 'https://www.dati.lombardia.it/api/views/w9wd-u6jh.json', tipo: 'socrata' },
-  { regione: 'Lombardia', nome: 'Archivio temperatura dal 2021 (campione)', url: 'https://www.dati.lombardia.it/resource/w9wd-u6jh.json?$limit=3' },
-  { regione: 'Lombardia', nome: 'Catalogo precipitazione/bagnatura/radiazione', url: 'https://www.dati.lombardia.it/api/catalog/v1?q=precipitazione%20dal%202021&limit=10' },
-  // Piemonte, Toscana, FVG, Calabria: link utili nelle pagine
-  { regione: 'Piemonte', nome: 'Pagina rete agrometeorologica (link)', url: 'https://www.regione.piemonte.it/web/temi/agricoltura/agroambiente-meteo-suoli/rete-agrometeorologica-piemonte-ram', tipo: 'grezzo' },
-  { regione: 'Piemonte', nome: 'Catalogo dati.piemonte.it', url: 'https://www.dati.piemonte.it/#/catalogo?search=agrometeorologia', tipo: 'grezzo' },
-  { regione: 'Toscana', nome: 'SIR home (link)', url: 'https://www.sir.toscana.it/', tipo: 'grezzo' },
-  { regione: 'Friuli VG', nome: 'Sito OSMER (link)', url: 'https://www.meteo.fvg.it/', tipo: 'grezzo' },
-  { regione: 'Calabria', nome: 'Dati storici (link e iframe)', url: 'https://www.cfd.calabria.it/index.php/dati-stazioni/dati-storici', tipo: 'grezzo' },
+  // Terzo giro: Emilia-Romagna (portale Opendatasoft/Huwise e Dext3r)
+  { regione: 'Emilia-Romagna', nome: 'Catalogo: meteo', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22meteo%22)&limit=40' },
+  { regione: 'Emilia-Romagna', nome: 'Catalogo: agrometeo', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22agrometeo%22)&limit=20' },
+  { regione: 'Emilia-Romagna', nome: 'Catalogo: stazioni', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22stazioni%22)&limit=20' },
+  { regione: 'Emilia-Romagna', nome: 'Catalogo: ERG5', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22erg5%22)&limit=20' },
+  { regione: 'Emilia-Romagna', nome: 'Dext3r (pagina)', url: 'https://simc.arpae.it/dext3r/', tipo: 'grezzo' },
+  { regione: 'Emilia-Romagna', nome: 'Guida open data meteo-clima', url: 'https://www.arpae.it/it/temi-ambientali/clima/dati-e-indicatori/open-data-meteo-clima', tipo: 'grezzo' },
 ];
 
 const UA = { 'user-agent': 'meteo-dati-verifica/1.0 (+https://github.com/alessandroazzurretti-web/meteo-dati)' };
@@ -103,6 +88,11 @@ async function main() {
         } else if (/json/i.test(r.tipo) || /^[\[{]/.test(r.testo.trim())) {
           try {
             const j = JSON.parse(r.testo);
+            if (j.results?.[0]?.dataset_id) {
+              out.push(`Dataset trovati: ${j.total_count}`, '', '| id | titolo | licenza | modificato | record |', '|---|---|---|---|---|');
+              for (const d of j.results) { const m = d.metas?.default ?? {}; out.push(`| ${d.dataset_id} | ${String(m.title ?? '').replace(/\|/g, '/')} | ${m.license ?? ''} | ${String(m.modified ?? m.data_processed ?? '').slice(0, 10)} | ${m.records_count ?? ''} |`); }
+              continue;
+            }
             const arr = Array.isArray(j) ? j : j.result?.results ?? j.results ?? j.features ?? null;
             if (arr) {
               out.push(`Elementi: ${j.result?.count ?? j.resultSetSize ?? arr.length}`);
@@ -116,7 +106,7 @@ async function main() {
     } catch (e) { out.push('**Errore:** ' + String((e as Error)?.cause ?? e)); }
   }
   mkdirSync('verifica', { recursive: true });
-  writeFileSync('verifica/rapporto-2.md', out.join('\n') + '\n');
+  writeFileSync('verifica/rapporto-3.md', out.join('\n') + '\n');
   console.log(out.join('\n'));
 }
 main();
