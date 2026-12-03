@@ -1,7 +1,11 @@
 {
  "formato": 1,
- "aggiornato": "2026-12-02T20:42:13.727Z",
+ "aggiornato": "2026-12-03T13:39:24.929Z",
  "fonte": "Regione Campania – rete agrometeorologica regionale (agricoltura.regione.campania.it/meteo)",
+ "fonti": {
+  "Campania": "Regione Campania – rete agrometeorologica regionale (agricoltura.regione.campania.it/meteo)",
+  "Emilia-Romagna": "Arpae Emilia-Romagna, Struttura IdroMeteoClima – rete agrometeorologica, dati osservati (dati-simc.arpae.it), CC BY 4.0"
+ },
  "nota": "Dati GIORNALIERI. Colonne <parametro>.<val|min|max>; val = media del giorno (totale per pioggia, bagnatura, ET0).",
  "stazioni": "stazioni.json",
  "parametri": "parametri.json",

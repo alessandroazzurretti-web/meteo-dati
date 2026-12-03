@@ -70,7 +70,7 @@ interface StazioneOut extends StazioneIndice {
   primoGiorno?: string; ultimoGiorno?: string; giorniPerAnno: Record<string, number>;
 }
 const stazioni: Record<string, StazioneOut> = Object.fromEntries(
-  leggiJson<StazioneOut[]>('stazioni.json', []).filter((s) => !NON_STAZIONI.test(s.codice)).map((s) => [s.codice, s]),
+  leggiJson<StazioneOut[]>('stazioni.json', []).filter((s) => !NON_STAZIONI.test(s.codice) && !(s as { regione?: string }).regione).map((s) => [s.codice, s]),
 );
 interface Errore { codice?: string; url: string; errore: string }
 const errori: Errore[] = [];
@@ -303,6 +303,9 @@ function scrivi() {
   // manifest e riepilogo per stazione da tutti i file presenti
   const manifest: Record<string, { sha1: string; bytes: number; giorni: number; da: string; a: string; colonne: string[] }> = {};
   for (const s of Object.values(stazioni)) { s.parametri = []; s.anni = []; s.giorniPerAnno = {}; delete s.primoGiorno; delete s.ultimoGiorno; }
+  // stazioni di altre regioni, scritte dai loro convertitori (scripts/arpae.ts → stazioni-er.json)
+  const altre: Record<string, StazioneOut> = Object.fromEntries(leggiJson<(StazioneIndice & { chiave?: string })[]>('stazioni-er.json', [])
+    .map(({ chiave: _c, ...e }) => [e.codice, { ...e, strumenti: [], fileBase: [], attiva: true, parametri: [], anni: [], giorniPerAnno: {} } as StazioneOut]));
   if (existsSync(GIORNI))
     for (const codice of readdirSync(GIORNI).sort())
       for (const f of readdirSync(join(GIORNI, codice)).filter((x) => x.endsWith('.csv')).sort()) {
@@ -312,7 +315,7 @@ function scrivi() {
         const giorni = righe.slice(1).map((r) => r.slice(0, 10));
         const path = `giorni/${codice}/${f}`;
         manifest[path] = { sha1: createHash('sha1').update(txt).digest('hex'), bytes: Buffer.byteLength(txt), giorni: giorni.length, da: giorni[0], a: giorni[giorni.length - 1], colonne };
-        const s = stazioni[codice];
+        const s = stazioni[codice] ?? altre[codice];
         if (!s) continue;
         const anno = +f.slice(0, 4);
         s.anni.push(anno);
@@ -321,7 +324,9 @@ function scrivi() {
         if (!s.primoGiorno || giorni[0] < s.primoGiorno) s.primoGiorno = giorni[0];
         if (!s.ultimoGiorno || giorni[giorni.length - 1] > s.ultimoGiorno) s.ultimoGiorno = giorni[giorni.length - 1];
       }
-  const elenco = Object.values(stazioni).sort((a, b) => a.comune.localeCompare(b.comune, 'it'));
+  const limiteAttiva = new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10);
+  for (const s of Object.values(altre)) s.attiva = !!s.ultimoGiorno && s.ultimoGiorno >= limiteAttiva;
+  const elenco = [...Object.values(stazioni), ...Object.values(altre).filter((s) => s.anni.length)].sort((a, b) => a.comune.localeCompare(b.comune, 'it'));
   for (const s of elenco) s.parametri.sort((a, b) => ordinaColonne(a + '.val', b + '.val'));
 
   const parametri = leggiJson<Record<string, unknown>>('parametri.json', {});
@@ -343,6 +348,10 @@ function scrivi() {
     formato: 1,
     aggiornato: adesso(),
     fonte: 'Regione Campania – rete agrometeorologica regionale (agricoltura.regione.campania.it/meteo)',
+    fonti: {
+      Campania: 'Regione Campania – rete agrometeorologica regionale (agricoltura.regione.campania.it/meteo)',
+      'Emilia-Romagna': 'Arpae Emilia-Romagna, Struttura IdroMeteoClima – rete agrometeorologica, dati osservati (dati-simc.arpae.it), CC BY 4.0',
+    },
     nota: 'Dati GIORNALIERI. Colonne <parametro>.<val|min|max>; val = media del giorno (totale per pioggia, bagnatura, ET0).',
     stazioni: 'stazioni.json',
     parametri: 'parametri.json',
@@ -354,7 +363,7 @@ mkdirSync(GIORNI, { recursive: true });
 // prima l'anno corrente (fissa i codici delle stazioni), poi gli anni passati dal più recente
 anni.sort((a, b) => (a === annoCorrente ? -1 : b === annoCorrente ? 1 : b - a));
 if (!anni.includes(annoCorrente) && !Object.keys(stazioni).length) anni.unshift(annoCorrente);
-for (const y of anni) await anno(y);
+if (!args.includes('--solo-indice')) for (const y of anni) await anno(y);
 scrivi();
 console.log(`\nrichieste: ${richieste}, file aggiornati: ${toccati.size}, errori: ${errori.length}`);
 for (const e of errori.slice(0, 30)) console.log(' !', e.codice ?? '', e.url, '→', e.errore);

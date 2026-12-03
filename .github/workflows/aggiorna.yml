@@ -5,6 +5,9 @@ on:
     # ogni giorno alle 6:23 UTC: i dati della settimana escono il martedì,
     # i controlli giornalieri recuperano anche file ripubblicati o in ritardo
     - cron: '23 6 * * *'
+  push:
+    branches: [main]
+    paths: ['scripts/arpae.ts']
   workflow_dispatch:
     inputs:
       anni:
@@ -35,6 +38,11 @@ jobs:
 
       - name: Test del parser
         run: npm test
+
+      - name: Emilia-Romagna (Arpae, rete agrometeo)
+        continue-on-error: true
+        timeout-minutes: 60
+        run: node scripts/arpae.ts
 
       - name: Scarica i dati
         env:
