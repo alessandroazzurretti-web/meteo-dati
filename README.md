@@ -33,6 +33,20 @@ CSV: una riga per giorno, colonne `parametro.stat` dove `stat` è `val` (media o
 Esempio: `data,t_aria.val,t_aria.min,t_aria.max,ur.val,…,pioggia.val,bagnatura.val`.
 Unità: °C, %, mm, minuti (bagnatura), m/s, W/m², hPa. Valori vuoti = dato mancante.
 
+## Emilia-Romagna
+
+`scripts/arpae.ts` legge i file mensili dei dati osservati di Arpae-SIMC
+(`dati-simc.arpae.it/opendata/osservati/meteo/storico/AAAA-MM.json.gz`, formato DB-All.e, un valore ogni 15 minuti,
+licenza CC BY 4.0), tiene solo la rete agrometeorologica (`agrmet`, 34 stazioni) e scrive i CSV giornalieri
+in `data/giorni/er-<nome>/` con l'elenco in `data/stazioni-er.json`. `aggiorna.ts` li unisce a `stazioni.json` e al manifest.
+Ogni giorno si rielaborano solo i mesi ripubblicati (stato in `data/arpae-stato.json`); `--da AAAA-MM` rielabora da un mese.
+Il giorno è quello civile italiano e si scrive solo con almeno 80 quarti d'ora validi.
+
+## Confronto con i dati di modello
+
+`scripts/confronto-modello.ts` confronta le stazioni della Campania con l'archivio storico Open-Meteo negli stessi punti
+(rapporto in `verifica/confronto-modello.md`, dati in `data/confronto-modello.json`).
+
 ## Note
 
 - Dal 2020 la Regione pubblica un file per stazione; prima un file per parametro (non importato).
