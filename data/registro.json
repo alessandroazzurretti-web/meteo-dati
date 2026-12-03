@@ -11655,6 +11655,11 @@
   "quando": "2026-12-02T20:25:41.246Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Acerra-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:48:56.331Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Airola-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:25:46.116Z",
@@ -11678,6 +11683,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Airola-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:25:44.915Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Airola-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:48:56.855Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Alife-01.xlsx": {
@@ -11705,6 +11715,11 @@
   "quando": "2026-12-02T20:25:46.404Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Alife-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:48:57.374Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Apice-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:25:49.037Z",
@@ -11728,6 +11743,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Apice-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:25:47.860Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Apice-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:48:58.378Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Battipaglia-23.xlsx": {
@@ -11775,6 +11795,11 @@
   "quando": "2026-12-02T20:25:50.834Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Battipaglia-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:48:59.773Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Boscotrecase-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:25:54.780Z",
@@ -11798,6 +11823,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Boscotrecase-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:25:53.550Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Boscotrecase-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:00.416Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Carinola-01.xlsx": {
@@ -11825,6 +11855,11 @@
   "quando": "2026-12-02T20:25:56.561Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Carinola-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:01.685Z",
+  "giorni": 6
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Casalduni-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:25:59.220Z",
@@ -11848,6 +11883,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Casalduni-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:25:58.040Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Casalduni-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:02.442Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Casamarciano-01.xlsx": {
@@ -11875,6 +11915,11 @@
   "quando": "2026-12-02T20:26:00.985Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Casamarciano-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:03.837Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Casarea-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:00.702Z",
@@ -11898,6 +11943,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Casarea-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:25:59.504Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Casarea-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:03.201Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Castel_Vetere_VF-01.xlsx": {
@@ -11925,6 +11975,11 @@
   "quando": "2026-12-02T20:26:02.482Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Castel_Vetere_VF-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:04.473Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Conca_della_Campania-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:05.166Z",
@@ -11948,6 +12003,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Conca_della_Campania-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:03.965Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Conca_della_Campania-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:05.109Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Controne-01.xlsx": {
@@ -11975,6 +12035,11 @@
   "quando": "2026-12-02T20:26:05.467Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Controne-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:05.747Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Eboli-Improsta-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:08.187Z",
@@ -11998,6 +12063,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Eboli-Improsta-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:06.960Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Eboli-Improsta-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:06.383Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Faicchio-01.xlsx": {
@@ -12030,6 +12100,11 @@
   "quando": "2026-12-02T20:26:08.486Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Faicchio-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:07.018Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Falciano_del_Massico-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:11.775Z",
@@ -12053,6 +12128,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Falciano_del_Massico-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:10.599Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Falciano_del_Massico-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:07.652Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Fiaiano-15.xlsx": {
@@ -12080,6 +12160,11 @@
   "quando": "2026-12-02T20:25:49.339Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Fiaiano-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:48:59.138Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Flumeri-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:13.279Z",
@@ -12103,6 +12188,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Flumeri-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:12.065Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Flumeri-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:08.416Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Fontenovella-01.xlsx": {
@@ -12130,6 +12220,11 @@
   "quando": "2026-12-02T20:26:16.507Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Fontenovella-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:10.937Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Greci-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:14.754Z",
@@ -12153,6 +12248,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Greci-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:13.562Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Greci-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:09.056Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Gromola-01.xlsx": {
@@ -12180,6 +12280,11 @@
   "quando": "2026-12-02T20:25:55.082Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Gromola-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:01.049Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Guardia_Sanframondi-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:16.218Z",
@@ -12203,6 +12308,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Guardia_Sanframondi-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:15.036Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Guardia_Sanframondi-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:10.178Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Massa_di_Faicchio-01.xlsx": {
@@ -12230,6 +12340,11 @@
   "quando": "2026-12-02T20:26:18.008Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Massa_di_Faicchio-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:11.938Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Montefredane-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:20.714Z",
@@ -12253,6 +12368,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Montefredane-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:19.518Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Montefredane-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:12.695Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Montella-01.xlsx": {
@@ -12290,6 +12410,11 @@
   "quando": "2026-12-02T20:26:21.003Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Montella-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:13.454Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Montemarano-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:24.388Z",
@@ -12315,6 +12440,11 @@
   "quando": "2026-12-02T20:26:23.141Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Montemarano-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:14.213Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Pietradefusi-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:25.887Z",
@@ -12338,6 +12468,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Pietradefusi-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:24.681Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Pietradefusi-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:14.851Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Pignataro%20Maggiore-bis-11.xlsx": {
@@ -12393,6 +12528,16 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Pignataro_Maggiore-47_bis.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:27.675Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Pignataro_Maggiore-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:15.502Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Pignataro_Maggiore-48_bis.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:15.893Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Pignataro_Maggiore-bis-09.xlsx": {
@@ -12460,6 +12605,11 @@
   "quando": "2026-12-02T20:26:31.660Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/San_Gennaro_Vesuviano-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:16.650Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/San_Lorenzo_Maggiore-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:34.310Z",
@@ -12483,6 +12633,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/San_Lorenzo_Maggiore-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:33.138Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/San_Lorenzo_Maggiore-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:19.135Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/San_Marco_Cavoti-01.xlsx": {
@@ -12510,6 +12665,11 @@
   "quando": "2026-12-02T20:26:34.595Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/San_Marco_Cavoti-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:20.229Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/San_Paolo_Bel_Sito-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:37.353Z",
@@ -12533,6 +12693,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/San_Paolo_Bel_Sito-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:36.150Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/San_Paolo_Bel_Sito-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:21.113Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Santa_Paolina-01.xlsx": {
@@ -12560,6 +12725,11 @@
   "quando": "2026-12-02T20:26:37.655Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Santa_Paolina-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:21.886Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Saviano-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:40.359Z",
@@ -12583,6 +12753,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Saviano-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:39.151Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Saviano-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:22.763Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Serre-01.xlsx": {
@@ -12610,6 +12785,11 @@
   "quando": "2026-12-02T20:26:40.659Z",
   "giorni": 7
  },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Serre-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:23.522Z",
+  "giorni": 7
+ },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Torrecuso-01.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:43.340Z",
@@ -12633,6 +12813,11 @@
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Torrecuso-47.xlsx": {
   "ok": true,
   "quando": "2026-12-02T20:26:42.141Z",
+  "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Torrecuso-48.xlsx": {
+  "ok": true,
+  "quando": "2026-12-03T13:49:24.299Z",
   "giorni": 7
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Vitulazio-01.xlsx": {
@@ -12659,6 +12844,12 @@
   "ok": true,
   "quando": "2026-12-02T20:26:43.626Z",
   "giorni": 7
+ },
+ "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Vitulazio-48.xlsx": {
+  "ok": false,
+  "quando": "2026-12-03T13:49:24.684Z",
+  "errore": "Error: file non trovato (404)",
+  "tentativi": 1
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/agosto_2026.zip": {
   "ok": true,

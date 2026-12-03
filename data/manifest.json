@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "aggiornato": "2026-12-03T13:39:24.929Z",
+ "aggiornato": "2026-12-03T13:49:24.838Z",
  "fonte": "Regione Campania – rete agrometeorologica regionale (agricoltura.regione.campania.it/meteo)",
  "fonti": {
   "Campania": "Regione Campania – rete agrometeorologica regionale (agricoltura.regione.campania.it/meteo)",
@@ -218,11 +218,11 @@
    ]
   },
   "giorni/acerra/2026.csv": {
-   "sha1": "79b7627809c4355c69ffa747f72d23d00aa68d12",
-   "bytes": 32307,
-   "giorni": 285,
+   "sha1": "d5e51d124d88552c390274f78b3df508eea34866",
+   "bytes": 33095,
+   "giorni": 292,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -452,11 +452,11 @@
    ]
   },
   "giorni/airola/2026.csv": {
-   "sha1": "eb749e87529af3ba1e85c794a8689bb3cfe2dd0d",
-   "bytes": 31540,
-   "giorni": 326,
+   "sha1": "6baa4026c77b8a35aa63ba19e3d91d6d4ec3cedd",
+   "bytes": 32135,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -710,11 +710,11 @@
    ]
   },
   "giorni/alife/2026.csv": {
-   "sha1": "b3ffc127b1cf4bc5923912e3b619f4cde8a6bcab",
-   "bytes": 48468,
-   "giorni": 326,
+   "sha1": "62bc6d7933bf0ffa1fe0f9b065ffb61c90fda8f7",
+   "bytes": 49506,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -950,11 +950,11 @@
    ]
   },
   "giorni/apice/2026.csv": {
-   "sha1": "de8b7ed6c523ef12eae7e1a55e58c8a05961e32e",
-   "bytes": 36181,
-   "giorni": 326,
+   "sha1": "f9f721fd245056d6677ea41a3460bd7c6063fa02",
+   "bytes": 36925,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -1163,11 +1163,11 @@
    ]
   },
   "giorni/barano/2026.csv": {
-   "sha1": "536e3ca534eb272f6ff220c6d24bceed45689697",
-   "bytes": 24133,
-   "giorni": 229,
+   "sha1": "93c7c7e45f44e0bdff7730e5acdd0c04850e2a27",
+   "bytes": 24950,
+   "giorni": 236,
    "da": "2026-04-08",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -1409,11 +1409,11 @@
    ]
   },
   "giorni/battipaglia/2026.csv": {
-   "sha1": "2dc6ae601f6d0143a78000b2ae122bd9f5b53c60",
-   "bytes": 41171,
-   "giorni": 326,
+   "sha1": "07232db4ceeb413a6b5a09d1201023d4807e2216",
+   "bytes": 42068,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -1658,11 +1658,11 @@
    ]
   },
   "giorni/boscotrecase/2026.csv": {
-   "sha1": "bdca00ba10133d90be41bcc291a8092dd0e7de3a",
-   "bytes": 41156,
-   "giorni": 326,
+   "sha1": "6fb81b44a988e5bd78989a8828452cf45beb67e3",
+   "bytes": 42047,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -1907,11 +1907,11 @@
    ]
   },
   "giorni/carinola/2026.csv": {
-   "sha1": "17022b0b02dfa25fdf2e00076bf51da4c1c4d7d1",
-   "bytes": 37446,
-   "giorni": 323,
+   "sha1": "34a40e0685cd53419a3131a9657134307e8836b1",
+   "bytes": 38014,
+   "giorni": 329,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -2132,11 +2132,11 @@
    ]
   },
   "giorni/casalduni/2026.csv": {
-   "sha1": "8df4ada20c1bdde104326aac60b10827bb34ea6a",
-   "bytes": 27663,
-   "giorni": 326,
+   "sha1": "4bbb22cc1c8e42fd598baee49fcd33fbeea8eaa7",
+   "bytes": 28269,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -2270,11 +2270,11 @@
    ]
   },
   "giorni/casamarciano/2026.csv": {
-   "sha1": "307954e429e0413628f29ddefdbbec728803214e",
-   "bytes": 36860,
-   "giorni": 326,
+   "sha1": "5745fd35837a6a693421e5d28c3c05b23104a90f",
+   "bytes": 37584,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -2504,11 +2504,11 @@
    ]
   },
   "giorni/casarea/2026.csv": {
-   "sha1": "5dd470569e4fa440d1079d3dcd30c6996af1fb81",
-   "bytes": 37047,
-   "giorni": 326,
+   "sha1": "2761eaedb7fbe045bb11b10fa4de88e2cb477555",
+   "bytes": 37856,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -2759,11 +2759,11 @@
    ]
   },
   "giorni/castelvetere/2026.csv": {
-   "sha1": "4c842bfbb43a5b02c842d45454d5cedbadb0c8af",
-   "bytes": 42981,
-   "giorni": 326,
+   "sha1": "482255cb6674eb34a1d20da3d58ef4d29c1e9191",
+   "bytes": 43878,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -3023,11 +3023,11 @@
    ]
   },
   "giorni/conca/2026.csv": {
-   "sha1": "8d02864a45867a7118f17396dbc129306aee4030",
-   "bytes": 46337,
-   "giorni": 326,
+   "sha1": "cab1c91a1d9d4f645cb184c791511551df674b9f",
+   "bytes": 47333,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -3263,11 +3263,11 @@
    ]
   },
   "giorni/controne/2026.csv": {
-   "sha1": "5ca68fc9f0ca8d5f09fd751ff7bc203e85b696dd",
-   "bytes": 36048,
-   "giorni": 326,
+   "sha1": "42f479a14c5e320596dd61136cd4f17896c3acee",
+   "bytes": 36761,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -3521,11 +3521,11 @@
    ]
   },
   "giorni/eboli/2026.csv": {
-   "sha1": "a7dcf4309e04c6298c728f896613a0247aca02f4",
-   "bytes": 46840,
-   "giorni": 326,
+   "sha1": "b7966736509263c856b83d3e6c375f26021a45da",
+   "bytes": 47872,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -3560,6 +3560,3814 @@
     "pressione.val",
     "pressione.min",
     "pressione.max"
+   ]
+  },
+  "giorni/er-albareto/2020.csv": {
+   "sha1": "43a8447a4ccfdfc85db4e7af9afde25db240ff28",
+   "bytes": 6528,
+   "giorni": 326,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-albareto/2021.csv": {
+   "sha1": "dba2c1f6b532e20c911f375b3a8b343c829d250c",
+   "bytes": 6179,
+   "giorni": 310,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-albareto/2022.csv": {
+   "sha1": "280f753361e58cfcd22cde13ed20ee6c62c52f32",
+   "bytes": 3292,
+   "giorni": 165,
+   "da": "2022-01-03",
+   "a": "2022-12-30",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-albareto/2023.csv": {
+   "sha1": "6ac764485f86f191005d7025226b95801cca1c66",
+   "bytes": 111,
+   "giorni": 2,
+   "da": "2023-01-09",
+   "a": "2023-01-10",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-albareto/2024.csv": {
+   "sha1": "b1e02fa389892411041fcabb04d7b99461a4f6a8",
+   "bytes": 9063,
+   "giorni": 232,
+   "da": "2024-05-14",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-albareto/2025.csv": {
+   "sha1": "e6bed3b8a5cbf6ff4fc58f51520a63e39789ebe1",
+   "bytes": 13798,
+   "giorni": 360,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-albareto/2026.csv": {
+   "sha1": "266eb35f510b41e6dea1f6a6fce6906c377ada36",
+   "bytes": 7406,
+   "giorni": 192,
+   "da": "2026-01-01",
+   "a": "2026-10-22",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-brisighella/2020.csv": {
+   "sha1": "97dc4e16318b7cd4415102b662bab1f53249b6c1",
+   "bytes": 7169,
+   "giorni": 363,
+   "da": "2020-01-01",
+   "a": "2020-12-28",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-brisighella/2021.csv": {
+   "sha1": "c93576f647ec5d254c9e29dc886c4abb40b41102",
+   "bytes": 6933,
+   "giorni": 351,
+   "da": "2021-01-15",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-brisighella/2022.csv": {
+   "sha1": "a21b68d7563bd7bf075333154b6b96876f2ee6a8",
+   "bytes": 6111,
+   "giorni": 309,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-brisighella/2023.csv": {
+   "sha1": "a791050119f07626b9ebcf9948a719994dbf0a15",
+   "bytes": 6956,
+   "giorni": 351,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-brisighella/2024.csv": {
+   "sha1": "e6b45f3aff8651a653835c9b8f04b34399d1dd9d",
+   "bytes": 11192,
+   "giorni": 350,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-brisighella/2025.csv": {
+   "sha1": "ab4d06d8fcb259a4c68c3723cdd13c20640ea23d",
+   "bytes": 9346,
+   "giorni": 243,
+   "da": "2025-01-01",
+   "a": "2025-09-03",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-brisighella/2026.csv": {
+   "sha1": "3adb3b6d2e0a450afc015721b727d3bc4b9fa629",
+   "bytes": 129,
+   "giorni": 2,
+   "da": "2026-09-12",
+   "a": "2026-09-18",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-carpineta/2020.csv": {
+   "sha1": "a37433bda8777a2a466d2b0b2dc68c0c73d6fab0",
+   "bytes": 3640,
+   "giorni": 183,
+   "da": "2020-02-07",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-carpineta/2021.csv": {
+   "sha1": "bb688ebbc8cf5f3b7ab3a84a060fe3874e1c4965",
+   "bytes": 2741,
+   "giorni": 136,
+   "da": "2021-01-01",
+   "a": "2021-11-24",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-carpineta/2022.csv": {
+   "sha1": "79e301d544750ccf04d9a0fb5f1a335b420975ec",
+   "bytes": 204,
+   "giorni": 7,
+   "da": "2022-05-12",
+   "a": "2022-05-18",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-carpineta/2024.csv": {
+   "sha1": "08123fc6979b25c5e33dfb0de5b5f41de59f3322",
+   "bytes": 10254,
+   "giorni": 265,
+   "da": "2024-04-11",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-carpineta/2025.csv": {
+   "sha1": "109315fb252785016cbe5f87d84e21ff3bd23005",
+   "bytes": 13532,
+   "giorni": 356,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-carpineta/2026.csv": {
+   "sha1": "3b4236393327fe0db14c176ccc857cdc5ed15bc8",
+   "bytes": 12828,
+   "giorni": 336,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-carpineti/2020.csv": {
+   "sha1": "54ae7047589279176bbbdc817ebcfad7fa227404",
+   "bytes": 6156,
+   "giorni": 310,
+   "da": "2020-01-01",
+   "a": "2020-11-19",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-carpineti/2021.csv": {
+   "sha1": "dd018597ff919f81c0421468852c2f9f17da89c2",
+   "bytes": 1982,
+   "giorni": 95,
+   "da": "2021-09-28",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-carpineti/2022.csv": {
+   "sha1": "9fb95f3376cc8a6a52828d0ac9fd3244afeb9f45",
+   "bytes": 7018,
+   "giorni": 355,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-carpineti/2023.csv": {
+   "sha1": "a4b1038d26340e2cc26c4add859f8de63b068dd8",
+   "bytes": 7253,
+   "giorni": 365,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-carpineti/2024.csv": {
+   "sha1": "ee4337693f313ae7620a73010066a9727f0187c6",
+   "bytes": 11195,
+   "giorni": 345,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-carpineti/2025.csv": {
+   "sha1": "c0160802ef351570b93824b7652e0dab962b7ffb",
+   "bytes": 13783,
+   "giorni": 364,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-carpineti/2026.csv": {
+   "sha1": "405de0eef9c50fa5cbe78102032d7afc9cf6128e",
+   "bytes": 11383,
+   "giorni": 298,
+   "da": "2026-01-01",
+   "a": "2026-10-27",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castel-san-pietro-arpa/2020.csv": {
+   "sha1": "30a829793538bede48756973ba4ea0dfff4a8923",
+   "bytes": 7243,
+   "giorni": 366,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castel-san-pietro-arpa/2021.csv": {
+   "sha1": "110bc289f17916610707e7e528be157b5c3829ed",
+   "bytes": 7209,
+   "giorni": 365,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castel-san-pietro-arpa/2022.csv": {
+   "sha1": "7ad3b2c76bd9e7d93337a38d92d48a6edf277107",
+   "bytes": 7200,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castel-san-pietro-arpa/2023.csv": {
+   "sha1": "cae3d15cbac7d362ce02d30a40403424f8adf93d",
+   "bytes": 7208,
+   "giorni": 365,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castel-san-pietro-arpa/2024.csv": {
+   "sha1": "0aa82a041300d23823b1a586b26ae2edbb315e6b",
+   "bytes": 10800,
+   "giorni": 336,
+   "da": "2024-01-02",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castel-san-pietro-arpa/2025.csv": {
+   "sha1": "8d5d0bd63e461d14f15f05b9f353d0fc233c4f88",
+   "bytes": 13961,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castel-san-pietro-arpa/2026.csv": {
+   "sha1": "f214efb1faafa83ed4766a3bebebd32ddfccb829",
+   "bytes": 12798,
+   "giorni": 336,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castelfranco-emilia/2020.csv": {
+   "sha1": "7f0cfda6a1be0531e28a0277f3168da49f589302",
+   "bytes": 7300,
+   "giorni": 365,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castelfranco-emilia/2021.csv": {
+   "sha1": "f48b1cfa37b7d27654a35b8f7d2a98700cdca5b3",
+   "bytes": 5258,
+   "giorni": 264,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castelfranco-emilia/2022.csv": {
+   "sha1": "fd2a111d570ed79f5618bd755c3fb9c8cf0e4f6c",
+   "bytes": 6667,
+   "giorni": 336,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castelfranco-emilia/2023.csv": {
+   "sha1": "bbda327e15f82370373ad038df0bad2d6091c127",
+   "bytes": 6259,
+   "giorni": 314,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castelfranco-emilia/2024.csv": {
+   "sha1": "eb49c56800ab59563060c1effbd1d211929707a2",
+   "bytes": 11330,
+   "giorni": 345,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castelfranco-emilia/2025.csv": {
+   "sha1": "408377149bc13f8accf84caf7d03e15205b1f90f",
+   "bytes": 13890,
+   "giorni": 360,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castelfranco-emilia/2026.csv": {
+   "sha1": "dd30e575664c83125ae1989b81ac9b23c36c8f40",
+   "bytes": 12674,
+   "giorni": 331,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castellazzo-villanova-d-arda/2020.csv": {
+   "sha1": "b4a8c68284ade1e0bb475d9c5e091817eee51069",
+   "bytes": 6369,
+   "giorni": 321,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castellazzo-villanova-d-arda/2021.csv": {
+   "sha1": "e06d0b16d74702c7cb455475d0c860ff04690bcc",
+   "bytes": 3781,
+   "giorni": 191,
+   "da": "2021-01-01",
+   "a": "2021-12-27",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castellazzo-villanova-d-arda/2022.csv": {
+   "sha1": "a74924f66b6bf6b2475db130198564074eb02966",
+   "bytes": 5975,
+   "giorni": 302,
+   "da": "2022-01-01",
+   "a": "2022-12-03",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castellazzo-villanova-d-arda/2023.csv": {
+   "sha1": "55688f2ad2e135c79bd11ac1ce0589dde0016881",
+   "bytes": 5779,
+   "giorni": 292,
+   "da": "2023-02-24",
+   "a": "2023-12-12",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castellazzo-villanova-d-arda/2024.csv": {
+   "sha1": "80c3d60acd3020b571a8fbb66583d51524b4d3ad",
+   "bytes": 8945,
+   "giorni": 232,
+   "da": "2024-05-14",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castellazzo-villanova-d-arda/2025.csv": {
+   "sha1": "16eaf3985972cd72272d0d7dde3e7ec87c7286fa",
+   "bytes": 13907,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castellazzo-villanova-d-arda/2026.csv": {
+   "sha1": "d2bcb4e1f97d47d8116b0dc4ea508d9ef24d3850",
+   "bytes": 12839,
+   "giorni": 336,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castelnovo-di-sotto/2020.csv": {
+   "sha1": "7d9da8a5a8f7fe7b9d6899b2235ff5f2334affac",
+   "bytes": 4244,
+   "giorni": 209,
+   "da": "2020-06-06",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castelnovo-di-sotto/2021.csv": {
+   "sha1": "82750ca8adfbc94f087565d7e06e82f979fda84a",
+   "bytes": 645,
+   "giorni": 29,
+   "da": "2021-01-01",
+   "a": "2021-01-29",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castelnovo-di-sotto/2022.csv": {
+   "sha1": "43e69b79d1dc99290969b50ed142ada4d1772cbc",
+   "bytes": 5053,
+   "giorni": 254,
+   "da": "2022-04-22",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castelnovo-di-sotto/2023.csv": {
+   "sha1": "df7b07bf0b273f9e13f4bec087fadda7851ef04f",
+   "bytes": 7238,
+   "giorni": 365,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castelnovo-di-sotto/2024.csv": {
+   "sha1": "91c4ba92ea609235bf1d44b3ae847f356f70f3c0",
+   "bytes": 11467,
+   "giorni": 360,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-castelnovo-di-sotto/2025.csv": {
+   "sha1": "40ca2e571c722e0b42024ef563c75913c4bc9360",
+   "bytes": 6848,
+   "giorni": 184,
+   "da": "2025-01-01",
+   "a": "2025-07-03",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cavriago/2020.csv": {
+   "sha1": "a992eeb16c76bc32b2bf4180734a3593cf84981b",
+   "bytes": 7307,
+   "giorni": 366,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cavriago/2021.csv": {
+   "sha1": "ef7d5c68dd76d5fb09c430422e53f3c21e717543",
+   "bytes": 3865,
+   "giorni": 194,
+   "da": "2021-01-01",
+   "a": "2021-07-13",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cavriago/2022.csv": {
+   "sha1": "b931bbf2c9d56da18a9be42fee23ecd7e1009744",
+   "bytes": 5989,
+   "giorni": 303,
+   "da": "2022-03-04",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cavriago/2023.csv": {
+   "sha1": "84bf4bbd15712a87516417f40d0f5d89a69cd3db",
+   "bytes": 7244,
+   "giorni": 365,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cavriago/2024.csv": {
+   "sha1": "f07e66a3056551301e8122c2888d0cfe1e16bebe",
+   "bytes": 11305,
+   "giorni": 352,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cavriago/2025.csv": {
+   "sha1": "cf535f369da69cf4b145e0f6736de37e205fca46",
+   "bytes": 13672,
+   "giorni": 359,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cavriago/2026.csv": {
+   "sha1": "7016bd0e34a42f6c2be4272d1c7f385edb5c5d2a",
+   "bytes": 12766,
+   "giorni": 336,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-copparo/2024.csv": {
+   "sha1": "4bce3490711d4c54a86421af1ee3df8b2e1ad818",
+   "bytes": 8024,
+   "giorni": 210,
+   "da": "2024-06-05",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-copparo/2025.csv": {
+   "sha1": "55251aa4c5e1dd7e8103ff9273eb4b5ba1e68ed1",
+   "bytes": 10069,
+   "giorni": 264,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-copparo/2026.csv": {
+   "sha1": "c3eaf3c0504d0d2d100a528ad6e30885dddf1718",
+   "bytes": 3705,
+   "giorni": 110,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-copparo-0/2020.csv": {
+   "sha1": "598e93b57ffe67f9c355669ca867ec55daa5a077",
+   "bytes": 5256,
+   "giorni": 265,
+   "da": "2020-01-01",
+   "a": "2020-09-23",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-copparo-0/2021.csv": {
+   "sha1": "50baed331e679879f6a256a2b4c0eabfa150f504",
+   "bytes": 2147,
+   "giorni": 105,
+   "da": "2021-09-18",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-copparo-0/2022.csv": {
+   "sha1": "37fbc2328bd7704616b855c237b7f602596786ac",
+   "bytes": 7229,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-copparo-0/2023.csv": {
+   "sha1": "bd60222c1ccea0523e0a036b59d59fab1ebec5aa",
+   "bytes": 6168,
+   "giorni": 311,
+   "da": "2023-01-01",
+   "a": "2023-11-07",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-copparo-0/2024.csv": {
+   "sha1": "77c406bbae8d5b79697397658d3a321edb049f7a",
+   "bytes": 2303,
+   "giorni": 112,
+   "da": "2024-01-25",
+   "a": "2024-05-15",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-correggio/2020.csv": {
+   "sha1": "8770ecb95d5f235694b97f0f54a2f1b94c414b7d",
+   "bytes": 7297,
+   "giorni": 366,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-correggio/2021.csv": {
+   "sha1": "e37f77d1b8fdff10fdb59ff48292819553efac0e",
+   "bytes": 7239,
+   "giorni": 365,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-correggio/2022.csv": {
+   "sha1": "95ff7b334c0d3dae260d0a83f1123a5cd2bfc5bc",
+   "bytes": 6675,
+   "giorni": 337,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-correggio/2023.csv": {
+   "sha1": "3ac5e23428de7a0323f9a61de6a3e72593d47585",
+   "bytes": 5434,
+   "giorni": 274,
+   "da": "2023-01-01",
+   "a": "2023-10-17",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-correggio/2024.csv": {
+   "sha1": "e0f08019161801bbe15706783e340cab9d8241df",
+   "bytes": 10291,
+   "giorni": 266,
+   "da": "2024-04-10",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-correggio/2025.csv": {
+   "sha1": "59e0e2e9e69303c3d32f027dc97c577d9c5983e1",
+   "bytes": 13892,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-correggio/2026.csv": {
+   "sha1": "94df16e1f1523142858f1b658d2bd135a99dfa6a",
+   "bytes": 12784,
+   "giorni": 336,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cortile-di-carpi/2020.csv": {
+   "sha1": "4ca81afacb2307561acd670137b94dc236db879b",
+   "bytes": 4601,
+   "giorni": 229,
+   "da": "2020-01-09",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cortile-di-carpi/2021.csv": {
+   "sha1": "a137415b1e6f4196168ae4d3826d32aeaf197f9b",
+   "bytes": 7232,
+   "giorni": 365,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cortile-di-carpi/2022.csv": {
+   "sha1": "dda77cbde27aa38a3bf0e74d99fb53fb259b639d",
+   "bytes": 7253,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cortile-di-carpi/2023.csv": {
+   "sha1": "76d76a37b2f918eb4c6f724968ef05cc94f1e070",
+   "bytes": 6937,
+   "giorni": 351,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cortile-di-carpi/2024.csv": {
+   "sha1": "399bfda623ab088c6f9c41780eefbe7cc16217f1",
+   "bytes": 11557,
+   "giorni": 360,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cortile-di-carpi/2025.csv": {
+   "sha1": "c9002e670d4836a7e4eb74a4f075c99e7b8cabae",
+   "bytes": 13178,
+   "giorni": 345,
+   "da": "2025-01-01",
+   "a": "2025-12-30",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cortile-di-carpi/2026.csv": {
+   "sha1": "43f693009b40a9412cba799f8a5f3335be6a4a17",
+   "bytes": 7635,
+   "giorni": 202,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cusercoli/2020.csv": {
+   "sha1": "707494c185516dd3c194bf90e4cea362b4b5e042",
+   "bytes": 7225,
+   "giorni": 366,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cusercoli/2021.csv": {
+   "sha1": "aed37aa563142b69e2d0a78ce4b54dd88f88aa4d",
+   "bytes": 7226,
+   "giorni": 365,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cusercoli/2022.csv": {
+   "sha1": "b851b3f8d49dbe997fa0753d714a2c6ccdb2e661",
+   "bytes": 7211,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cusercoli/2023.csv": {
+   "sha1": "93712bc45503673e22932750dddd7c909c0c1935",
+   "bytes": 7213,
+   "giorni": 364,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cusercoli/2024.csv": {
+   "sha1": "c9d3523a447fe79e5bcb9886225a6e663cd18492",
+   "bytes": 11246,
+   "giorni": 351,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cusercoli/2025.csv": {
+   "sha1": "313809f7e03c6abc564edb3eee1bd0a1463885a3",
+   "bytes": 13813,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-cusercoli/2026.csv": {
+   "sha1": "72ef0f843360cede1a37616f003759342e7936d3",
+   "bytes": 11491,
+   "giorni": 326,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-formigine/2021.csv": {
+   "sha1": "b53e82b3dc086890200011c863d6453dfb50f46f",
+   "bytes": 432,
+   "giorni": 19,
+   "da": "2021-06-22",
+   "a": "2021-08-10",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-formigine/2022.csv": {
+   "sha1": "6437f49d438ca4cba1f64caa2bbdfa0c341a0d61",
+   "bytes": 5083,
+   "giorni": 257,
+   "da": "2022-03-28",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-formigine/2023.csv": {
+   "sha1": "e93d347c8e05a84ed8656fbb28751dc81f68126d",
+   "bytes": 6748,
+   "giorni": 341,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-formigine/2024.csv": {
+   "sha1": "898b4bc48db617119d980e18b244e31c55c89431",
+   "bytes": 10558,
+   "giorni": 326,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-formigine/2025.csv": {
+   "sha1": "ea7e866a8285690a47178975162622209b687c25",
+   "bytes": 13855,
+   "giorni": 364,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-formigine/2026.csv": {
+   "sha1": "934174bbcb9517393083339dc2a2fb6a44f6f531",
+   "bytes": 12775,
+   "giorni": 336,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-gainago/2020.csv": {
+   "sha1": "a8a986587b9291b1ce7a2849dcb8f3aff2a3fada",
+   "bytes": 7327,
+   "giorni": 366,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-gainago/2021.csv": {
+   "sha1": "b4a03b8992e4a26643c7c3e6833f6e6cfeab3409",
+   "bytes": 7216,
+   "giorni": 365,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-gainago/2022.csv": {
+   "sha1": "186b0639b4d353193ac478d3ce9995f2acc88d50",
+   "bytes": 7220,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-gainago/2023.csv": {
+   "sha1": "69276578cc5830243b39e72d8ef2146e4c1f1fb6",
+   "bytes": 7221,
+   "giorni": 365,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-gainago/2024.csv": {
+   "sha1": "9ecd5fb2e1e5884d6509fa1cba13bed3cde3d1bb",
+   "bytes": 11269,
+   "giorni": 345,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-gainago/2025.csv": {
+   "sha1": "d34f3a3191468593f75de4118274ded7db314ae0",
+   "bytes": 13858,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-gainago/2026.csv": {
+   "sha1": "e8c99bc45a2f48b871dcb85492f38740d7a20598",
+   "bytes": 8902,
+   "giorni": 232,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-lavezzola/2020.csv": {
+   "sha1": "0a3aa4587c64cbc59e37101e231eeec481bb87d7",
+   "bytes": 7188,
+   "giorni": 360,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-lavezzola/2021.csv": {
+   "sha1": "223111fa3933368118ecb78075f16e38acd09de0",
+   "bytes": 7205,
+   "giorni": 363,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-lavezzola/2022.csv": {
+   "sha1": "e243ea68fee31262eebfd07c26b9b6ffc740094a",
+   "bytes": 7243,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-lavezzola/2023.csv": {
+   "sha1": "67c4b8058955bc73a731cf4a3e35b4307c4760c0",
+   "bytes": 2573,
+   "giorni": 127,
+   "da": "2023-01-01",
+   "a": "2023-05-17",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-lavezzola/2024.csv": {
+   "sha1": "96a078816e3914737159d6e83f28dec0de6a875a",
+   "bytes": 10121,
+   "giorni": 262,
+   "da": "2024-04-13",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-lavezzola/2025.csv": {
+   "sha1": "1040910a59ed31b5254acf2d680328a15ff9a5d6",
+   "bytes": 13942,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-lavezzola/2026.csv": {
+   "sha1": "3c834954398f3171fe240b0329a8f3c05180632f",
+   "bytes": 12199,
+   "giorni": 320,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mezzolara/2020.csv": {
+   "sha1": "bb6ab4e6e90383cb538aee0b9631e35f8d3ff0d2",
+   "bytes": 7297,
+   "giorni": 366,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mezzolara/2021.csv": {
+   "sha1": "5bfbf9ab13c42e50dc1dc7ec4930232c51fddbfe",
+   "bytes": 7230,
+   "giorni": 365,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mezzolara/2022.csv": {
+   "sha1": "d7cbaf2112d01ad6903dff73747689549fe7248a",
+   "bytes": 7239,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mezzolara/2023.csv": {
+   "sha1": "0011bbcf5f3786d5c5e044ed1c6e3f135e570eeb",
+   "bytes": 7212,
+   "giorni": 365,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mezzolara/2024.csv": {
+   "sha1": "f934dd518425009fab655488b209a3a000543dfa",
+   "bytes": 11168,
+   "giorni": 353,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mezzolara/2025.csv": {
+   "sha1": "36827c8318132f87efb57076d2014607faf7b178",
+   "bytes": 13956,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mezzolara/2026.csv": {
+   "sha1": "7f6ea513d65a636b24fe38296e6d3c79a9280022",
+   "bytes": 12845,
+   "giorni": 336,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirabello/2020.csv": {
+   "sha1": "f24724f8dc13452a8b51238fdb06b0c423bb9678",
+   "bytes": 7165,
+   "giorni": 360,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirabello/2021.csv": {
+   "sha1": "96e3c594767e413373cbb3a3ce122f814b3ff669",
+   "bytes": 7155,
+   "giorni": 362,
+   "da": "2021-01-01",
+   "a": "2021-12-28",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirabello/2022.csv": {
+   "sha1": "1b5f51dc499e65c6ba9217da538ded5738dc18e2",
+   "bytes": 7215,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirabello/2023.csv": {
+   "sha1": "608654b6b58743ed98e00ac319cb0a4ae5624c8a",
+   "bytes": 7117,
+   "giorni": 359,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirabello/2024.csv": {
+   "sha1": "0c05d39c5366f58cca62b16f7aafc31c534d1cb6",
+   "bytes": 10699,
+   "giorni": 330,
+   "da": "2024-01-10",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirabello/2025.csv": {
+   "sha1": "9da4a6150d1e7dfbb6f640e3fe30ff0a34730f2d",
+   "bytes": 13795,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirabello/2026.csv": {
+   "sha1": "fa3052fa471a4ae9c09a52725856fe435361b71b",
+   "bytes": 12848,
+   "giorni": 336,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirandola/2020.csv": {
+   "sha1": "dca511ff78cad726ac8a8157bbf93fc649eb3bc1",
+   "bytes": 7243,
+   "giorni": 363,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirandola/2021.csv": {
+   "sha1": "3e282ef406dbcce96693fecc40e724ec569623ed",
+   "bytes": 7258,
+   "giorni": 365,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirandola/2022.csv": {
+   "sha1": "28e4507ec95c46729d3fed484ba4635834217604",
+   "bytes": 7238,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirandola/2023.csv": {
+   "sha1": "5dd9393bae015129dd74e97671859f3fd8ca4658",
+   "bytes": 6386,
+   "giorni": 322,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirandola/2024.csv": {
+   "sha1": "8cd9fbe59d103c218263099d2c93e3d007a0632f",
+   "bytes": 10849,
+   "giorni": 343,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirandola/2025.csv": {
+   "sha1": "0a840d7df93e938ef77993d8d2f788d585bb7c27",
+   "bytes": 13428,
+   "giorni": 352,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-mirandola/2026.csv": {
+   "sha1": "6b3ca1d0c33e0eb4e40d3ac570a11b3ddee2f5b9",
+   "bytes": 12752,
+   "giorni": 334,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-modigliana-arpa/2022.csv": {
+   "sha1": "a9343116d1b589597e43582d19eefadc9d4c0103",
+   "bytes": 1192,
+   "giorni": 59,
+   "da": "2022-06-10",
+   "a": "2022-11-01",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-modigliana-arpa/2024.csv": {
+   "sha1": "db236252ddad183768778792999b0f87d2a2c14a",
+   "bytes": 9337,
+   "giorni": 241,
+   "da": "2024-04-11",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-modigliana-arpa/2025.csv": {
+   "sha1": "78da2d6319fd3339a8454820cac404604be94ad5",
+   "bytes": 13132,
+   "giorni": 364,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-modigliana-arpa/2026.csv": {
+   "sha1": "8ba579f1b89984198a88319c8c6e34fe56b93c5c",
+   "bytes": 8084,
+   "giorni": 327,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-montefiorino/2021.csv": {
+   "sha1": "243789c1d9f2a307de8c2453d0d160d5a99e330c",
+   "bytes": 4111,
+   "giorni": 205,
+   "da": "2021-05-06",
+   "a": "2021-11-26",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-montefiorino/2022.csv": {
+   "sha1": "75625b2caf8ba2ed15da1d419320adc50e7c93e5",
+   "bytes": 5582,
+   "giorni": 278,
+   "da": "2022-03-29",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-montefiorino/2023.csv": {
+   "sha1": "2ca08ae77c4f1a0a6dc32884b93b25d97bc0f2c1",
+   "bytes": 1579,
+   "giorni": 77,
+   "da": "2023-01-01",
+   "a": "2023-03-18",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-montefiorino/2024.csv": {
+   "sha1": "9dcaa13f61b14af9527c18d78b7b099df17b37bf",
+   "bytes": 10223,
+   "giorni": 265,
+   "da": "2024-04-10",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-montefiorino/2025.csv": {
+   "sha1": "900a89af92dd7fa76650096388dc0a4e7dfa1274",
+   "bytes": 13792,
+   "giorni": 362,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-montefiorino/2026.csv": {
+   "sha1": "e85840ef2e9124f4fd098eb057fce5695b5b4268",
+   "bytes": 12666,
+   "giorni": 334,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-morciano/2020.csv": {
+   "sha1": "bf285a0e7dba9f8bc6911ae8ac2974d581b21096",
+   "bytes": 5696,
+   "giorni": 288,
+   "da": "2020-01-01",
+   "a": "2020-12-19",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-morciano/2021.csv": {
+   "sha1": "3a405d84ca89f9d984953b343303b3cb8f7b631e",
+   "bytes": 4270,
+   "giorni": 214,
+   "da": "2021-06-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-morciano/2022.csv": {
+   "sha1": "b8d54ef283523dadd1f7d9f0e452b3ea4f84ff06",
+   "bytes": 7206,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-morciano/2023.csv": {
+   "sha1": "185e3bcf77730c6b6714ef5d0be56780437e7348",
+   "bytes": 7224,
+   "giorni": 365,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-morciano/2024.csv": {
+   "sha1": "ae06eb06eb2b5ad474e7de98a4478acd06482e0b",
+   "bytes": 10508,
+   "giorni": 329,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-morciano/2025.csv": {
+   "sha1": "e41c9b18b6203b34359495c5dda4e6efca60a3ba",
+   "bytes": 13722,
+   "giorni": 360,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-morciano/2026.csv": {
+   "sha1": "bf6b7e27fa570c59778f334349fae09a0ecc918e",
+   "bytes": 12203,
+   "giorni": 318,
+   "da": "2026-01-01",
+   "a": "2026-12-01",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-padulle-sala-bolognese/2020.csv": {
+   "sha1": "fde4f513b511160ab70f5cb817e07b8fa9812f42",
+   "bytes": 7226,
+   "giorni": 362,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-padulle-sala-bolognese/2021.csv": {
+   "sha1": "27e9ed19d900339684522c76c512bdc2d9c77f70",
+   "bytes": 7183,
+   "giorni": 362,
+   "da": "2021-01-01",
+   "a": "2021-12-28",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-padulle-sala-bolognese/2022.csv": {
+   "sha1": "dfb461f0fad2398deaa384ad01b1d16f1d980f49",
+   "bytes": 7138,
+   "giorni": 361,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-padulle-sala-bolognese/2023.csv": {
+   "sha1": "178f10d34003a48455d77a7edd68f82f7ca67146",
+   "bytes": 7204,
+   "giorni": 365,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-padulle-sala-bolognese/2024.csv": {
+   "sha1": "372d55337b7d7f96cd05d90cdebc6547e8b354d9",
+   "bytes": 11094,
+   "giorni": 353,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-padulle-sala-bolognese/2025.csv": {
+   "sha1": "3b4c290237ef59d66bef4bd00ba18761ab6832c2",
+   "bytes": 13973,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-padulle-sala-bolognese/2026.csv": {
+   "sha1": "fcc1771779d945bcec703555881028d940aea7e9",
+   "bytes": 12895,
+   "giorni": 336,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-pieve-di-cusignano/2020.csv": {
+   "sha1": "360e581850a4cda654352264287a6d981731b385",
+   "bytes": 7251,
+   "giorni": 366,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-pieve-di-cusignano/2021.csv": {
+   "sha1": "4fdd9add0c6d4279829e1fcf3f9ee753e4438733",
+   "bytes": 2957,
+   "giorni": 148,
+   "da": "2021-01-01",
+   "a": "2021-09-25",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-pieve-di-cusignano/2022.csv": {
+   "sha1": "34b389390a99c6eb34762cb47a1c9ed4ba9de6f9",
+   "bytes": 6828,
+   "giorni": 347,
+   "da": "2022-01-19",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-pieve-di-cusignano/2023.csv": {
+   "sha1": "fdf6f81d4170c752fc0309b0ed62461b2d3ac728",
+   "bytes": 7179,
+   "giorni": 365,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-pieve-di-cusignano/2024.csv": {
+   "sha1": "c0078510beb49487596f488e2a587eb9ec4d5000",
+   "bytes": 11954,
+   "giorni": 354,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-pieve-di-cusignano/2025.csv": {
+   "sha1": "53f5ca50ccf2bc9ee2044a766b732bdc514e91cd",
+   "bytes": 13822,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-pieve-di-cusignano/2026.csv": {
+   "sha1": "5996bc7d114a3b9e28781b24c02d0d37ebec12de",
+   "bytes": 12137,
+   "giorni": 321,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-bolognese/2020.csv": {
+   "sha1": "1e30484e3c97aedb254fc2f3b674f3a7eda150a7",
+   "bytes": 7285,
+   "giorni": 366,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-bolognese/2021.csv": {
+   "sha1": "9235356371a436ce6a9f4d403c9a20fc631c22f2",
+   "bytes": 5077,
+   "giorni": 255,
+   "da": "2021-01-01",
+   "a": "2021-12-24",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-bolognese/2022.csv": {
+   "sha1": "0a045caf7abb62749c6ae7a602684da9513c982d",
+   "bytes": 7205,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-bolognese/2023.csv": {
+   "sha1": "51c6159f41ceb2762d31d6939dd89f214c8e13b2",
+   "bytes": 7241,
+   "giorni": 365,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-bolognese/2024.csv": {
+   "sha1": "76cff1bdf01603e3e324146fa10297eb0ffad411",
+   "bytes": 11195,
+   "giorni": 355,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-bolognese/2025.csv": {
+   "sha1": "6e4319642cc810d6397fec9013b8c305c83b390a",
+   "bytes": 13946,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-bolognese/2026.csv": {
+   "sha1": "e57317fe42bdbb70ce2d27cc59e82458151d2823",
+   "bytes": 12862,
+   "giorni": 336,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-sul-santerno/2020.csv": {
+   "sha1": "a73bab2a4ee46502760f4a8f3e37f9f444fc3c59",
+   "bytes": 7196,
+   "giorni": 361,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-sul-santerno/2021.csv": {
+   "sha1": "75195f68221a730a715f77807214e6b4025dad04",
+   "bytes": 6935,
+   "giorni": 348,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-sul-santerno/2022.csv": {
+   "sha1": "473768c5359ccbb7674c147874b87ed777bc124c",
+   "bytes": 6726,
+   "giorni": 337,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-sul-santerno/2023.csv": {
+   "sha1": "9938d79b59c853583dab79d9d0011f0fa11416dc",
+   "bytes": 7121,
+   "giorni": 358,
+   "da": "2023-01-08",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-sul-santerno/2024.csv": {
+   "sha1": "32edf50bbc01bc9f4d99c7ca68868f3a3a81323d",
+   "bytes": 11008,
+   "giorni": 334,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-sul-santerno/2025.csv": {
+   "sha1": "dd62f654b2c6b5106a0834f9870e5a08c7070941",
+   "bytes": 13914,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-agata-sul-santerno/2026.csv": {
+   "sha1": "4405b2fee6126ec21b7a8a6d994d49473bb41218",
+   "bytes": 12804,
+   "giorni": 336,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-antonio-arpa/2020.csv": {
+   "sha1": "c803efc0209d4dff55a100c1e99aaf4882a13121",
+   "bytes": 7299,
+   "giorni": 366,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-antonio-arpa/2021.csv": {
+   "sha1": "7028afe93bea4f51dcb717fc044318e12074d67c",
+   "bytes": 7244,
+   "giorni": 365,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-antonio-arpa/2022.csv": {
+   "sha1": "6f42966491f7d959f41d2aa558f560f3cccc6877",
+   "bytes": 7243,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-antonio-arpa/2023.csv": {
+   "sha1": "c9b8ad28aef0856c8590294064e1fca3cb85c396",
+   "bytes": 7235,
+   "giorni": 365,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-antonio-arpa/2024.csv": {
+   "sha1": "cc0a15d9e0a8c29f866c080d004af8661de9be17",
+   "bytes": 11326,
+   "giorni": 358,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-antonio-arpa/2025.csv": {
+   "sha1": "ced4d598eaba275157a33d7b447a79f382ce219a",
+   "bytes": 13782,
+   "giorni": 362,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-antonio-arpa/2026.csv": {
+   "sha1": "9d847ee35f783d36c1c819d2b52f5dbb40140a53",
+   "bytes": 10407,
+   "giorni": 272,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-felice-sul-panaro/2020.csv": {
+   "sha1": "1fe6d0755e8ca8f5d34f96b481e6b954a665dafa",
+   "bytes": 4933,
+   "giorni": 248,
+   "da": "2020-01-01",
+   "a": "2020-09-23",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-felice-sul-panaro/2021.csv": {
+   "sha1": "f9a5aa71431a84d8a83b8dbf458c48010220674a",
+   "bytes": 5329,
+   "giorni": 268,
+   "da": "2021-03-18",
+   "a": "2021-12-29",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-felice-sul-panaro/2022.csv": {
+   "sha1": "9deb65985cec155857e4180551b733cf80555157",
+   "bytes": 7156,
+   "giorni": 361,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-felice-sul-panaro/2023.csv": {
+   "sha1": "1168c8f0573febc882ed8983e0876e7131cec7a0",
+   "bytes": 6906,
+   "giorni": 349,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-felice-sul-panaro/2024.csv": {
+   "sha1": "75e58f4b3997ea9772d4bc57f395fc72593e5f32",
+   "bytes": 11216,
+   "giorni": 355,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-felice-sul-panaro/2025.csv": {
+   "sha1": "acd61bb01267a0551f8709b915d8b260d20ff353",
+   "bytes": 13937,
+   "giorni": 364,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-felice-sul-panaro/2026.csv": {
+   "sha1": "fe41742e95547614428c92805e8d16eeeca7be27",
+   "bytes": 12780,
+   "giorni": 336,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-nicolo/2020.csv": {
+   "sha1": "4ef3ab8371b0642e3d64b945144fb6c99618ec37",
+   "bytes": 6950,
+   "giorni": 348,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-nicolo/2021.csv": {
+   "sha1": "98f0f9f9ded6e439a7ac1a39cce08689d1398d54",
+   "bytes": 7142,
+   "giorni": 360,
+   "da": "2021-01-01",
+   "a": "2021-12-26",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-nicolo/2022.csv": {
+   "sha1": "d684eebda7fbdda85790ba69ba1f9d81f43cccae",
+   "bytes": 5334,
+   "giorni": 271,
+   "da": "2022-01-19",
+   "a": "2022-11-09",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-nicolo/2023.csv": {
+   "sha1": "19cc5a3adf39eb1e422032565dfc4e223acfcc7c",
+   "bytes": 6139,
+   "giorni": 311,
+   "da": "2023-02-24",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-nicolo/2024.csv": {
+   "sha1": "9515372f57bcb8c1d18530634e41c87d166849f4",
+   "bytes": 11207,
+   "giorni": 344,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-nicolo/2025.csv": {
+   "sha1": "88117fb6c4435614170c10972c17887b91ec723a",
+   "bytes": 14054,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-nicolo/2026.csv": {
+   "sha1": "5cbd2f680c1eec2482a4a9fa33f01188eea453b7",
+   "bytes": 12708,
+   "giorni": 333,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-pietro-in-vincoli/2020.csv": {
+   "sha1": "3b308397dc0f87a4f02d8a56a76b812f39db1c01",
+   "bytes": 7291,
+   "giorni": 366,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-pietro-in-vincoli/2021.csv": {
+   "sha1": "95e0bb95a0d0228a9698eab7827f4e770e04d650",
+   "bytes": 5002,
+   "giorni": 249,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-pietro-in-vincoli/2022.csv": {
+   "sha1": "0ebd0a0937dd36c22da8fefd477a7b4141c25223",
+   "bytes": 7275,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-pietro-in-vincoli/2023.csv": {
+   "sha1": "5abba613e1321d01fd405fd43b6e46342b8309e5",
+   "bytes": 7242,
+   "giorni": 365,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-pietro-in-vincoli/2024.csv": {
+   "sha1": "7f6800f511127be35ba972a5f7896ace97080bc4",
+   "bytes": 11446,
+   "giorni": 359,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-pietro-in-vincoli/2025.csv": {
+   "sha1": "5c8c1fb244c5c3e34576d0c1bf120b04c0e2846b",
+   "bytes": 14101,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-s-pietro-in-vincoli/2026.csv": {
+   "sha1": "f97f2850c1523788814671541935aee8e2fe5781",
+   "bytes": 12952,
+   "giorni": 336,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sasso-morelli/2020.csv": {
+   "sha1": "6a10ee5031289195af9a0815fe785fc57bdb3b7c",
+   "bytes": 5622,
+   "giorni": 283,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sasso-morelli/2021.csv": {
+   "sha1": "4b521df0f231e4f9f1db1927117edf0afba108ef",
+   "bytes": 7190,
+   "giorni": 364,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sasso-morelli/2022.csv": {
+   "sha1": "f40aa609739594be600554e6cb0e881a65fd9125",
+   "bytes": 7207,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sasso-morelli/2023.csv": {
+   "sha1": "c2b516980db8f56e0377dd44d8e0b623fe532633",
+   "bytes": 7031,
+   "giorni": 358,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sasso-morelli/2024.csv": {
+   "sha1": "0e61cd6f162d8850677a5d251e5a1a79d2e08556",
+   "bytes": 10952,
+   "giorni": 353,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sasso-morelli/2025.csv": {
+   "sha1": "4e7887b2668b762d2e8f0face19866ead4698fbb",
+   "bytes": 13867,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sasso-morelli/2026.csv": {
+   "sha1": "937044a57c07403ad847e3b182d27b9d8206b7ed",
+   "bytes": 3880,
+   "giorni": 107,
+   "da": "2026-01-01",
+   "a": "2026-11-22",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sellarino-voghiera/2020.csv": {
+   "sha1": "ca804c2cef729d0d7ec61cbbd438e5b59f3fc459",
+   "bytes": 3486,
+   "giorni": 175,
+   "da": "2020-01-01",
+   "a": "2020-09-23",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sellarino-voghiera/2021.csv": {
+   "sha1": "3e336108af9da3c896a8cfd35f8e59f9790ae5a9",
+   "bytes": 834,
+   "giorni": 38,
+   "da": "2021-11-24",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sellarino-voghiera/2022.csv": {
+   "sha1": "df36ab64dfb23e75a3a6117ad97bb9d9e459b790",
+   "bytes": 6989,
+   "giorni": 352,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sellarino-voghiera/2023.csv": {
+   "sha1": "c136e4cfb7c1368988b710a3d494722e469927c8",
+   "bytes": 6974,
+   "giorni": 352,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sellarino-voghiera/2024.csv": {
+   "sha1": "7354f2c495c9a40a519d42e211fd8ddd9b40cc88",
+   "bytes": 9301,
+   "giorni": 272,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sellarino-voghiera/2025.csv": {
+   "sha1": "77e38f74cc92b692469e04e360bf728c13877cca",
+   "bytes": 13552,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-sellarino-voghiera/2026.csv": {
+   "sha1": "184b1c5fb9b0ec029d0438a984b660db6f90f3b3",
+   "bytes": 7604,
+   "giorni": 298,
+   "da": "2026-01-01",
+   "a": "2026-11-25",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-vergiano/2020.csv": {
+   "sha1": "df201579a362ae6aea66d3ce0db4cebe19a486e4",
+   "bytes": 7288,
+   "giorni": 366,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-vergiano/2021.csv": {
+   "sha1": "b3dc8164fce65ceaea2b26782aeff148417d5387",
+   "bytes": 6127,
+   "giorni": 310,
+   "da": "2021-01-01",
+   "a": "2021-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-vergiano/2022.csv": {
+   "sha1": "dfc8905f32544e537feb6ca8e60ffcfdd258240e",
+   "bytes": 7248,
+   "giorni": 365,
+   "da": "2022-01-01",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-vergiano/2023.csv": {
+   "sha1": "63efedece9995ce24cafe000ae1efe4b2e9f7960",
+   "bytes": 6814,
+   "giorni": 342,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-vergiano/2024.csv": {
+   "sha1": "1a30e8e87c13c55048dc0f19d3d68688d2ebebb9",
+   "bytes": 11270,
+   "giorni": 351,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-vergiano/2025.csv": {
+   "sha1": "34fe341471ef71a8d3a7e8dbf9545092ebbaa6b7",
+   "bytes": 14041,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-vergiano/2026.csv": {
+   "sha1": "c268407ce9bacf563a8a370fb47c02d1c513da9b",
+   "bytes": 11890,
+   "giorni": 312,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-zibello/2020.csv": {
+   "sha1": "8aca62525aa060a7e98509472d75af9792ddf559",
+   "bytes": 7188,
+   "giorni": 360,
+   "da": "2020-01-01",
+   "a": "2020-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-zibello/2021.csv": {
+   "sha1": "618044c8f4534fcf3e944b809f6d770c01cb469d",
+   "bytes": 5650,
+   "giorni": 286,
+   "da": "2021-01-01",
+   "a": "2021-12-14",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-zibello/2022.csv": {
+   "sha1": "56814826bb9129ecee59196c832f210ba3b2442f",
+   "bytes": 7016,
+   "giorni": 354,
+   "da": "2022-01-07",
+   "a": "2022-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-zibello/2023.csv": {
+   "sha1": "599168d1789415e3299ea89e5c8aede44be7e213",
+   "bytes": 6678,
+   "giorni": 337,
+   "da": "2023-01-01",
+   "a": "2023-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-zibello/2024.csv": {
+   "sha1": "e05ddd5b1cef63dbb46ffad2ff2f07fb21a26342",
+   "bytes": 11238,
+   "giorni": 339,
+   "da": "2024-01-01",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-zibello/2025.csv": {
+   "sha1": "152c23b1d59ceab9e2d218b2e35b6ec6c626c222",
+   "bytes": 13987,
+   "giorni": 365,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-zibello/2026.csv": {
+   "sha1": "313b2c3aca2570f5524f81fc74ea63a9bdeae3f4",
+   "bytes": 12810,
+   "giorni": 333,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-zola-predosa/2020.csv": {
+   "sha1": "f7b99fe716e23d8f0634647bd696f00a9e303a33",
+   "bytes": 154,
+   "giorni": 4,
+   "da": "2020-11-18",
+   "a": "2020-11-21",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-zola-predosa/2022.csv": {
+   "sha1": "3903e1e9ee8645c588572556462e3554ff19b759",
+   "bytes": 549,
+   "giorni": 24,
+   "da": "2022-04-21",
+   "a": "2022-12-28",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-zola-predosa/2023.csv": {
+   "sha1": "1b32c1bd6839cab718e8b3f546f1ee2d44784eca",
+   "bytes": 92,
+   "giorni": 1,
+   "da": "2023-01-09",
+   "a": "2023-01-09",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-zola-predosa/2024.csv": {
+   "sha1": "830b5078f4da6a289481b7c2e947451043eb1c64",
+   "bytes": 10485,
+   "giorni": 272,
+   "da": "2024-04-04",
+   "a": "2024-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-zola-predosa/2025.csv": {
+   "sha1": "75c126b67b5fef61e81454a60f2a638427c1c349",
+   "bytes": 13853,
+   "giorni": 364,
+   "da": "2025-01-01",
+   "a": "2025-12-31",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
+   ]
+  },
+  "giorni/er-zola-predosa/2026.csv": {
+   "sha1": "3fe305724a1b36ad8d9f0309c892a0b9057e2ce3",
+   "bytes": 11994,
+   "giorni": 315,
+   "da": "2026-01-01",
+   "a": "2026-12-02",
+   "colonne": [
+    "t_aria.val",
+    "t_aria.min",
+    "t_aria.max",
+    "ur.val",
+    "ur.min",
+    "ur.max",
+    "pioggia.val"
    ]
   },
   "giorni/faicchio/2019.csv": {
@@ -3725,11 +7533,11 @@
    ]
   },
   "giorni/faicchio/2026.csv": {
-   "sha1": "091b0c046f57f984b1a340733f5047b7f0dce42a",
-   "bytes": 33416,
-   "giorni": 325,
+   "sha1": "c9d636e57e79f50180adb70ecc8de8f0e3232236",
+   "bytes": 34239,
+   "giorni": 332,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -3935,11 +7743,11 @@
    ]
   },
   "giorni/falciano/2026.csv": {
-   "sha1": "512accd42d20393e7a85a4d8d915b0b5bfdb40a1",
-   "bytes": 27002,
-   "giorni": 326,
+   "sha1": "3a41813193b248c4e1a61e9ca98301e5cfcd3883",
+   "bytes": 27582,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -4187,11 +7995,11 @@
    ]
   },
   "giorni/flumeri/2026.csv": {
-   "sha1": "312adcfae322b4041e2c64aa9073eecf430faa2c",
-   "bytes": 47392,
-   "giorni": 326,
+   "sha1": "ddbf194fb30e0c889798c6f938612c5e0e546dd8",
+   "bytes": 48413,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -4427,11 +8235,11 @@
    ]
   },
   "giorni/fontenovella/2026.csv": {
-   "sha1": "51202dcae0aa9a5dc0e846f30f37668114ddf3f7",
-   "bytes": 31060,
-   "giorni": 326,
+   "sha1": "ede047b643d392eb24103ac1af487ff86b4da053",
+   "bytes": 31674,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -4685,11 +8493,11 @@
    ]
   },
   "giorni/greci/2026.csv": {
-   "sha1": "fdfd66305fa92ab9d78d1122f02c6fb3e956f76b",
-   "bytes": 45789,
-   "giorni": 326,
+   "sha1": "7d10b6ceafc324306268f63b8a7fd05cb6eafeb5",
+   "bytes": 46702,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -4925,11 +8733,11 @@
    ]
   },
   "giorni/gromola/2026.csv": {
-   "sha1": "b4185aeb309e5d497240cadca03c83a5954822d8",
-   "bytes": 37723,
-   "giorni": 326,
+   "sha1": "67737edb0f956e440b74dd84cf3c0d007d6f5a25",
+   "bytes": 38882,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -4957,7 +8765,8 @@
     "vento_raffica.max",
     "vento_dir.val",
     "vento_dir.min",
-    "vento_dir.max"
+    "vento_dir.max",
+    "x_vmax.val"
    ]
   },
   "giorni/guardia/2019.csv": {
@@ -5141,11 +8950,11 @@
    ]
   },
   "giorni/guardia/2026.csv": {
-   "sha1": "47259df4adb47b35412fd882ffa668182f3801cf",
-   "bytes": 25705,
-   "giorni": 326,
+   "sha1": "b40453bbf3c0641aa7fd4bb9dd195355ceab74e7",
+   "bytes": 26151,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -5381,11 +9190,11 @@
    ]
   },
   "giorni/massa-faicchio/2026.csv": {
-   "sha1": "e3e2d3e203b5581bb07fdb983873681ff65b8e44",
-   "bytes": 39580,
-   "giorni": 326,
+   "sha1": "b66a3acce807a129b02af3140030e2b80079e8d6",
+   "bytes": 40478,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -5594,11 +9403,11 @@
    ]
   },
   "giorni/montefredane/2026.csv": {
-   "sha1": "08c3e9d669ecde60f11ad578c4a0c35eac0f6361",
-   "bytes": 26435,
-   "giorni": 326,
+   "sha1": "63324dacf7d15ad8a54fde1b05bd755ae4b885d2",
+   "bytes": 26874,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -5834,11 +9643,11 @@
    ]
   },
   "giorni/montella/2026.csv": {
-   "sha1": "4e917617012e1274893d9b136a7387a304c88fae",
-   "bytes": 39573,
-   "giorni": 321,
+   "sha1": "444edc486bc9a9ca70193727b9db45468baa7b9f",
+   "bytes": 40482,
+   "giorni": 328,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -6071,11 +9880,11 @@
    ]
   },
   "giorni/montemarano/2026.csv": {
-   "sha1": "806967b247421b4cca19ccc93eafe3eb5f401ccd",
-   "bytes": 35281,
-   "giorni": 326,
+   "sha1": "831511fb919814da2c5c1e9bf3dce347c2c6185d",
+   "bytes": 35943,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -6379,11 +10188,11 @@
    ]
   },
   "giorni/pietradefusi/2026.csv": {
-   "sha1": "f85d0b709169a9209ae34015cd185cebe630b891",
-   "bytes": 31417,
-   "giorni": 326,
+   "sha1": "a8879a1b05503506c83592e5852cfe980f4d2e03",
+   "bytes": 32118,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -6621,11 +10430,11 @@
    ]
   },
   "giorni/pignataro/2026.csv": {
-   "sha1": "975da4e800bb1662c5380a128669f47476288ae2",
-   "bytes": 36586,
-   "giorni": 326,
+   "sha1": "5a181ee7f0602122479b4eed6803f0300586343f",
+   "bytes": 37354,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -6853,11 +10662,11 @@
    ]
   },
   "giorni/pignataro2/2026.csv": {
-   "sha1": "bf9b2c565a316a98538705712f33f6e3d0cc3312",
-   "bytes": 31620,
-   "giorni": 319,
+   "sha1": "1b040255bca92748ddaea033dcffa1eeb111ef65",
+   "bytes": 32298,
+   "giorni": 326,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -7106,11 +10915,11 @@
    ]
   },
   "giorni/san-paolo/2026.csv": {
-   "sha1": "512dea8b5e214484257e1716f0c0348412f2234a",
-   "bytes": 49328,
-   "giorni": 326,
+   "sha1": "6e9ac9a48cec7e9abf25d981788ca19a1efaf78e",
+   "bytes": 50390,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -7256,11 +11065,11 @@
    ]
   },
   "giorni/san_gennaro/2026.csv": {
-   "sha1": "10c715ac3f0f61492a3007aac9b91427e6eaee54",
-   "bytes": 37124,
-   "giorni": 326,
+   "sha1": "a9f6b7e7a0d7782e03c2eb39a9d2d760cc3d9640",
+   "bytes": 37947,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -7469,11 +11278,11 @@
    ]
   },
   "giorni/san_lorenzo/2026.csv": {
-   "sha1": "1427c285e792d8a8cad321d884956ed2c46d1d10",
-   "bytes": 25031,
-   "giorni": 326,
+   "sha1": "2589d7e1e28d220c5d3f9b0984e60d09f587d532",
+   "bytes": 25552,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -7721,11 +11530,11 @@
    ]
   },
   "giorni/san_marco/2026.csv": {
-   "sha1": "58d8debd603de57f2ca556a4a5e2711db0e99a2e",
-   "bytes": 38891,
-   "giorni": 326,
+   "sha1": "7e9305c167521295c770df0e52a9dd99813f0e25",
+   "bytes": 39725,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -7967,11 +11776,11 @@
    ]
   },
   "giorni/santa-paolina/2026.csv": {
-   "sha1": "e02fc6b50b932448de32dd2403ca18a300c374ac",
-   "bytes": 41605,
-   "giorni": 326,
+   "sha1": "fb8496c844cc092da005ecda9cffa69b28df536e",
+   "bytes": 42477,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -8114,11 +11923,11 @@
    ]
   },
   "giorni/saviano/2026.csv": {
-   "sha1": "11c84737d7b902b66cb3fbbbb88514d3c3f1c273",
-   "bytes": 37804,
-   "giorni": 326,
+   "sha1": "751aa3529bce1f133ce5d1b538b2ab9bc0272f17",
+   "bytes": 38613,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -8348,11 +12157,11 @@
    ]
   },
   "giorni/serre/2026.csv": {
-   "sha1": "45651b5e9d0fa9160493367b429f9ec423fdc645",
-   "bytes": 36316,
-   "giorni": 326,
+   "sha1": "b05288cc4fe83271ecabe5b46d49c80d1497d230",
+   "bytes": 37120,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -8594,11 +12403,11 @@
    ]
   },
   "giorni/torrecuso/2026.csv": {
-   "sha1": "19468d1c6f437cb57d37c937f649e49529ccb63c",
-   "bytes": 41436,
-   "giorni": 326,
+   "sha1": "ac849922ad5cad74adae63713f9e1d5390e56937",
+   "bytes": 42345,
+   "giorni": 333,
    "da": "2026-01-01",
-   "a": "2026-11-22",
+   "a": "2026-11-29",
    "colonne": [
     "t_aria.val",
     "t_aria.min",

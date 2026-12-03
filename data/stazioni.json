@@ -39,7 +39,7 @@
    "2023": 363,
    "2024": 365,
    "2025": 330,
-   "2026": 285
+   "2026": 292
   },
   "codice": "acerra",
   "comune": "Acerra",
@@ -50,7 +50,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/acerra_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -92,7 +92,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "airola",
   "comune": "Airola",
@@ -103,7 +103,47 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/airola_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-albareto",
+  "comune": "Albareto",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.70214,
+  "lon": 10.9567,
+  "alt": 28,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": false,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 326,
+   "2021": 310,
+   "2022": 165,
+   "2023": 2,
+   "2024": 232,
+   "2025": 360,
+   "2026": 192
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-10-22"
  },
  {
   "strumenti": [
@@ -149,7 +189,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "alife",
   "comune": "Alife",
@@ -160,7 +200,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/alife_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -203,7 +243,7 @@
    "2023": 365,
    "2024": 365,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "apice",
   "comune": "Apice",
@@ -214,7 +254,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/apice_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -255,7 +295,7 @@
    "2023": 365,
    "2024": 348,
    "2025": 200,
-   "2026": 229
+   "2026": 236
   },
   "codice": "barano",
   "comune": "Barano d'Ischia",
@@ -266,7 +306,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/barano_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -310,7 +350,7 @@
    "2023": 365,
    "2024": 365,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "battipaglia",
   "comune": "Battipaglia",
@@ -321,7 +361,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/battipaglia_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -366,7 +406,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 330,
-   "2026": 326
+   "2026": 333
   },
   "codice": "boscotrecase",
   "comune": "Boscotrecase",
@@ -377,7 +417,47 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/boscotrecase_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-brisighella",
+  "comune": "Brisighella",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.21978,
+  "lon": 11.75545,
+  "alt": 185,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": false,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 363,
+   "2021": 351,
+   "2022": 309,
+   "2023": 351,
+   "2024": 350,
+   "2025": 243,
+   "2026": 2
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-09-18"
  },
  {
   "strumenti": [
@@ -399,7 +479,8 @@
    "bagnatura",
    "vento_vel",
    "vento_raffica",
-   "vento_dir"
+   "vento_dir",
+   "x_vmax"
   ],
   "anni": [
    2019,
@@ -419,7 +500,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "gromola",
   "comune": "Capaccio - frazione Gromola",
@@ -430,7 +511,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/gromola_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -475,7 +556,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 323
+   "2026": 329
   },
   "codice": "carinola",
   "comune": "Carinola",
@@ -486,7 +567,85 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/carinola_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-carpineta",
+  "comune": "Carpineta",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.08903,
+  "lon": 12.27459,
+  "alt": 113,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 183,
+   "2021": 136,
+   "2022": 7,
+   "2024": 265,
+   "2025": 356,
+   "2026": 336
+  },
+  "primoGiorno": "2020-02-07",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-carpineti",
+  "comune": "Carpineti",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.47562,
+  "lon": 10.50865,
+  "alt": 580,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": false,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 310,
+   "2021": 95,
+   "2022": 355,
+   "2023": 365,
+   "2024": 345,
+   "2025": 364,
+   "2026": 298
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-10-27"
  },
  {
   "strumenti": [
@@ -529,7 +688,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "casalduni",
   "comune": "Casalduni",
@@ -540,7 +699,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/casalduni_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -582,7 +741,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "casarea",
   "comune": "Casalnuovo loc. Casarea",
@@ -593,7 +752,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/casarea_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -627,7 +786,7 @@
    "2023": 273,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "casamarciano",
   "comune": "Casamarciano",
@@ -638,7 +797,165 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/casamarciano_2026.html",
   "attiva": true,
   "primoGiorno": "2023-04-03",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-castel-san-pietro-arpa",
+  "comune": "Castel San Pietro Arpa",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.41112,
+  "lon": 11.59701,
+  "alt": 58,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 366,
+   "2021": 365,
+   "2022": 365,
+   "2023": 365,
+   "2024": 336,
+   "2025": 365,
+   "2026": 336
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-castelfranco-emilia",
+  "comune": "Castelfranco Emilia",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.63005,
+  "lon": 11.02747,
+  "alt": 32,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 365,
+   "2021": 264,
+   "2022": 336,
+   "2023": 314,
+   "2024": 345,
+   "2025": 360,
+   "2026": 331
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-castellazzo-villanova-d-arda",
+  "comune": "Castellazzo Villanova d'Arda",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 45.00253,
+  "lon": 10.00494,
+  "alt": 41,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 321,
+   "2021": 191,
+   "2022": 302,
+   "2023": 292,
+   "2024": 232,
+   "2025": 365,
+   "2026": 336
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-castelnovo-di-sotto",
+  "comune": "Castelnovo di Sotto",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.83695,
+  "lon": 10.57823,
+  "alt": 23,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": false,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "giorniPerAnno": {
+   "2020": 209,
+   "2021": 29,
+   "2022": 254,
+   "2023": 365,
+   "2024": 360,
+   "2025": 184
+  },
+  "primoGiorno": "2020-06-06",
+  "ultimoGiorno": "2025-07-03"
  },
  {
   "strumenti": [
@@ -684,7 +1001,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "castelvetere",
   "comune": "Castelvetere in Val Fortore",
@@ -695,7 +1012,47 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/castelvetere_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-cavriago",
+  "comune": "Cavriago",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.68953,
+  "lon": 10.51062,
+  "alt": 95,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 366,
+   "2021": 194,
+   "2022": 303,
+   "2023": 365,
+   "2024": 352,
+   "2025": 359,
+   "2026": 336
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
  },
  {
   "strumenti": [
@@ -741,7 +1098,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "conca",
   "comune": "Conca della Campania",
@@ -752,7 +1109,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/conca_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -794,7 +1151,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "controne",
   "comune": "Controne",
@@ -805,7 +1162,195 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/controne_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-copparo",
+  "comune": "Copparo",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.9194,
+  "lon": 11.82495,
+  "alt": 1,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2024": 210,
+   "2025": 264,
+   "2026": 110
+  },
+  "primoGiorno": "2024-06-05",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-copparo-0",
+  "comune": "Copparo 0",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.9163,
+  "lon": 11.8213,
+  "alt": 1,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": false,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "giorniPerAnno": {
+   "2020": 265,
+   "2021": 105,
+   "2022": 365,
+   "2023": 311,
+   "2024": 112
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2024-05-15"
+ },
+ {
+  "codice": "er-correggio",
+  "comune": "Correggio",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.74325,
+  "lon": 10.77293,
+  "alt": 33,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 366,
+   "2021": 365,
+   "2022": 337,
+   "2023": 274,
+   "2024": 266,
+   "2025": 365,
+   "2026": 336
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-cortile-di-carpi",
+  "comune": "Cortile di Carpi",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.77839,
+  "lon": 10.97129,
+  "alt": 23,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 229,
+   "2021": 365,
+   "2022": 365,
+   "2023": 351,
+   "2024": 360,
+   "2025": 345,
+   "2026": 202
+  },
+  "primoGiorno": "2020-01-09",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-cusercoli",
+  "comune": "Cusercoli",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.04111,
+  "lon": 11.9819,
+  "alt": 330,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 366,
+   "2021": 365,
+   "2022": 365,
+   "2023": 364,
+   "2024": 351,
+   "2025": 365,
+   "2026": 326
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
  },
  {
   "strumenti": [
@@ -851,7 +1396,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "eboli",
   "comune": "Eboli",
@@ -862,7 +1407,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/eboli_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -903,7 +1448,7 @@
    "2023": 339,
    "2024": 366,
    "2025": 360,
-   "2026": 325
+   "2026": 332
   },
   "codice": "faicchio",
   "comune": "Faicchio",
@@ -914,7 +1459,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/faicchio_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -954,7 +1499,7 @@
    "2023": 339,
    "2024": 345,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "falciano",
   "comune": "Falciano del Massico",
@@ -965,7 +1510,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/falciano_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -1011,7 +1556,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 330,
-   "2026": 326
+   "2026": 333
   },
   "codice": "flumeri",
   "comune": "Flumeri",
@@ -1022,7 +1567,85 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/flumeri_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-formigine",
+  "comune": "Formigine",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.55123,
+  "lon": 10.90937,
+  "alt": 90,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2021": 19,
+   "2022": 257,
+   "2023": 341,
+   "2024": 326,
+   "2025": 364,
+   "2026": 336
+  },
+  "primoGiorno": "2021-06-22",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-gainago",
+  "comune": "Gainago",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.88547,
+  "lon": 10.3807,
+  "alt": 28,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 366,
+   "2021": 365,
+   "2022": 365,
+   "2023": 365,
+   "2024": 345,
+   "2025": 365,
+   "2026": 232
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
  },
  {
   "strumenti": [
@@ -1067,7 +1690,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "greci",
   "comune": "Greci",
@@ -1078,7 +1701,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/greci_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -1120,7 +1743,7 @@
    "2023": 344,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "guardia",
   "comune": "Guardia Sanframondi",
@@ -1131,7 +1754,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/guardia_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -1173,7 +1796,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "fontenovella",
   "comune": "Lauro - frazione Fontenovella",
@@ -1184,7 +1807,47 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/fontenovella_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-lavezzola",
+  "comune": "Lavezzola",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.5635,
+  "lon": 11.84403,
+  "alt": 5,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 360,
+   "2021": 363,
+   "2022": 365,
+   "2023": 127,
+   "2024": 262,
+   "2025": 365,
+   "2026": 320
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
  },
  {
   "strumenti": [
@@ -1227,7 +1890,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "massa-faicchio",
   "comune": "Massa di Faicchio",
@@ -1238,7 +1901,199 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/massa-faicchio_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-mezzolara",
+  "comune": "Mezzolara",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.57105,
+  "lon": 11.53379,
+  "alt": 20,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 366,
+   "2021": 365,
+   "2022": 365,
+   "2023": 365,
+   "2024": 353,
+   "2025": 365,
+   "2026": 336
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-mirabello",
+  "comune": "Mirabello",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.83186,
+  "lon": 11.45436,
+  "alt": 10,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 360,
+   "2021": 362,
+   "2022": 365,
+   "2023": 359,
+   "2024": 330,
+   "2025": 365,
+   "2026": 336
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-mirandola",
+  "comune": "Mirandola",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.88612,
+  "lon": 11.01631,
+  "alt": 18,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 363,
+   "2021": 365,
+   "2022": 365,
+   "2023": 322,
+   "2024": 343,
+   "2025": 352,
+   "2026": 334
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-modigliana-arpa",
+  "comune": "Modigliana Arpa",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.12022,
+  "lon": 11.80825,
+  "alt": 556,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2022,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2022": 59,
+   "2024": 241,
+   "2025": 364,
+   "2026": 327
+  },
+  "primoGiorno": "2022-06-10",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-montefiorino",
+  "comune": "Montefiorino",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.32841,
+  "lon": 10.623,
+  "alt": 632,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2021": 205,
+   "2022": 278,
+   "2023": 77,
+   "2024": 265,
+   "2025": 362,
+   "2026": 334
+  },
+  "primoGiorno": "2021-05-06",
+  "ultimoGiorno": "2026-12-02"
  },
  {
   "strumenti": [
@@ -1277,7 +2132,7 @@
    "2023": 365,
    "2024": 319,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "montefredane",
   "comune": "Montefredane",
@@ -1288,7 +2143,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/montefredane_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -1333,7 +2188,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 321
+   "2026": 328
   },
   "codice": "montella",
   "comune": "Montella",
@@ -1344,7 +2199,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/montella_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -1386,7 +2241,7 @@
    "2023": 362,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "montemarano",
   "comune": "Montemarano",
@@ -1397,7 +2252,87 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/montemarano_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-morciano",
+  "comune": "Morciano",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 43.9261,
+  "lon": 12.71139,
+  "alt": 54,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 288,
+   "2021": 214,
+   "2022": 365,
+   "2023": 365,
+   "2024": 329,
+   "2025": 360,
+   "2026": 318
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-01"
+ },
+ {
+  "codice": "er-padulle-sala-bolognese",
+  "comune": "Padulle Sala Bolognese",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.62775,
+  "lon": 11.29056,
+  "alt": 25,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 362,
+   "2021": 362,
+   "2022": 361,
+   "2023": 365,
+   "2024": 353,
+   "2025": 365,
+   "2026": 336
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
  },
  {
   "strumenti": [],
@@ -1491,7 +2426,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "pietradefusi",
   "comune": "Pietradefusi",
@@ -1502,7 +2437,47 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/pietradefusi_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-pieve-di-cusignano",
+  "comune": "Pieve di Cusignano",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.78042,
+  "lon": 10.03873,
+  "alt": 277,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 366,
+   "2021": 148,
+   "2022": 347,
+   "2023": 365,
+   "2024": 354,
+   "2025": 365,
+   "2026": 321
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
  },
  {
   "strumenti": [
@@ -1552,7 +2527,7 @@
    "2023": 365,
    "2024": 363,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "pignataro",
   "comune": "Pignataro Maggiore",
@@ -1563,7 +2538,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/pignataro_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -1628,7 +2603,7 @@
    "2023": 343,
    "2024": 366,
    "2025": 364,
-   "2026": 319
+   "2026": 326
   },
   "codice": "pignataro2",
   "comune": "Pignataro Maggiore - PESSL",
@@ -1639,7 +2614,247 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/pignataro2_2026.html",
   "attiva": true,
   "primoGiorno": "2020-02-03",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-s-agata-bolognese",
+  "comune": "S. Agata Bolognese",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.695,
+  "lon": 11.14493,
+  "alt": 18,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 366,
+   "2021": 255,
+   "2022": 365,
+   "2023": 365,
+   "2024": 355,
+   "2025": 365,
+   "2026": 336
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-s-agata-sul-santerno",
+  "comune": "S. Agata sul Santerno",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.44853,
+  "lon": 11.86667,
+  "alt": 10,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 361,
+   "2021": 348,
+   "2022": 337,
+   "2023": 358,
+   "2024": 334,
+   "2025": 365,
+   "2026": 336
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-s-antonio-arpa",
+  "comune": "S. Antonio Arpa",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.55254,
+  "lon": 11.69918,
+  "alt": 8,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 366,
+   "2021": 365,
+   "2022": 365,
+   "2023": 365,
+   "2024": 358,
+   "2025": 362,
+   "2026": 272
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-s-felice-sul-panaro",
+  "comune": "S. Felice sul Panaro",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.82606,
+  "lon": 11.12578,
+  "alt": 16,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 248,
+   "2021": 268,
+   "2022": 361,
+   "2023": 349,
+   "2024": 355,
+   "2025": 364,
+   "2026": 336
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-s-nicolo",
+  "comune": "S. Nicolo'",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 45.04139,
+  "lon": 9.58959,
+  "alt": 68,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 348,
+   "2021": 360,
+   "2022": 271,
+   "2023": 311,
+   "2024": 344,
+   "2025": 365,
+   "2026": 333
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-s-pietro-in-vincoli",
+  "comune": "S. Pietro in Vincoli",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.31392,
+  "lon": 12.1602,
+  "alt": 5,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 366,
+   "2021": 249,
+   "2022": 365,
+   "2023": 365,
+   "2024": 359,
+   "2025": 365,
+   "2026": 336
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
  },
  {
   "strumenti": [
@@ -1673,7 +2888,7 @@
    "2023": 148,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "san_gennaro",
   "comune": "San Gennaro Vesuviano",
@@ -1684,7 +2899,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/san_gennaro_2026.html",
   "attiva": true,
   "primoGiorno": "2023-05-03",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -1725,7 +2940,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "san_lorenzo",
   "comune": "San Lorenzo Maggiore",
@@ -1736,7 +2951,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/san_lorenzo_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -1782,7 +2997,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "san_marco",
   "comune": "San Marco dei Cavoti",
@@ -1793,7 +3008,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/san_marco_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -1840,7 +3055,7 @@
    "2023": 363,
    "2024": 366,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "san-paolo",
   "comune": "San Paolo Bel Sito",
@@ -1851,7 +3066,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/san-paolo_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -1895,7 +3110,7 @@
    "2023": 365,
    "2024": 334,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "santa-paolina",
   "comune": "Santa Paolina",
@@ -1906,6 +3121,46 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/santa-paolina_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-sasso-morelli",
+  "comune": "Sasso Morelli",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.41953,
+  "lon": 11.75408,
+  "alt": 19,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 283,
+   "2021": 364,
+   "2022": 365,
+   "2023": 358,
+   "2024": 353,
+   "2025": 365,
+   "2026": 107
+  },
+  "primoGiorno": "2020-01-01",
   "ultimoGiorno": "2026-11-22"
  },
  {
@@ -1940,7 +3195,7 @@
    "2023": 259,
    "2024": 341,
    "2025": 348,
-   "2026": 326
+   "2026": 333
   },
   "codice": "saviano",
   "comune": "Saviano",
@@ -1951,7 +3206,47 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/saviano_2026.html",
   "attiva": true,
   "primoGiorno": "2023-04-17",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-sellarino-voghiera",
+  "comune": "Sellarino Voghiera",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.74656,
+  "lon": 11.74639,
+  "alt": 3,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 175,
+   "2021": 38,
+   "2022": 352,
+   "2023": 352,
+   "2024": 272,
+   "2025": 365,
+   "2026": 298
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-11-25"
  },
  {
   "strumenti": [
@@ -1994,7 +3289,7 @@
    "2023": 365,
    "2024": 341,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "serre",
   "comune": "Serre",
@@ -2005,7 +3300,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/serre_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
  },
  {
   "strumenti": [
@@ -2050,7 +3345,7 @@
    "2023": 365,
    "2024": 341,
    "2025": 365,
-   "2026": 326
+   "2026": 333
   },
   "codice": "torrecuso",
   "comune": "Torrecuso",
@@ -2061,7 +3356,47 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/torrecuso_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-29"
+ },
+ {
+  "codice": "er-vergiano",
+  "comune": "Vergiano",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.03456,
+  "lon": 12.5005,
+  "alt": 36,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 366,
+   "2021": 310,
+   "2022": 365,
+   "2023": 342,
+   "2024": 351,
+   "2025": 365,
+   "2026": 312
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
  },
  {
   "strumenti": [
@@ -2117,5 +3452,83 @@
   "attiva": true,
   "primoGiorno": "2019-12-30",
   "ultimoGiorno": "2026-11-22"
+ },
+ {
+  "codice": "er-zibello",
+  "comune": "Zibello",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 45.00695,
+  "lon": 10.16786,
+  "alt": 31,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 360,
+   "2021": 286,
+   "2022": 354,
+   "2023": 337,
+   "2024": 339,
+   "2025": 365,
+   "2026": 333
+  },
+  "primoGiorno": "2020-01-01",
+  "ultimoGiorno": "2026-12-02"
+ },
+ {
+  "codice": "er-zola-predosa",
+  "comune": "Zola Predosa",
+  "provincia": "",
+  "regione": "Emilia-Romagna",
+  "lat": 44.49614,
+  "lon": 11.20006,
+  "alt": 65,
+  "rete": "Arpae-SIMC agrometeo",
+  "url": "https://dati-simc.arpae.it/opendata/osservati/meteo/",
+  "licenza": "CC BY 4.0",
+  "strumenti": [],
+  "fileBase": [],
+  "attiva": true,
+  "parametri": [
+   "t_aria",
+   "ur",
+   "pioggia"
+  ],
+  "anni": [
+   2020,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "giorniPerAnno": {
+   "2020": 4,
+   "2022": 24,
+   "2023": 1,
+   "2024": 272,
+   "2025": 364,
+   "2026": 315
+  },
+  "primoGiorno": "2020-11-18",
+  "ultimoGiorno": "2026-12-02"
  }
 ]

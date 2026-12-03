@@ -253,5 +253,13 @@
   "agg": "media",
   "group": "x_x_temperatura_fogliare",
   "nonRiconosciuto": true
+ },
+ "x_vmax": {
+  "label": "VMAX",
+  "unit": "m/s",
+  "icon": "•",
+  "agg": "media",
+  "group": "x_x_vmax",
+  "nonRiconosciuto": true
  }
 }
