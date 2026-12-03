@@ -5,13 +5,11 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 type Sonda = { regione: string; nome: string; url: string; tipo?: 'ckan' | 'socrata' | 'grezzo' };
 
 const SONDE: Sonda[] = [
-  // Terzo giro: Emilia-Romagna (portale Opendatasoft/Huwise e Dext3r)
-  { regione: 'Emilia-Romagna', nome: 'Catalogo: meteo', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22meteo%22)&limit=40' },
-  { regione: 'Emilia-Romagna', nome: 'Catalogo: agrometeo', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22agrometeo%22)&limit=20' },
-  { regione: 'Emilia-Romagna', nome: 'Catalogo: stazioni', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22stazioni%22)&limit=20' },
-  { regione: 'Emilia-Romagna', nome: 'Catalogo: ERG5', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22erg5%22)&limit=20' },
-  { regione: 'Emilia-Romagna', nome: 'Dext3r (pagina)', url: 'https://simc.arpae.it/dext3r/', tipo: 'grezzo' },
-  { regione: 'Emilia-Romagna', nome: 'Guida open data meteo-clima', url: 'https://www.arpae.it/it/temi-ambientali/clima/dati-e-indicatori/open-data-meteo-clima', tipo: 'grezzo' },
+  // Quarto giro: allegati dei dataset Arpae utili
+  { regione: 'Emilia-Romagna', nome: 'Dati osservati recenti (scheda)', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets/meteo-dati-osservati-recenti' },
+  { regione: 'Emilia-Romagna', nome: 'Dati osservati recenti (allegati)', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets/meteo-dati-osservati-recenti/attachments' },
+  { regione: 'Emilia-Romagna', nome: 'ERG5 (scheda)', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets/clima-erg5-dati-meteo-orari-giornalieri-dal-2001' },
+  { regione: 'Emilia-Romagna', nome: 'ERG5 (allegati)', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets/clima-erg5-dati-meteo-orari-giornalieri-dal-2001/attachments' },
 ];
 
 const UA = { 'user-agent': 'meteo-dati-verifica/1.0 (+https://github.com/alessandroazzurretti-web/meteo-dati)' };
@@ -88,6 +86,22 @@ async function main() {
         } else if (/json/i.test(r.tipo) || /^[\[{]/.test(r.testo.trim())) {
           try {
             const j = JSON.parse(r.testo);
+            if (j.dataset_id && j.metas) {
+              const m = j.metas.default ?? {};
+              out.push(`- **Titolo:** ${m.title}`, `- **Licenza:** ${m.license}`, `- **Modificato:** ${m.modified}`, `- **Allegati:** ${(j.attachments ?? []).length}`, '', blocco(testoPagina(String(m.description ?? '')).slice(0, 4000), 80, 4000));
+              for (const a of j.attachments ?? []) out.push(`- ${a.id} · ${a.title ?? ''} · ${a.mimetype ?? ''} · ${a.url ?? ''}`);
+              continue;
+            }
+            if (Array.isArray(j.attachments) || (Array.isArray(j.results) && j.results[0]?.href)) {
+              const lista = j.attachments ?? j.results;
+              out.push(`Allegati: ${lista.length}`, blocco(JSON.stringify(lista.slice(0, 40), null, 1), 200, 12000));
+              for (const a of lista.slice(0, 3)) {
+                const u = a.href ?? a.url ?? a.links?.[0]?.href; if (!u) continue;
+                const c = await prendi(String(u).startsWith('http') ? u : 'https://dati.arpae.it' + u, 3000);
+                out.push(`Anteprima ${u}: HTTP ${c.status} · ${c.tipo} · ${c.byte} byte`, blocco(/zip|octet/.test(c.tipo) ? '(binario)' : c.testo, 20));
+              }
+              continue;
+            }
             if (j.results?.[0]?.dataset_id) {
               out.push(`Dataset trovati: ${j.total_count}`, '', '| id | titolo | licenza | modificato | record |', '|---|---|---|---|---|');
               for (const d of j.results) { const m = d.metas?.default ?? {}; out.push(`| ${d.dataset_id} | ${String(m.title ?? '').replace(/\|/g, '/')} | ${m.license ?? ''} | ${String(m.modified ?? m.data_processed ?? '').slice(0, 10)} | ${m.records_count ?? ''} |`); }
@@ -106,7 +120,7 @@ async function main() {
     } catch (e) { out.push('**Errore:** ' + String((e as Error)?.cause ?? e)); }
   }
   mkdirSync('verifica', { recursive: true });
-  writeFileSync('verifica/rapporto-3.md', out.join('\n') + '\n');
+  writeFileSync('verifica/rapporto-4.md', out.join('\n') + '\n');
   console.log(out.join('\n'));
 }
 main();
