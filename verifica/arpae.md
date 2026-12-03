@@ -1,6 +1,6 @@
 # Sonda dati Arpae
 
-Eseguita il 2026-12-03T13:07:57.941Z
+Eseguita il 2026-12-03T13:08:32.501Z
 
 ## Indice storico
 HTTP 200 · 253 file · primo 2006-01.json.gz · ultimo 2036-02.json.gz
