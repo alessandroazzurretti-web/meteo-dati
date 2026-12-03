@@ -1,6 +1,6 @@
 # Verifica portali open data regionali
 
-Eseguita il 2026-12-03T13:08:31.378Z da GitHub Actions.
+Eseguita il 2026-12-03T13:36:41.470Z da GitHub Actions.
 
 
 ## Open-Meteo
@@ -8,12 +8,12 @@ Eseguita il 2026-12-03T13:08:31.378Z da GitHub Actions.
 ### Storico orario (Verona, 3 giorni)
 https://archive-api.open-meteo.com/v1/archive?latitude=45.44&longitude=10.99&start_date=2026-11-01&end_date=2026-11-03&hourly=temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,wind_speed_10m,shortwave_radiation,et0_fao_evapotranspiration&timezone=Europe%2FRome&wind_speed_unit=ms
 
-HTTP 200 · application/json; charset=utf-8 · 4197 byte · 506 ms
+HTTP 200 · application/json; charset=utf-8 · 4197 byte · 799 ms
 ```
 {
  "latitude": 45.448154,
  "longitude": 11.003136,
- "generationtime_ms": 0.17559528350830078,
+ "generationtime_ms": 0.14328956604003906,
  "utc_offset_seconds": 3600,
  "timezone": "Europe/Rome",
  "timezone_abbreviation": "GMT+1",
@@ -55,12 +55,12 @@ HTTP 200 · application/json; charset=utf-8 · 4197 byte · 506 ms
 ### Storico: ultimo giorno disponibile
 https://archive-api.open-meteo.com/v1/archive?latitude=45.44&longitude=10.99&start_date=2026-11-20&end_date=2026-12-03&daily=temperature_2m_max&timezone=Europe%2FRome
 
-HTTP 200 · application/json; charset=utf-8 · 530 byte · 103 ms
+HTTP 200 · application/json; charset=utf-8 · 530 byte · 122 ms
 ```
 {
  "latitude": 45.448154,
  "longitude": 11.003136,
- "generationtime_ms": 0.11706352233886719,
+ "generationtime_ms": 0.11110305786132812,
  "utc_offset_seconds": 3600,
  "timezone": "Europe/Rome",
  "timezone_abbreviation": "GMT+1",
@@ -102,7 +102,7 @@ HTTP 200 · application/json; charset=utf-8 · 530 byte · 103 ms
 ### Ricerca comuni
 https://geocoding-api.open-meteo.com/v1/search?name=Vignola&count=5&language=it&countryCode=IT
 
-HTTP 200 · application/json; charset=utf-8 · 1823 byte · 433 ms
+HTTP 200 · application/json; charset=utf-8 · 1822 byte · 597 ms
 Elementi: 5
 ```
 [
