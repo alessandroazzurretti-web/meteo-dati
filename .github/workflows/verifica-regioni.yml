@@ -1,0 +1,34 @@
+name: Verifica regioni
+
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/verifica-regioni.ts', '.github/workflows/verifica-regioni.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aggiorna-dati
+  cancel-in-progress: false
+
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Interroga i portali regionali
+        run: node scripts/verifica-regioni.ts
+      - name: Salva il rapporto
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add verifica/rapporto.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Rapporto di verifica dei portali regionali"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done
