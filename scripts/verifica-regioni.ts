@@ -5,11 +5,10 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 type Sonda = { regione: string; nome: string; url: string; tipo?: 'ckan' | 'socrata' | 'grezzo' };
 
 const SONDE: Sonda[] = [
-  // Quarto giro: allegati dei dataset Arpae utili
-  { regione: 'Emilia-Romagna', nome: 'Dati osservati recenti (scheda)', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets/meteo-dati-osservati-recenti' },
-  { regione: 'Emilia-Romagna', nome: 'Dati osservati recenti (allegati)', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets/meteo-dati-osservati-recenti/attachments' },
-  { regione: 'Emilia-Romagna', nome: 'ERG5 (scheda)', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets/clima-erg5-dati-meteo-orari-giornalieri-dal-2001' },
-  { regione: 'Emilia-Romagna', nome: 'ERG5 (allegati)', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets/clima-erg5-dati-meteo-orari-giornalieri-dal-2001/attachments' },
+  // Quinto giro: API Open-Meteo per la modalità "tutta Italia" dell'app
+  { regione: 'Open-Meteo', nome: 'Storico orario (Verona, 3 giorni)', url: 'https://archive-api.open-meteo.com/v1/archive?latitude=45.44&longitude=10.99&start_date=2026-11-01&end_date=2026-11-03&hourly=temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,wind_speed_10m,shortwave_radiation,et0_fao_evapotranspiration&timezone=Europe%2FRome&wind_speed_unit=ms' },
+  { regione: 'Open-Meteo', nome: 'Storico: ultimo giorno disponibile', url: 'https://archive-api.open-meteo.com/v1/archive?latitude=45.44&longitude=10.99&start_date=2026-11-20&end_date=2026-12-03&daily=temperature_2m_max&timezone=Europe%2FRome' },
+  { regione: 'Open-Meteo', nome: 'Ricerca comuni', url: 'https://geocoding-api.open-meteo.com/v1/search?name=Vignola&count=5&language=it&countryCode=IT' },
 ];
 
 const UA = { 'user-agent': 'meteo-dati-verifica/1.0 (+https://github.com/alessandroazzurretti-web/meteo-dati)' };
@@ -120,7 +119,7 @@ async function main() {
     } catch (e) { out.push('**Errore:** ' + String((e as Error)?.cause ?? e)); }
   }
   mkdirSync('verifica', { recursive: true });
-  writeFileSync('verifica/rapporto-4.md', out.join('\n') + '\n');
+  writeFileSync('verifica/rapporto-5.md', out.join('\n') + '\n');
   console.log(out.join('\n'));
 }
 main();
