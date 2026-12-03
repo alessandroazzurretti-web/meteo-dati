@@ -3,7 +3,7 @@ name: Verifica regioni
 on:
   push:
     branches: [main]
-    paths: ['scripts/verifica-regioni.ts', '.github/workflows/verifica-regioni.yml']
+    paths: ['scripts/verifica-regioni.ts', 'scripts/sonda-arpae.ts', '.github/workflows/verifica-regioni.yml']
   workflow_dispatch:
 
 permissions:
@@ -24,6 +24,8 @@ jobs:
           node-version: 24
       - name: Interroga i portali regionali
         run: node scripts/verifica-regioni.ts
+      - name: Sonda del formato Arpae
+        run: node scripts/sonda-arpae.ts
       - name: Salva il rapporto
         run: |
           git config user.name "github-actions[bot]"
