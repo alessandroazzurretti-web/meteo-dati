@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add verifica/rapporto.md
+          git add verifica/
           git diff --cached --quiet && exit 0
           git commit -m "Rapporto di verifica dei portali regionali"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done

@@ -5,37 +5,28 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 type Sonda = { regione: string; nome: string; url: string; tipo?: 'ckan' | 'socrata' | 'grezzo' };
 
 const SONDE: Sonda[] = [
-  // Lazio – ARSIAL
-  { regione: 'Lazio', nome: 'Serie storica agrometeo', url: 'https://dati.lazio.it/api/3/action/package_show?id=serie-storica-agrometeo', tipo: 'ckan' },
-  { regione: 'Lazio', nome: 'Rete agrometeorologica', url: 'https://dati.lazio.it/api/3/action/package_show?id=rete-agrometeorologica', tipo: 'ckan' },
-  // Emilia-Romagna – ARPAE
-  { regione: 'Emilia-Romagna', nome: 'Dati osservati stazioni', url: 'https://dati.arpae.it/api/3/action/package_show?id=dati-dalle-stazioni-meteo-locali-della-rete-idrometeorologica-regionale', tipo: 'ckan' },
-  { regione: 'Emilia-Romagna', nome: 'Ricerca agrometeo', url: 'https://dati.arpae.it/api/3/action/package_search?q=agrometeo&rows=10' },
-  { regione: 'Emilia-Romagna', nome: 'Ricerca ERG5', url: 'https://dati.arpae.it/api/3/action/package_search?q=erg5&rows=10' },
-  // Lombardia – ARPA (Socrata)
-  { regione: 'Lombardia', nome: 'Dati sensori meteo (metadati)', url: 'https://www.dati.lombardia.it/api/views/647i-nhxk.json', tipo: 'socrata' },
-  { regione: 'Lombardia', nome: 'Dati sensori meteo (campione)', url: 'https://www.dati.lombardia.it/resource/647i-nhxk.json?$limit=5' },
-  { regione: 'Lombardia', nome: 'Catalogo: stazioni meteorologiche', url: 'https://www.dati.lombardia.it/api/catalog/v1?q=stazioni%20meteorologiche&limit=10' },
-  { regione: 'Lombardia', nome: 'Catalogo: dati sensori meteo', url: 'https://www.dati.lombardia.it/api/catalog/v1?q=dati%20sensori%20meteo&limit=20' },
-  // Piemonte
-  { regione: 'Piemonte', nome: 'Ricerca agrometeorologia (CKAN)', url: 'https://www.dati.piemonte.it/api/3/action/package_search?q=agrometeorologia&rows=20' },
-  { regione: 'Piemonte', nome: 'Pagina rete agrometeorologica', url: 'https://www.regione.piemonte.it/web/temi/agricoltura/agroambiente-meteo-suoli/rete-agrometeorologica-piemonte-ram', tipo: 'grezzo' },
-  // Alto Adige
-  { regione: 'Alto Adige', nome: 'Stazioni', url: 'http://daten.buergernetz.bz.it/services/meteo/v1/stations' },
-  { regione: 'Alto Adige', nome: 'Sensori di una stazione', url: 'http://daten.buergernetz.bz.it/services/meteo/v1/sensors?station_code=86900MS' },
-  { regione: 'Alto Adige', nome: 'Serie temperatura nov 2025', url: 'http://daten.buergernetz.bz.it/services/meteo/v1/timeseries?station_code=86900MS&sensor_code=LT&date_from=20251101&date_to=20251102' },
-  { regione: 'Alto Adige', nome: 'Serie temperatura giu 2023', url: 'http://daten.buergernetz.bz.it/services/meteo/v1/timeseries?station_code=86900MS&sensor_code=LT&date_from=20230601&date_to=20230602' },
-  { regione: 'Alto Adige', nome: 'Dataset su civis', url: 'https://data.civis.bz.it/api/3/action/package_show?id=misure-meteo-e-idrografiche', tipo: 'ckan' },
-  // Trentino
-  { regione: 'Trentino', nome: 'Dati recenti stazioni', url: 'https://dati.trentino.it/api/3/action/package_show?id=dati-recenti-delle-stazioni-meteo', tipo: 'ckan' },
-  { regione: 'Trentino', nome: 'Lista stazioni', url: 'https://dati.meteotrentino.it/service.asmx/listaStazioni' },
-  { regione: 'Trentino', nome: 'Ultimi dati stazione T0147', url: 'https://dati.meteotrentino.it/service.asmx/ultimiDatiStazione?codice=T0147' },
-  { regione: 'Trentino', nome: 'Ricerca serie storiche', url: 'https://dati.trentino.it/api/3/action/package_search?q=meteotrentino%20storico&rows=20' },
-  // altre da chiarire
-  { regione: 'Friuli VG', nome: 'Sito sviluppatori OSMER', url: 'http://dev.meteo.fvg.it/', tipo: 'grezzo' },
-  { regione: 'Toscana', nome: 'SIR home', url: 'https://www.sir.toscana.it/', tipo: 'grezzo' },
-  { regione: 'Puglia', nome: 'Ricerca dati meteo', url: 'https://dati.puglia.it/ckan/api/3/action/package_search?q=dati%20meteo&rows=20' },
-  { regione: 'Calabria', nome: 'Stazioni di monitoraggio', url: 'https://www.cfd.calabria.it/index.php/dati-stazioni/dati-storici', tipo: 'grezzo' },
+  // Secondo giro: portali spostati o da approfondire
+  // Emilia-Romagna: dati.arpae.it è passato a Opendatasoft (Huwise)
+  { regione: 'Emilia-Romagna', nome: 'Catalogo meteo', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22meteo%22)&limit=30&select=dataset_id,metas.default.title,metas.default.modified,metas.default.license' },
+  { regione: 'Emilia-Romagna', nome: 'Catalogo agrometeo', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22agrometeo%22)&limit=20&select=dataset_id,metas.default.title,metas.default.modified,metas.default.license' },
+  { regione: 'Emilia-Romagna', nome: 'Catalogo stazioni', url: 'https://dati.arpae.it/api/explore/v2.1/catalog/datasets?where=search(%22stazioni%22)&limit=20&select=dataset_id,metas.default.title,metas.default.modified,metas.default.license' },
+  // Alto Adige: API spostata su geoservices
+  { regione: 'Alto Adige', nome: 'Sensori stazione 86900MS', url: 'https://geoservices.buergernetz.bz.it/services/meteo/v1/sensors?station_code=86900MS' },
+  { regione: 'Alto Adige', nome: 'Serie temperatura nov 2025', url: 'https://geoservices.buergernetz.bz.it/services/meteo/v1/timeseries?station_code=86900MS&sensor_code=LT&date_from=20251101&date_to=20251102' },
+  { regione: 'Alto Adige', nome: 'Serie temperatura giu 2023', url: 'https://geoservices.buergernetz.bz.it/services/meteo/v1/timeseries?station_code=86900MS&sensor_code=LT&date_from=20230601&date_to=20230602' },
+  { regione: 'Alto Adige', nome: 'Stazioni (numero)', url: 'https://geoservices.buergernetz.bz.it/services/meteo/v1/stations?output_format=JSON' },
+  // Lombardia: anagrafica e archivi per grandezza
+  { regione: 'Lombardia', nome: 'Anagrafica sensori (campione)', url: 'https://www.dati.lombardia.it/resource/nf78-nj6b.json?$limit=3' },
+  { regione: 'Lombardia', nome: 'Anagrafica: tipi di sensore', url: 'https://www.dati.lombardia.it/resource/nf78-nj6b.json?$select=tipologia,count(*)&$group=tipologia' },
+  { regione: 'Lombardia', nome: 'Archivio temperatura dal 2021 (metadati)', url: 'https://www.dati.lombardia.it/api/views/w9wd-u6jh.json', tipo: 'socrata' },
+  { regione: 'Lombardia', nome: 'Archivio temperatura dal 2021 (campione)', url: 'https://www.dati.lombardia.it/resource/w9wd-u6jh.json?$limit=3' },
+  { regione: 'Lombardia', nome: 'Catalogo precipitazione/bagnatura/radiazione', url: 'https://www.dati.lombardia.it/api/catalog/v1?q=precipitazione%20dal%202021&limit=10' },
+  // Piemonte, Toscana, FVG, Calabria: link utili nelle pagine
+  { regione: 'Piemonte', nome: 'Pagina rete agrometeorologica (link)', url: 'https://www.regione.piemonte.it/web/temi/agricoltura/agroambiente-meteo-suoli/rete-agrometeorologica-piemonte-ram', tipo: 'grezzo' },
+  { regione: 'Piemonte', nome: 'Catalogo dati.piemonte.it', url: 'https://www.dati.piemonte.it/#/catalogo?search=agrometeorologia', tipo: 'grezzo' },
+  { regione: 'Toscana', nome: 'SIR home (link)', url: 'https://www.sir.toscana.it/', tipo: 'grezzo' },
+  { regione: 'Friuli VG', nome: 'Sito OSMER (link)', url: 'https://www.meteo.fvg.it/', tipo: 'grezzo' },
+  { regione: 'Calabria', nome: 'Dati storici (link e iframe)', url: 'https://www.cfd.calabria.it/index.php/dati-stazioni/dati-storici', tipo: 'grezzo' },
 ];
 
 const UA = { 'user-agent': 'meteo-dati-verifica/1.0 (+https://github.com/alessandroazzurretti-web/meteo-dati)' };
@@ -106,7 +97,8 @@ async function main() {
         out.push(`HTTP ${r.status} · ${r.tipo} · ${r.byte} byte${r.troncato ? ' (troncato)' : ''} · ${r.ms} ms${r.urlFinale !== s.url ? ' · finale: ' + r.urlFinale : ''}`);
         if (s.tipo === 'grezzo') {
           out.push(blocco(testoPagina(r.testo).slice(0, 2500), 40));
-          const link = [...new Set([...r.testo.matchAll(/href=["']([^"']+\.(?:csv|zip|xlsx?|json|xml)[^"']*)["']/gi)].map((m) => m[1]))].slice(0, 30);
+          const link = [...new Set([...r.testo.matchAll(/(?:href|src)=["']([^"']+)["']/gi)].map((m) => m[1])
+            .filter((l) => /\.(csv|zip|xlsx?|json|xml)\b|archivi|storic|download|scarica|open ?data|dati\.|licen|agrometeo|iframe|banca|api/i.test(l)))].slice(0, 60);
           if (link.length) out.push('Link a file:', ...link.map((l) => '- ' + l));
         } else if (/json/i.test(r.tipo) || /^[\[{]/.test(r.testo.trim())) {
           try {
@@ -124,7 +116,7 @@ async function main() {
     } catch (e) { out.push('**Errore:** ' + String((e as Error)?.cause ?? e)); }
   }
   mkdirSync('verifica', { recursive: true });
-  writeFileSync('verifica/rapporto.md', out.join('\n') + '\n');
+  writeFileSync('verifica/rapporto-2.md', out.join('\n') + '\n');
   console.log(out.join('\n'));
 }
 main();
