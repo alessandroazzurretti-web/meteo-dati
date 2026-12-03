@@ -3,7 +3,6 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { createGunzip } from 'node:zlib';
 import { Readable } from 'node:stream';
-import { createInterface } from 'node:readline';
 
 const BASE = 'https://dati-simc.arpae.it/opendata/osservati/meteo/';
 const out: string[] = ['# Sonda dati Arpae', '', `Eseguita il ${new Date().toISOString()}`, ''];
@@ -17,7 +16,20 @@ async function main() {
   const mese = file.find((f) => f.includes('2026-10')) ?? file.filter((f) => f < '2027').at(-1)!;
   const t0 = Date.now();
   const r = await fetch(BASE + 'storico/' + mese);
-  const rl = createInterface({ input: Readable.fromWeb(r.body as any).pipe(createGunzip()), crlfDelay: Infinity });
+  // lettura a blocchi: si ferma se una riga supera 20 MB (per capire la struttura del file)
+  async function* righeDi(stream: NodeJS.ReadableStream) {
+    let buf = '', tot = 0, testa = '';
+    for await (const c of stream as any) {
+      const t = c.toString('utf8'); tot += t.length;
+      if (testa.length < 3000) testa += t.slice(0, 3000 - testa.length);
+      buf += t;
+      let i;
+      while ((i = buf.indexOf('\n')) >= 0) { yield buf.slice(0, i); buf = buf.slice(i + 1); }
+      if (buf.length > 20_000_000) { out.push('', `Riga lunghissima: oltre 20 MB senza a capo dopo ${(tot / 1048576).toFixed(0)} MB letti. Inizio del file:`, blocco(testa), 'Fine del blocco:', blocco(buf.slice(-1500))); return; }
+    }
+    if (buf) yield buf;
+  }
+  const rl = righeDi(Readable.fromWeb(r.body as any).pipe(createGunzip()));
   const reti = new Map<string, number>(), staz = new Map<string, { rete: string; nome?: string; lat: number; lon: number; vars: Set<string> }>();
   const combo = new Map<string, number>();
   let esempioAnag = '', n = 0, byte = 0;
@@ -49,7 +61,7 @@ async function main() {
     ...[...staz.values()].filter((s) => /agr/i.test(s.rete)).slice(0, 80).map((s) => `| ${s.rete} | ${s.nome ?? ''} | ${s.lat} | ${s.lon} | ${[...s.vars].sort().join(' ')} |`));
   out.push('', '## Combinazioni variabile/livello/intervallo (prime 120 per frequenza)', '', ...[...combo].sort((a, b) => b[1] - a[1]).slice(0, 120).map(([k, n]) => `- ${k}: ${n}`));
   const rt = await fetch(BASE + 'realtime/realtime.jsonl');
-  const rrl = createInterface({ input: Readable.fromWeb(rt.body as any), crlfDelay: Infinity });
+  const rrl = righeDi(Readable.fromWeb(rt.body as any));
   let rn = 0, rb = 0, rp = ''; let tmin = '9', tmax = '0';
   for await (const l of rrl) { if (!l) continue; rn++; rb += l.length; if (!rp) rp = l.slice(0, 1500); const dt = JSON.parse(l).date ?? ''; if (dt < tmin) tmin = dt; if (dt > tmax) tmax = dt; }
   out.push('', '## Realtime', `HTTP ${rt.status} · ${(rb / 1048576).toFixed(1)} MB · ${rn} righe · dal ${tmin} al ${tmax}`, blocco(rp));
