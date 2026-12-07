@@ -39,7 +39,7 @@
    "2023": 363,
    "2024": 365,
    "2025": 330,
-   "2026": 292
+   "2026": 293
   },
   "codice": "acerra",
   "comune": "Acerra",
@@ -50,7 +50,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/acerra_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -92,7 +92,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "airola",
   "comune": "Airola",
@@ -103,7 +103,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/airola_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-albareto",
@@ -189,7 +189,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "alife",
   "comune": "Alife",
@@ -200,7 +200,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/alife_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -243,7 +243,7 @@
    "2023": 365,
    "2024": 365,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "apice",
   "comune": "Apice",
@@ -254,7 +254,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/apice_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -295,7 +295,7 @@
    "2023": 365,
    "2024": 348,
    "2025": 200,
-   "2026": 236
+   "2026": 237
   },
   "codice": "barano",
   "comune": "Barano d'Ischia",
@@ -306,7 +306,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/barano_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -350,7 +350,7 @@
    "2023": 365,
    "2024": 365,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "battipaglia",
   "comune": "Battipaglia",
@@ -361,7 +361,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/battipaglia_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -406,7 +406,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 330,
-   "2026": 333
+   "2026": 334
   },
   "codice": "boscotrecase",
   "comune": "Boscotrecase",
@@ -417,7 +417,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/boscotrecase_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-brisighella",
@@ -500,7 +500,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "gromola",
   "comune": "Capaccio - frazione Gromola",
@@ -511,7 +511,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/gromola_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -556,7 +556,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 329
+   "2026": 330
   },
   "codice": "carinola",
   "comune": "Carinola",
@@ -567,7 +567,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/carinola_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-carpineta",
@@ -602,10 +602,10 @@
    "2022": 7,
    "2024": 265,
    "2025": 356,
-   "2026": 339
+   "2026": 341
   },
   "primoGiorno": "2020-02-07",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-carpineti",
@@ -688,7 +688,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "casalduni",
   "comune": "Casalduni",
@@ -699,7 +699,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/casalduni_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -741,7 +741,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "casarea",
   "comune": "Casalnuovo loc. Casarea",
@@ -752,7 +752,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/casarea_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -786,7 +786,7 @@
    "2023": 273,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "casamarciano",
   "comune": "Casamarciano",
@@ -797,7 +797,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/casamarciano_2026.html",
   "attiva": true,
   "primoGiorno": "2023-04-03",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-castel-san-pietro-arpa",
@@ -834,10 +834,10 @@
    "2023": 365,
    "2024": 336,
    "2025": 365,
-   "2026": 339
+   "2026": 341
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-castelfranco-emilia",
@@ -874,10 +874,10 @@
    "2023": 314,
    "2024": 345,
    "2025": 360,
-   "2026": 334
+   "2026": 336
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-castellazzo-villanova-d-arda",
@@ -914,10 +914,10 @@
    "2023": 292,
    "2024": 232,
    "2025": 365,
-   "2026": 339
+   "2026": 341
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-castelnovo-di-sotto",
@@ -1001,7 +1001,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "castelvetere",
   "comune": "Castelvetere in Val Fortore",
@@ -1012,7 +1012,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/castelvetere_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-cavriago",
@@ -1049,10 +1049,10 @@
    "2023": 365,
    "2024": 352,
    "2025": 359,
-   "2026": 339
+   "2026": 341
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "strumenti": [
@@ -1098,7 +1098,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "conca",
   "comune": "Conca della Campania",
@@ -1109,7 +1109,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/conca_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -1151,7 +1151,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "controne",
   "comune": "Controne",
@@ -1162,7 +1162,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/controne_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-copparo",
@@ -1191,10 +1191,10 @@
   "giorniPerAnno": {
    "2024": 210,
    "2025": 264,
-   "2026": 113
+   "2026": 115
   },
   "primoGiorno": "2024-06-05",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-copparo-0",
@@ -1267,10 +1267,10 @@
    "2023": 274,
    "2024": 266,
    "2025": 365,
-   "2026": 339
+   "2026": 341
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-cortile-di-carpi",
@@ -1307,10 +1307,10 @@
    "2023": 351,
    "2024": 360,
    "2025": 345,
-   "2026": 205
+   "2026": 207
   },
   "primoGiorno": "2020-01-09",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-cusercoli",
@@ -1347,10 +1347,10 @@
    "2023": 364,
    "2024": 351,
    "2025": 365,
-   "2026": 329
+   "2026": 331
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "strumenti": [
@@ -1396,7 +1396,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "eboli",
   "comune": "Eboli",
@@ -1407,7 +1407,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/eboli_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -1448,7 +1448,7 @@
    "2023": 339,
    "2024": 366,
    "2025": 360,
-   "2026": 332
+   "2026": 333
   },
   "codice": "faicchio",
   "comune": "Faicchio",
@@ -1459,7 +1459,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/faicchio_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -1499,7 +1499,7 @@
    "2023": 339,
    "2024": 345,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "falciano",
   "comune": "Falciano del Massico",
@@ -1510,7 +1510,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/falciano_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -1556,7 +1556,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 330,
-   "2026": 333
+   "2026": 334
   },
   "codice": "flumeri",
   "comune": "Flumeri",
@@ -1567,7 +1567,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/flumeri_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-formigine",
@@ -1602,10 +1602,10 @@
    "2023": 341,
    "2024": 326,
    "2025": 364,
-   "2026": 339
+   "2026": 341
   },
   "primoGiorno": "2021-06-22",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-gainago",
@@ -1642,10 +1642,10 @@
    "2023": 365,
    "2024": 345,
    "2025": 365,
-   "2026": 235
+   "2026": 237
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "strumenti": [
@@ -1690,7 +1690,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "greci",
   "comune": "Greci",
@@ -1701,7 +1701,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/greci_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -1743,7 +1743,7 @@
    "2023": 344,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "guardia",
   "comune": "Guardia Sanframondi",
@@ -1754,7 +1754,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/guardia_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -1796,7 +1796,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "fontenovella",
   "comune": "Lauro - frazione Fontenovella",
@@ -1807,7 +1807,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/fontenovella_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-lavezzola",
@@ -1844,10 +1844,10 @@
    "2023": 127,
    "2024": 262,
    "2025": 365,
-   "2026": 323
+   "2026": 325
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "strumenti": [
@@ -1890,7 +1890,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "massa-faicchio",
   "comune": "Massa di Faicchio",
@@ -1901,7 +1901,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/massa-faicchio_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-mezzolara",
@@ -1938,10 +1938,10 @@
    "2023": 365,
    "2024": 353,
    "2025": 365,
-   "2026": 339
+   "2026": 341
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-mirabello",
@@ -1978,10 +1978,10 @@
    "2023": 359,
    "2024": 330,
    "2025": 365,
-   "2026": 339
+   "2026": 341
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-mirandola",
@@ -2018,10 +2018,10 @@
    "2023": 322,
    "2024": 343,
    "2025": 352,
-   "2026": 337
+   "2026": 339
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-modigliana-arpa",
@@ -2052,10 +2052,10 @@
    "2022": 59,
    "2024": 241,
    "2025": 364,
-   "2026": 330
+   "2026": 332
   },
   "primoGiorno": "2022-06-10",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-montefiorino",
@@ -2090,10 +2090,10 @@
    "2023": 77,
    "2024": 265,
    "2025": 362,
-   "2026": 337
+   "2026": 339
   },
   "primoGiorno": "2021-05-06",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "strumenti": [
@@ -2132,7 +2132,7 @@
    "2023": 365,
    "2024": 319,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "montefredane",
   "comune": "Montefredane",
@@ -2143,7 +2143,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/montefredane_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -2188,7 +2188,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 328
+   "2026": 329
   },
   "codice": "montella",
   "comune": "Montella",
@@ -2199,7 +2199,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/montella_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -2241,7 +2241,7 @@
    "2023": 362,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "montemarano",
   "comune": "Montemarano",
@@ -2252,7 +2252,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/montemarano_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-morciano",
@@ -2329,10 +2329,10 @@
    "2023": 365,
    "2024": 353,
    "2025": 365,
-   "2026": 339
+   "2026": 341
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "strumenti": [],
@@ -2426,7 +2426,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "pietradefusi",
   "comune": "Pietradefusi",
@@ -2437,7 +2437,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/pietradefusi_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-pieve-di-cusignano",
@@ -2474,10 +2474,10 @@
    "2023": 365,
    "2024": 354,
    "2025": 365,
-   "2026": 324
+   "2026": 326
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "strumenti": [
@@ -2527,7 +2527,7 @@
    "2023": 365,
    "2024": 363,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "pignataro",
   "comune": "Pignataro Maggiore",
@@ -2538,7 +2538,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/pignataro_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -2603,7 +2603,7 @@
    "2023": 343,
    "2024": 366,
    "2025": 364,
-   "2026": 326
+   "2026": 327
   },
   "codice": "pignataro2",
   "comune": "Pignataro Maggiore - PESSL",
@@ -2614,7 +2614,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/pignataro2_2026.html",
   "attiva": true,
   "primoGiorno": "2020-02-03",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-s-agata-bolognese",
@@ -2651,10 +2651,10 @@
    "2023": 365,
    "2024": 355,
    "2025": 365,
-   "2026": 339
+   "2026": 341
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-s-agata-sul-santerno",
@@ -2691,10 +2691,10 @@
    "2023": 358,
    "2024": 334,
    "2025": 365,
-   "2026": 339
+   "2026": 341
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-s-antonio-arpa",
@@ -2731,10 +2731,10 @@
    "2023": 365,
    "2024": 358,
    "2025": 362,
-   "2026": 275
+   "2026": 277
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-s-felice-sul-panaro",
@@ -2771,10 +2771,10 @@
    "2023": 349,
    "2024": 355,
    "2025": 364,
-   "2026": 339
+   "2026": 341
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-s-nicolo",
@@ -2811,10 +2811,10 @@
    "2023": 311,
    "2024": 344,
    "2025": 365,
-   "2026": 336
+   "2026": 338
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-s-pietro-in-vincoli",
@@ -2851,10 +2851,10 @@
    "2023": 365,
    "2024": 359,
    "2025": 365,
-   "2026": 339
+   "2026": 341
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "strumenti": [
@@ -2888,7 +2888,7 @@
    "2023": 148,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "san_gennaro",
   "comune": "San Gennaro Vesuviano",
@@ -2899,7 +2899,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/san_gennaro_2026.html",
   "attiva": true,
   "primoGiorno": "2023-05-03",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -2940,7 +2940,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "san_lorenzo",
   "comune": "San Lorenzo Maggiore",
@@ -2951,7 +2951,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/san_lorenzo_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -2997,7 +2997,7 @@
    "2023": 365,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "san_marco",
   "comune": "San Marco dei Cavoti",
@@ -3008,7 +3008,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/san_marco_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -3055,7 +3055,7 @@
    "2023": 363,
    "2024": 366,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "san-paolo",
   "comune": "San Paolo Bel Sito",
@@ -3066,7 +3066,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/san-paolo_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -3110,7 +3110,7 @@
    "2023": 365,
    "2024": 334,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "santa-paolina",
   "comune": "Santa Paolina",
@@ -3121,7 +3121,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/santa-paolina_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-sasso-morelli",
@@ -3195,7 +3195,7 @@
    "2023": 259,
    "2024": 341,
    "2025": 348,
-   "2026": 333
+   "2026": 334
   },
   "codice": "saviano",
   "comune": "Saviano",
@@ -3206,7 +3206,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/saviano_2026.html",
   "attiva": true,
   "primoGiorno": "2023-04-17",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-sellarino-voghiera",
@@ -3289,7 +3289,7 @@
    "2023": 365,
    "2024": 341,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "serre",
   "comune": "Serre",
@@ -3300,7 +3300,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/serre_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "strumenti": [
@@ -3345,7 +3345,7 @@
    "2023": 365,
    "2024": 341,
    "2025": 365,
-   "2026": 333
+   "2026": 334
   },
   "codice": "torrecuso",
   "comune": "Torrecuso",
@@ -3356,7 +3356,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/torrecuso_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-29"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-vergiano",
@@ -3393,10 +3393,10 @@
    "2023": 342,
    "2024": 351,
    "2025": 365,
-   "2026": 315
+   "2026": 317
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "strumenti": [
@@ -3440,7 +3440,7 @@
    "2023": 363,
    "2024": 301,
    "2025": 365,
-   "2026": 326
+   "2026": 334
   },
   "codice": "vitulazio",
   "comune": "Vitulazio",
@@ -3451,7 +3451,7 @@
   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/vitulazio_2026.html",
   "attiva": true,
   "primoGiorno": "2019-12-30",
-  "ultimoGiorno": "2026-11-22"
+  "ultimoGiorno": "2026-11-30"
  },
  {
   "codice": "er-zibello",
@@ -3488,10 +3488,10 @@
    "2023": 337,
    "2024": 339,
    "2025": 365,
-   "2026": 336
+   "2026": 338
   },
   "primoGiorno": "2020-01-01",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  },
  {
   "codice": "er-zola-predosa",
@@ -3526,9 +3526,9 @@
    "2023": 1,
    "2024": 272,
    "2025": 364,
-   "2026": 318
+   "2026": 320
   },
   "primoGiorno": "2020-11-18",
-  "ultimoGiorno": "2026-12-05"
+  "ultimoGiorno": "2026-12-07"
  }
 ]
