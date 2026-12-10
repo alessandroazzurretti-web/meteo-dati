@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "aggiornato": "2026-12-09T21:24:29.342Z",
+ "aggiornato": "2026-12-10T23:09:58.354Z",
  "fonte": "Regione Campania – rete agrometeorologica regionale (agricoltura.regione.campania.it/meteo)",
  "fonti": {
   "Campania": "Regione Campania – rete agrometeorologica regionale (agricoltura.regione.campania.it/meteo)",
@@ -3867,11 +3867,11 @@
    ]
   },
   "giorni/er-carpineta/2026.csv": {
-   "sha1": "1c8f35f6a61ad70e30b0ee694fc0442ff10200d5",
-   "bytes": 13078,
-   "giorni": 343,
+   "sha1": "4e5dd13656c8f800ad196c424cfa36c068593753",
+   "bytes": 13113,
+   "giorni": 344,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -4091,11 +4091,11 @@
    ]
   },
   "giorni/er-castel-san-pietro-arpa/2026.csv": {
-   "sha1": "423e9e8cc1c5f61c424e6ec8eedc6496ebdd694b",
-   "bytes": 13055,
-   "giorni": 343,
+   "sha1": "dddcb309030f812a8ce9134aaec1cef5c3e84a5b",
+   "bytes": 13094,
+   "giorni": 344,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -4203,11 +4203,11 @@
    ]
   },
   "giorni/er-castelfranco-emilia/2026.csv": {
-   "sha1": "a539f99a073d84eced56dedf9b14b68fb14ca817",
-   "bytes": 12936,
-   "giorni": 338,
+   "sha1": "f5817fd367f61c3f8d8eb145d45e69225d5f2ec5",
+   "bytes": 12976,
+   "giorni": 339,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -4315,11 +4315,11 @@
    ]
   },
   "giorni/er-castellazzo-villanova-d-arda/2026.csv": {
-   "sha1": "2ff68cc45f2c103b13f165021f86f61bba6717e4",
-   "bytes": 13104,
-   "giorni": 343,
+   "sha1": "9fba88540d53bbc0776ec92c2160643dcd5b59a9",
+   "bytes": 13139,
+   "giorni": 344,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -4523,11 +4523,11 @@
    ]
   },
   "giorni/er-cavriago/2026.csv": {
-   "sha1": "781aef4639014969599040056032d9d9385008fd",
-   "bytes": 13013,
-   "giorni": 343,
+   "sha1": "6e288055524abfbe5566b80bbcd5862d0a5353f5",
+   "bytes": 13050,
+   "giorni": 344,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -4571,11 +4571,11 @@
    ]
   },
   "giorni/er-copparo/2026.csv": {
-   "sha1": "294b915972b56bd9e730674a4b6c1b940f5635b5",
-   "bytes": 3966,
-   "giorni": 117,
+   "sha1": "83d2e8019063b80395dc7aff83415bce5584c08a",
+   "bytes": 4010,
+   "giorni": 118,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -4763,11 +4763,11 @@
    ]
   },
   "giorni/er-correggio/2026.csv": {
-   "sha1": "ccc22edfae71fcab63f89cc1e80370fd38b9ebbb",
-   "bytes": 13045,
-   "giorni": 343,
+   "sha1": "3dcf88179a9e8bef2c51206a7c7710168cd096cf",
+   "bytes": 13084,
+   "giorni": 344,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -4875,11 +4875,11 @@
    ]
   },
   "giorni/er-cortile-di-carpi/2026.csv": {
-   "sha1": "42904cadb35cd11eac9364b9d803c671dea7873a",
-   "bytes": 7895,
-   "giorni": 209,
+   "sha1": "4ba244078e4c78b41039ec94c2f4693f3effb8ab",
+   "bytes": 7931,
+   "giorni": 210,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -4987,11 +4987,11 @@
    ]
   },
   "giorni/er-cusercoli/2026.csv": {
-   "sha1": "1074c5e3ea26700dda302e117bccc10fcc8dd7d5",
-   "bytes": 11624,
-   "giorni": 333,
+   "sha1": "424ca7a04e0f44fe6dc03d90b8473516a46ab453",
+   "bytes": 11643,
+   "giorni": 334,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -5083,11 +5083,11 @@
    ]
   },
   "giorni/er-formigine/2026.csv": {
-   "sha1": "534be173d67c6e8c294e0e8eacd746a4ab71ca1f",
-   "bytes": 13025,
-   "giorni": 343,
+   "sha1": "03043d46791f7f3d8d3eb6d00b29f0c52457a7d1",
+   "bytes": 13062,
+   "giorni": 344,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -5195,11 +5195,11 @@
    ]
   },
   "giorni/er-gainago/2026.csv": {
-   "sha1": "5ba5b095a1e13c10bb2bb239629321b0f52a664f",
-   "bytes": 9157,
-   "giorni": 239,
+   "sha1": "86a5a5ac28472eab9251f8788caa82f2d018b7dd",
+   "bytes": 9191,
+   "giorni": 240,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -5307,11 +5307,11 @@
    ]
   },
   "giorni/er-lavezzola/2026.csv": {
-   "sha1": "4fa4dc8ad2344b2ed7636f505620449046908adc",
-   "bytes": 12458,
-   "giorni": 327,
+   "sha1": "a84bc291941a2b86da089595d4c4b9b29424dbfa",
+   "bytes": 12497,
+   "giorni": 328,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -5419,11 +5419,11 @@
    ]
   },
   "giorni/er-mezzolara/2026.csv": {
-   "sha1": "52823df66051fedf255c6b33d2f7bbda433ec374",
-   "bytes": 13090,
-   "giorni": 343,
+   "sha1": "9a9e4987c62a34a6626a7f8f9a72af7aeac5d652",
+   "bytes": 13127,
+   "giorni": 344,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -5531,11 +5531,11 @@
    ]
   },
   "giorni/er-mirabello/2026.csv": {
-   "sha1": "d8e95c1a085f41f4d4ba1c858e5e79c50989a578",
-   "bytes": 13118,
-   "giorni": 343,
+   "sha1": "cedfbed53560a94e806a302d8dbb1cbab67aa178",
+   "bytes": 13158,
+   "giorni": 344,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -5643,11 +5643,11 @@
    ]
   },
   "giorni/er-mirandola/2026.csv": {
-   "sha1": "f1447271aa774d99a2168df853c7ea3b8b8b8323",
-   "bytes": 13019,
-   "giorni": 341,
+   "sha1": "ca67bc8397ac54597b0ebf1a09a1e0719990bc06",
+   "bytes": 13055,
+   "giorni": 342,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -5707,11 +5707,11 @@
    ]
   },
   "giorni/er-modigliana-arpa/2026.csv": {
-   "sha1": "5d37e9abdb554b389291df142226749208bd064a",
-   "bytes": 8337,
-   "giorni": 334,
+   "sha1": "7cb2131a8981a5516340a46e0cbee018e691b896",
+   "bytes": 8374,
+   "giorni": 335,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -5803,11 +5803,11 @@
    ]
   },
   "giorni/er-montefiorino/2026.csv": {
-   "sha1": "510bcd4419cf1a21ebe7edb25bb6d24cc40819c4",
-   "bytes": 12922,
-   "giorni": 341,
+   "sha1": "1db0ca54768a9bd59599f9989029866fd7a5dfd5",
+   "bytes": 12961,
+   "giorni": 342,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -6027,11 +6027,11 @@
    ]
   },
   "giorni/er-padulle-sala-bolognese/2026.csv": {
-   "sha1": "d025f0ddc1087556eda21ba1f8599e8d3ba8b3f9",
-   "bytes": 13155,
-   "giorni": 343,
+   "sha1": "35bfc885a23b5e9be20a7b99e9a8b288186e4540",
+   "bytes": 13191,
+   "giorni": 344,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -6139,11 +6139,11 @@
    ]
   },
   "giorni/er-pieve-di-cusignano/2026.csv": {
-   "sha1": "60cc48ab08e8d98e196c79e8989bfacd91463964",
-   "bytes": 12391,
-   "giorni": 328,
+   "sha1": "2004d53d24f15d59a57e9019b5d097bf7184b4c1",
+   "bytes": 12428,
+   "giorni": 329,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -6251,11 +6251,11 @@
    ]
   },
   "giorni/er-s-agata-bolognese/2026.csv": {
-   "sha1": "2c3fafd3dfa44213b74872df088e4f3860583328",
-   "bytes": 13121,
-   "giorni": 343,
+   "sha1": "d2d65cac59a3de3052926d31322e1923cb8417b2",
+   "bytes": 13156,
+   "giorni": 344,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -6363,11 +6363,11 @@
    ]
   },
   "giorni/er-s-agata-sul-santerno/2026.csv": {
-   "sha1": "728e18cd02fa84c0944510e1e2c65eb5b9abe332",
-   "bytes": 13048,
-   "giorni": 343,
+   "sha1": "2ae709ffb822cd28506fd7724c11dd10756a55a9",
+   "bytes": 13089,
+   "giorni": 344,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -6475,11 +6475,11 @@
    ]
   },
   "giorni/er-s-antonio-arpa/2026.csv": {
-   "sha1": "eab7ceefc67358f9f874d5702719c89f1a83cf6d",
-   "bytes": 10656,
-   "giorni": 279,
+   "sha1": "85fb86844626aa5039da4c9c325caef2ed23518e",
+   "bytes": 10689,
+   "giorni": 280,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -6587,11 +6587,11 @@
    ]
   },
   "giorni/er-s-felice-sul-panaro/2026.csv": {
-   "sha1": "537288aef7a039e4edf483f3d60cd95475d959c7",
-   "bytes": 13032,
-   "giorni": 343,
+   "sha1": "4ff8c3460b6a1846fec3f0f20d6b412b947783df",
+   "bytes": 13072,
+   "giorni": 344,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -6699,11 +6699,11 @@
    ]
   },
   "giorni/er-s-nicolo/2026.csv": {
-   "sha1": "759358619f7cb5b7037a29b3c50e70a588e61c97",
-   "bytes": 12969,
-   "giorni": 340,
+   "sha1": "e36977738e516b038405b97118c0891d96ac3526",
+   "bytes": 13010,
+   "giorni": 341,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -6811,11 +6811,11 @@
    ]
   },
   "giorni/er-s-pietro-in-vincoli/2026.csv": {
-   "sha1": "5c64f4ae838623bbceaa3d035117376f23f586ee",
-   "bytes": 13210,
-   "giorni": 343,
+   "sha1": "88c4e48cfabe7a7b3763d7910cc10d8ae7e017c0",
+   "bytes": 13251,
+   "giorni": 344,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -7147,11 +7147,11 @@
    ]
   },
   "giorni/er-vergiano/2026.csv": {
-   "sha1": "fcb78554740b627e6b562ea237cd2ed13d8fca0d",
-   "bytes": 12150,
-   "giorni": 319,
+   "sha1": "8691050dd846dd5cfda7217a03d0fce15a4fba8e",
+   "bytes": 12188,
+   "giorni": 320,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -7259,11 +7259,11 @@
    ]
   },
   "giorni/er-zibello/2026.csv": {
-   "sha1": "6dd04029e24eed8e14dc5b000efb86c892b19c3a",
-   "bytes": 13082,
-   "giorni": 340,
+   "sha1": "e0eb40fae15d8c7801f533b9cad18f0b7cb33b2d",
+   "bytes": 13121,
+   "giorni": 341,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
@@ -7355,11 +7355,11 @@
    ]
   },
   "giorni/er-zola-predosa/2026.csv": {
-   "sha1": "29f07806bb57b0bdd8132199dd581393502c308d",
-   "bytes": 12251,
-   "giorni": 322,
+   "sha1": "54474b8fc251680bc9f095a60d8753a0b77310ef",
+   "bytes": 12288,
+   "giorni": 323,
    "da": "2026-01-01",
-   "a": "2026-12-09",
+   "a": "2026-12-10",
    "colonne": [
     "t_aria.val",
     "t_aria.min",
