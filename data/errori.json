@@ -1,9 +1,10 @@
 {
- "aggiornato": "2026-12-19T12:33:37.377Z",
+ "aggiornato": "2026-12-20T12:39:32.262Z",
  "errori": [
   {
-   "url": "https://agricoltura.regione.campania.it/meteo/meteo_2026.html",
-   "errore": "TypeError: fetch failed"
+   "codice": "vitulazio",
+   "url": "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Vitulazio-48.xlsx",
+   "errore": "Error: file non trovato (404)"
   }
  ]
 }
