@@ -12847,9 +12847,9 @@
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/Vitulazio-48.xlsx": {
   "ok": false,
-  "quando": "2026-12-30T14:33:08.008Z",
+  "quando": "2026-12-31T14:45:25.831Z",
   "errore": "Error: file non trovato (404)",
-  "tentativi": 26
+  "tentativi": 27
  },
  "https://agricoltura.regione.campania.it/meteo/dati_2026/dati/agosto_2026.zip": {
   "ok": true,
